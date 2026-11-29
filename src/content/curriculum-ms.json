@@ -1,6 +1,6 @@
 {
   "language": "ms-MY",
-  "version": 5,
+  "version": 6,
   "curriculumNote": "Rangka kandungan awal berasaskan KSPK dan KSSR Malaysia. Semakan penjajaran terperinci terhadap dokumen DSKP rasmi perlu dibuat sebelum dilabel lengkap.",
   "ageBands": [
     {
@@ -366,7 +366,7 @@
               "choices": [
                 "1.30",
                 "1.75",
-                "1.75"
+                "2.25"
               ],
               "answer": 1,
               "explanation": "0.5 ialah 0.50; 1.25 + 0.50 = 1.75."
@@ -2214,5 +2214,5 @@
       ]
     }
   ],
-  "contentStatus": "Kandungan BM diperluas; keseluruhan modul dan latihan memerlukan semakan guru serta pemetaan DSKP sebelum dianggap lengkap."
+  "contentStatus": "Semakan automatik struktur selesai: 4 mata pelajaran, 76 modul dan 96 soalan latihan; tiada medan wajib atau indeks jawapan tidak sah. Satu pilihan jawapan pendua dibetulkan. Kandungan masih memerlukan semakan pakar/guru dan pemetaan DSKP rasmi; semakan automatik tidak mengesahkan ketepatan pedagogi atau kesesuaian umur."
 }
