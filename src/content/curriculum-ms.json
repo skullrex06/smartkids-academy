@@ -1,6 +1,6 @@
 {
   "language": "ms-MY",
-  "version": 15,
+  "version": 16,
   "curriculumNote": "Rangka kandungan awal berasaskan KSPK dan KSSR Malaysia. Semakan penjajaran terperinci terhadap dokumen DSKP rasmi perlu dibuat sebelum dilabel lengkap.",
   "ageBands": [
     {
@@ -965,6 +965,83 @@
               ],
               "answer": 1,
               "explanation": "50 daripada 100 bersamaan satu perdua."
+            },
+            {
+              "type": "mcq",
+              "question": "15% daripada 200 ialah…",
+              "choices": [
+                "20",
+                "30",
+                "40"
+              ],
+              "answer": 1,
+              "explanation": "10% ialah 20 dan 5% ialah 10; jumlah 30."
+            },
+            {
+              "type": "mcq",
+              "question": "40% bersamaan perpuluhan…",
+              "choices": [
+                "0.04",
+                "0.4",
+                "4.0"
+              ],
+              "answer": 1,
+              "explanation": "40% = 40/100 = 0.4."
+            },
+            {
+              "type": "mcq",
+              "question": "Diskaun 20% daripada RM50 ialah…",
+              "choices": [
+                "RM10",
+                "RM20",
+                "RM30"
+              ],
+              "answer": 0,
+              "explanation": "20/100 × RM50 = RM10."
+            },
+            {
+              "type": "mcq",
+              "question": "Harga RM80 dinaikkan 10%. Harga baharu ialah…",
+              "choices": [
+                "RM88",
+                "RM90",
+                "RM98"
+              ],
+              "answer": 0,
+              "explanation": "10% daripada RM80 ialah RM8; RM80 + RM8 = RM88."
+            },
+            {
+              "type": "mcq",
+              "question": "75% bersamaan pecahan…",
+              "choices": [
+                "1/4",
+                "3/4",
+                "2/5"
+              ],
+              "answer": 1,
+              "explanation": "75/100 diringkaskan kepada 3/4."
+            },
+            {
+              "type": "mcq",
+              "question": "30 daripada 120 murid memakai cermin mata. Berapa peratus?",
+              "choices": [
+                "20%",
+                "25%",
+                "30%"
+              ],
+              "answer": 1,
+              "explanation": "30 ÷ 120 × 100% = 25%."
+            },
+            {
+              "type": "mcq",
+              "question": "Harga RM60 didiskaunkan 25%. Harga selepas diskaun ialah…",
+              "choices": [
+                "RM15",
+                "RM35",
+                "RM45"
+              ],
+              "answer": 2,
+              "explanation": "25% daripada RM60 ialah RM15; RM60 − RM15 = RM45."
             }
           ]
         },
@@ -1011,6 +1088,83 @@
               ],
               "answer": 2,
               "explanation": "39 lebih kecil daripada 46."
+            },
+            {
+              "type": "mcq",
+              "question": "Nombor sebelum 80 ialah…",
+              "choices": [
+                "79",
+                "81",
+                "70"
+              ],
+              "answer": 0,
+              "explanation": "Satu kurang daripada 80 ialah 79."
+            },
+            {
+              "type": "mcq",
+              "question": "Susun dari kecil ke besar: 32, 23, 29.",
+              "choices": [
+                "23, 29, 32",
+                "32, 29, 23",
+                "29, 23, 32"
+              ],
+              "answer": 0,
+              "explanation": "23 paling kecil, diikuti 29 dan 32."
+            },
+            {
+              "type": "mcq",
+              "question": "Dalam 86, nilai digit 6 ialah…",
+              "choices": [
+                "6",
+                "60",
+                "600"
+              ],
+              "answer": 0,
+              "explanation": "Digit 6 berada pada tempat sa."
+            },
+            {
+              "type": "mcq",
+              "question": "Nombor 4 puluh dan 7 sa ialah…",
+              "choices": [
+                "47",
+                "74",
+                "407"
+              ],
+              "answer": 0,
+              "explanation": "4 puluh = 40; tambah 7 menjadi 47."
+            },
+            {
+              "type": "mcq",
+              "question": "Manakah nombor terbesar?",
+              "choices": [
+                "58",
+                "85",
+                "ск 80"
+              ],
+              "answer": 1,
+              "explanation": "85 lebih besar daripada 80 dan 58."
+            },
+            {
+              "type": "mcq",
+              "question": "Lengkapkan: 10, 20, 30, __.",
+              "choices": [
+                "35",
+                "40",
+                "50"
+              ],
+              "answer": 1,
+              "explanation": "Corak bertambah 10 setiap kali."
+            },
+            {
+              "type": "mcq",
+              "question": "Tulis 'enam puluh dua' dalam angka.",
+              "choices": [
+                "26",
+                "62",
+                " sech2"
+              ],
+              "answer": 1,
+              "explanation": "Enam puluh dua ditulis sebagai 62."
             }
           ]
         },
@@ -1057,6 +1211,83 @@
               ],
               "answer": 1,
               "explanation": "RM1 + RM1 + RM0.50 = RM2.50."
+            },
+            {
+              "type": "mcq",
+              "question": "RM4.20 + RM3.15 = ?",
+              "choices": [
+                "RM7.35",
+                "RM6.35",
+                "RM7.25"
+              ],
+              "answer": 0,
+              "explanation": "20 sen + 15 sen = 35 sen; RM4 + RM3 = RM7."
+            },
+            {
+              "type": "mcq",
+              "question": "Bayar RM10 untuk barang RM6.70. Baki ialah…",
+              "choices": [
+                "RM3.30",
+                "RM4.30",
+                "RM16.70"
+              ],
+              "answer": 0,
+              "explanation": "RM10.00 − RM6.70 = RM3.30."
+            },
+            {
+              "type": "mcq",
+              "question": "Tiga syiling 20 sen berjumlah…",
+              "choices": [
+                "40 sen",
+                "60 sen",
+                "80 sen"
+              ],
+              "answer": 1,
+              "explanation": "3 × 20 sen = 60 sen."
+            },
+            {
+              "type": "mcq",
+              "question": "Manakah nilai paling besar?",
+              "choices": [
+                "RM2.05",
+                "RM2.50",
+                "RM2.15"
+              ],
+              "answer": 1,
+              "explanation": "RM2.50 lebih besar daripada RM2.15 dan RM2.05."
+            },
+            {
+              "type": "mcq",
+              "question": "Dua not RM5 dan satu not RM10 berjumlah…",
+              "choices": [
+                "RM15",
+                "RM20",
+                "RM25"
+              ],
+              "answer": 1,
+              "explanation": "RM5 + RM5 + RM10 = RM20."
+            },
+            {
+              "type": "mcq",
+              "question": "Sebuah buku berharga RM7.80. Dua buku berharga…",
+              "choices": [
+                "RM14.60",
+                "RM15.60",
+                "RM17.80"
+              ],
+              "answer": 1,
+              "explanation": "2 × RM7.80 = RM15.60."
+            },
+            {
+              "type": "mcq",
+              "question": "RM1 bersamaan berapa sen?",
+              "choices": [
+                "10 sen",
+                "100 sen",
+                "1000 sen"
+              ],
+              "answer": 1,
+              "explanation": "Satu ringgit bersamaan 100 sen."
             }
           ]
         },
@@ -1103,6 +1334,83 @@
               ],
               "answer": 1,
               "explanation": "Untuk waktu petang selepas tengah hari, tambah 12 pada jam: 4 + 12 = 16."
+            },
+            {
+              "type": "mcq",
+              "question": "Pukul 7:45 ditambah 30 minit menjadi…",
+              "choices": [
+                "8:05",
+                "8:15",
+                "8:25"
+              ],
+              "answer": 1,
+              "explanation": "15 minit ke 8:00, kemudian 15 minit lagi."
+            },
+            {
+              "type": "mcq",
+              "question": "Berapa minit dalam 2 jam?",
+              "choices": [
+                "60",
+                "120",
+                "200"
+              ],
+              "answer": 1,
+              "explanation": "2 × 60 = 120 minit."
+            },
+            {
+              "type": "mcq",
+              "question": "Filem bermula 1:20 petang dan tamat 3:00 petang. Tempohnya…",
+              "choices": [
+                "1 jam 20 minit",
+                "1 jam 40 minit",
+                "2 jam 20 minit"
+              ],
+              "answer": 1,
+              "explanation": "Dari 1:20 ke 2:20 ialah sejam, kemudian 40 minit."
+            },
+            {
+              "type": "mcq",
+              "question": "Pukul 06:30 dalam format 12 jam ialah…",
+              "choices": [
+                "6:30 pagi",
+                "6:30 petang",
+                "12:30 pagi"
+              ],
+              "answer": 0,
+              "explanation": "06:30 ialah waktu pagi."
+            },
+            {
+              "type": "mcq",
+              "question": "Suku jam bersamaan…",
+              "choices": [
+                "10 minit",
+                "15 minit",
+                "25 minit"
+              ],
+              "answer": 1,
+              "explanation": "Satu suku daripada 60 minit ialah 15 minit."
+            },
+            {
+              "type": "mcq",
+              "question": "Jam menunjukkan 9:00. Selepas 2 jam 15 minit ialah…",
+              "choices": [
+                "11:15",
+                "10:15",
+                "11:45"
+              ],
+              "answer": 0,
+              "explanation": "9:00 + 2 jam 15 minit = 11:15."
+            },
+            {
+              "type": "mcq",
+              "question": "Satu hari mempunyai…",
+              "choices": [
+                "12 jam",
+                "24 jam",
+                "60 jam"
+              ],
+              "answer": 1,
+              "explanation": "Satu hari mempunyai 24 jam."
             }
           ]
         },
@@ -1149,6 +1457,83 @@
               ],
               "answer": 1,
               "explanation": "Tiga perempat lebih besar daripada satu perempat."
+            },
+            {
+              "type": "mcq",
+              "question": "1/6 + 4/6 = ?",
+              "choices": [
+                "5/6",
+                "5/12",
+                "4/6"
+              ],
+              "answer": 0,
+              "explanation": "Tambah pengangka dan kekalkan penyebut: 1 + 4 = 5."
+            },
+            {
+              "type": "mcq",
+              "question": "7/9 − 2/9 = ?",
+              "choices": [
+                "5/9",
+                "5/18",
+                "9/5"
+              ],
+              "answer": 0,
+              "explanation": "7 − 2 = 5; penyebut kekal 9."
+            },
+            {
+              "type": "mcq",
+              "question": "2/5 + 2/5 = ?",
+              "choices": [
+                "4/10",
+                "4/5",
+                "2/10"
+              ],
+              "answer": 1,
+              "explanation": "Tambah pengangka: 2 + 2 = 4; penyebut kekal 5."
+            },
+            {
+              "type": "mcq",
+              "question": "3/8 + 4/8 = ?",
+              "choices": [
+                "7/8",
+                "7/16",
+                "1/8"
+              ],
+              "answer": 0,
+              "explanation": "3 + 4 = 7, penyebut kekal 8."
+            },
+            {
+              "type": "mcq",
+              "question": "5/6 − 1/6 = ?",
+              "choices": [
+                "4/6",
+                "4/12",
+                "6/4"
+              ],
+              "answer": 0,
+              "explanation": "5 − 1 = 4; penyebut kekal 6."
+            },
+            {
+              "type": "mcq",
+              "question": "2/10 + 5/10 = ?",
+              "choices": [
+                "7/20",
+                "7/10",
+                "3/10"
+              ],
+              "answer": 1,
+              "explanation": "Jumlah pengangka 7, penyebut kekal 10."
+            },
+            {
+              "type": "mcq",
+              "question": "Satu pizza dibahagi 8. Dimakan 3/8 dan kemudian 2/8. Berapa bahagian dimakan?",
+              "choices": [
+                "5/8",
+                "5/16",
+                "1/8"
+              ],
+              "answer": 0,
+              "explanation": "3/8 + 2/8 = 5/8."
             }
           ]
         },
@@ -1195,6 +1580,83 @@
               ],
               "answer": 0,
               "explanation": "6.00 − 2.00 = 4.00; 4.00 − 0.75 = 3.25."
+            },
+            {
+              "type": "mcq",
+              "question": "3.6 − 1.25 = ?",
+              "choices": [
+                "2.35",
+                "2.45",
+                "1.35"
+              ],
+              "answer": 0,
+              "explanation": "3.60 − 1.25 = 2.35."
+            },
+            {
+              "type": "mcq",
+              "question": "0.8 × 10 = ?",
+              "choices": [
+                "0.08",
+                "8",
+                "80"
+              ],
+              "answer": 1,
+              "explanation": "Darab 10 mengalihkan digit satu tempat ke kiri dalam nilai tempat."
+            },
+            {
+              "type": "mcq",
+              "question": "4.5 ÷ 10 = ?",
+              "choices": [
+                "45",
+                "0.45",
+                "4.05"
+              ],
+              "answer": 1,
+              "explanation": "Bahagi 10 mengalihkan nilai satu tempat ke kanan."
+            },
+            {
+              "type": "mcq",
+              "question": "2.35 + 3.7 = ?",
+              "choices": [
+                "5.05",
+                "6.05",
+                "6.5"
+              ],
+              "answer": 1,
+              "explanation": "2.35 + 3.70 = 6.05."
+            },
+            {
+              "type": "mcq",
+              "question": "RM5.00 − RM1.85 = ?",
+              "choices": [
+                "RM3.15",
+                "RM3.25",
+                "RM4.15"
+              ],
+              "answer": 0,
+              "explanation": "RM5.00 − RM1.85 = RM3.15."
+            },
+            {
+              "type": "mcq",
+              "question": "Susun menaik: 0.9, 0.09, 0.19.",
+              "choices": [
+                "0.09, 0.19, 0.9",
+                "0.9, 0.19, 0.09",
+                "0.19, 0.09, 0.9"
+              ],
+              "answer": 0,
+              "explanation": "0.09 < 0.19 < 0.90."
+            },
+            {
+              "type": "mcq",
+              "question": "1.2 × 3 = ?",
+              "choices": [
+                "3.6",
+                "2.6",
+                "4.2"
+              ],
+              "answer": 0,
+              "explanation": "12 persepuluh × 3 = 36 persepuluh, iaitu 3.6."
             }
           ]
         },
@@ -1241,6 +1703,83 @@
               ],
               "answer": 2,
               "explanation": "Isi padu diukur dalam unit kubik seperti sentimeter kubik (cm³)."
+            },
+            {
+              "type": "mcq",
+              "question": "Kuboid 6 cm × 4 cm × 3 cm mempunyai isi padu…",
+              "choices": [
+                "13 cm³",
+                "72 cm³",
+                "24 cm³"
+              ],
+              "answer": 1,
+              "explanation": "6 × 4 × 3 = 72 cm³."
+            },
+            {
+              "type": "mcq",
+              "question": "Isi padu kuboid ialah 60 cm³, panjang 5 cm dan lebar 4 cm. Tingginya…",
+              "choices": [
+                "3 cm",
+                "4 cm",
+                "5 cm"
+              ],
+              "answer": 0,
+              "explanation": "60 ÷ (5 × 4) = 3 cm."
+            },
+            {
+              "type": "mcq",
+              "question": "Kubus bersisi 4 cm mempunyai isi padu…",
+              "choices": [
+                "16 cm³",
+                "64 cm³",
+                "12 cm³"
+              ],
+              "answer": 1,
+              "explanation": "4 × 4 × 4 = 64 cm³."
+            },
+            {
+              "type": "mcq",
+              "question": "Isi padu 3 dm³ bersamaan…",
+              "choices": [
+                "300 cm³",
+                "3000 cm³",
+                "30 cm³"
+              ],
+              "answer": 1,
+              "explanation": "1 dm³ = 1000 cm³; 3 dm³ = 3000 cm³."
+            },
+            {
+              "type": "mcq",
+              "question": "Jika panjang kuboid digandakan dan ukuran lain kekal, isi padu…",
+              "choices": [
+                "Menjadi dua kali ganda",
+                "Kekal sama",
+                "Menjadi separuh"
+              ],
+              "answer": 0,
+              "explanation": "Isi padu ialah panjang × lebar × tinggi; menggandakan satu faktor menggandakan hasil."
+            },
+            {
+              "type": "mcq",
+              "question": "Kuboid 10 cm × 2 cm × 2 cm mempunyai isi padu…",
+              "choices": [
+                "14 cm³",
+                "40 cm³",
+                "20 cm³"
+              ],
+              "answer": 1,
+              "explanation": "10 × 2 × 2 = 40 cm³."
+            },
+            {
+              "type": "mcq",
+              "question": "Sebuah kotak berisi 8 kubus unit pada setiap lapisan dan 3 lapisan. Jumlah kubus unit ialah…",
+              "choices": [
+                "11",
+                "24",
+                "32"
+              ],
+              "answer": 1,
+              "explanation": "8 × 3 = 24 kubus unit."
             }
           ]
         },
@@ -1289,6 +1828,83 @@
               ],
               "answer": 1,
               "explanation": "Unit corak ialah bintang, bintang, hati; corak bermula semula dengan bintang."
+            },
+            {
+              "type": "mcq",
+              "question": "1, 2, 1, 2, 1, __.",
+              "choices": [
+                "1",
+                "2",
+                "3"
+              ],
+              "answer": 1,
+              "explanation": "Corak 1, 2 berulang."
+            },
+            {
+              "type": "mcq",
+              "question": "Merah, merah, biru, merah, merah, biru, __.",
+              "choices": [
+                "Biru",
+                "Merah",
+                "Hijau"
+              ],
+              "answer": 1,
+              "explanation": "Setiap unit ialah merah, merah, biru; corak bermula semula dengan merah."
+            },
+            {
+              "type": "mcq",
+              "question": "2, 4, 6, 8, __.",
+              "choices": [
+                "9",
+                "10",
+                "12"
+              ],
+              "answer": 1,
+              "explanation": "Nombor bertambah 2 setiap kali."
+            },
+            {
+              "type": "mcq",
+              "question": "Besar, kecil, besar, kecil, __.",
+              "choices": [
+                "Besar",
+                "Kecil",
+                "Sederhana"
+              ],
+              "answer": 0,
+              "explanation": "Corak berselang-seli besar dan kecil."
+            },
+            {
+              "type": "mcq",
+              "question": "Segi tiga, segi tiga, bulatan, segi tiga, segi tiga, __.",
+              "choices": [
+                "Bulatan",
+                "Segi tiga",
+                "Segi empat"
+              ],
+              "answer": 0,
+              "explanation": "Selepas dua segi tiga datang satu bulatan."
+            },
+            {
+              "type": "mcq",
+              "question": "Apakah nombor yang hilang: 5, __, 7?",
+              "choices": [
+                "4",
+                "6",
+                "8"
+              ],
+              "answer": 1,
+              "explanation": "Nombor selepas 5 dan sebelum 7 ialah 6."
+            },
+            {
+              "type": "mcq",
+              "question": "Tepuk, tepuk, hentak; tepuk, tepuk, hentak; __.",
+              "choices": [
+                "Hentak",
+                "Tepuk",
+                "Diam"
+              ],
+              "answer": 1,
+              "explanation": "Corak tiga tindakan bermula semula dengan tepuk."
             }
           ]
         },
@@ -1337,6 +1953,83 @@
               ],
               "answer": 1,
               "explanation": "6 × 4 = 24 objek."
+            },
+            {
+              "type": "mcq",
+              "question": "7 × 3 = ?",
+              "choices": [
+                "21",
+                "10",
+                "24"
+              ],
+              "answer": 0,
+              "explanation": "7 kumpulan 3 ialah 21."
+            },
+            {
+              "type": "mcq",
+              "question": "4 × 8 = ?",
+              "choices": [
+                "24",
+                "32",
+                "36"
+              ],
+              "answer": 1,
+              "explanation": "4 × 8 = 32."
+            },
+            {
+              "type": "mcq",
+              "question": "9 + 9 + 9 + 9 bersamaan…",
+              "choices": [
+                "4 × 9",
+                "9 × 3",
+                "4 + 9"
+              ],
+              "answer": 0,
+              "explanation": "Empat kumpulan sembilan ialah 4 × 9."
+            },
+            {
+              "type": "mcq",
+              "question": "5 baris dengan 6 kerusi setiap baris. Jumlah kerusi…",
+              "choices": [
+                "11",
+                "30",
+                "56"
+              ],
+              "answer": 1,
+              "explanation": "5 × 6 = 30 kerusi."
+            },
+            {
+              "type": "mcq",
+              "question": "10 × 7 = ?",
+              "choices": [
+                "17",
+                "70",
+                "700"
+              ],
+              "answer": 1,
+              "explanation": "10 kumpulan 7 ialah 70."
+            },
+            {
+              "type": "mcq",
+              "question": "3 × 0 = ?",
+              "choices": [
+                "0",
+                "3",
+                "30"
+              ],
+              "answer": 0,
+              "explanation": "Mana-mana nombor didarab sifar hasilnya sifar."
+            },
+            {
+              "type": "mcq",
+              "question": "8 × 5 = ?",
+              "choices": [
+                "35",
+                "40",
+                "45"
+              ],
+              "answer": 1,
+              "explanation": "8 kumpulan 5 ialah 40."
             }
           ]
         },
@@ -1385,6 +2078,83 @@
               ],
               "answer": 0,
               "explanation": "18 ÷ 6 = 3 biskut seorang."
+            },
+            {
+              "type": "mcq",
+              "question": "24 ÷ 6 = ?",
+              "choices": [
+                "3",
+                "4",
+                "6"
+              ],
+              "answer": 1,
+              "explanation": "6 × 4 = 24, jadi 24 ÷ 6 = 4."
+            },
+            {
+              "type": "mcq",
+              "question": "35 ÷ 5 = ?",
+              "choices": [
+                "5",
+                "7",
+                "8"
+              ],
+              "answer": 1,
+              "explanation": "5 × 7 = 35."
+            },
+            {
+              "type": "mcq",
+              "question": "20 objek dikongsi sama rata kepada 4 kumpulan. Setiap kumpulan…",
+              "choices": [
+                "4",
+                "5",
+                "6"
+              ],
+              "answer": 1,
+              "explanation": "20 ÷ 4 = 5."
+            },
+            {
+              "type": "mcq",
+              "question": "27 ÷ 3 = ?",
+              "choices": [
+                "8",
+                "9",
+                "10"
+              ],
+              "answer": 1,
+              "explanation": "3 × 9 = 27."
+            },
+            {
+              "type": "mcq",
+              "question": "32 ÷ 8 = ?",
+              "choices": [
+                "4",
+                "6",
+                "8"
+              ],
+              "answer": 0,
+              "explanation": "8 × 4 = 32."
+            },
+            {
+              "type": "mcq",
+              "question": "Jika 6 × 7 = 42, maka 42 ÷ 7 =…",
+              "choices": [
+                "5",
+                "6",
+                "7"
+              ],
+              "answer": 1,
+              "explanation": "Operasi songsang menunjukkan 42 ÷ 7 = 6."
+            },
+            {
+              "type": "mcq",
+              "question": "45 biji telur disusun dalam dulang 9 biji. Berapa dulang diperlukan?",
+              "choices": [
+                "4",
+                "5",
+                "6"
+              ],
+              "answer": 1,
+              "explanation": "45 ÷ 9 = 5 dulang."
             }
           ]
         },
@@ -1433,6 +2203,83 @@
               ],
               "answer": 0,
               "explanation": "Bahagikan kedua-dua nombor dengan 2 untuk mendapat 2:5."
+            },
+            {
+              "type": "mcq",
+              "question": "Nisbah 12:18 dipermudahkan ialah…",
+              "choices": [
+                "2:3",
+                "3:2",
+                "6:9"
+              ],
+              "answer": 0,
+              "explanation": "Bahagi kedua-duanya dengan 6."
+            },
+            {
+              "type": "mcq",
+              "question": "Nisbah 3:4 mempunyai jumlah bahagian…",
+              "choices": [
+                "7",
+                "12",
+                "1"
+              ],
+              "answer": 0,
+              "explanation": "3 + 4 = 7 bahagian."
+            },
+            {
+              "type": "mcq",
+              "question": "Resipi menggunakan 2 cawan tepung untuk 1 cawan air. Nisbah tepung kepada air ialah…",
+              "choices": [
+                "1:2",
+                "2:1",
+                "2:3"
+              ],
+              "answer": 1,
+              "explanation": "Tepung disebut dahulu: 2 kepada 1."
+            },
+            {
+              "type": "mcq",
+              "question": "Jika nisbah merah:biru ialah 2:3 dan terdapat 10 objek merah, objek biru ialah…",
+              "choices": [
+                "12",
+                "15",
+                "20"
+              ],
+              "answer": 1,
+              "explanation": "Faktor gandaan 5; 3 × 5 = 15."
+            },
+            {
+              "type": "mcq",
+              "question": "Kadar 150 km dalam 3 jam ialah…",
+              "choices": [
+                "50 km/j",
+                "45 km/j",
+                "450 km/j"
+              ],
+              "answer": 0,
+              "explanation": "150 ÷ 3 = 50 km/j."
+            },
+            {
+              "type": "mcq",
+              "question": "Nisbah 5:15 dipermudahkan ialah…",
+              "choices": [
+                "1:3",
+                "3:1",
+                "5:10"
+              ],
+              "answer": 0,
+              "explanation": "Bahagi kedua-duanya dengan 5."
+            },
+            {
+              "type": "mcq",
+              "question": "4 buku berharga RM12. Harga sebuah buku ialah…",
+              "choices": [
+                "RM2",
+                "RM3",
+                "RM4"
+              ],
+              "answer": 1,
+              "explanation": "RM12 ÷ 4 = RM3 setiap buku."
             }
           ]
         },
@@ -1481,6 +2328,83 @@
               ],
               "answer": 2,
               "explanation": "120° lebih besar daripada 90° dan kurang daripada 180°, jadi sudut cakah."
+            },
+            {
+              "type": "mcq",
+              "question": "Sudut 180° ialah…",
+              "choices": [
+                "Sudut lurus",
+                "Sudut tegak",
+                "Sudut tirus"
+              ],
+              "answer": 0,
+              "explanation": "Sudut 180° membentuk garis lurus."
+            },
+            {
+              "type": "mcq",
+              "question": "Sudut 35° dan 55° digabungkan menjadi…",
+              "choices": [
+                "80°",
+                "90°",
+                "100°"
+              ],
+              "answer": 1,
+              "explanation": "35° + 55° = 90°."
+            },
+            {
+              "type": "mcq",
+              "question": "Dua sudut pada garis lurus berjumlah…",
+              "choices": [
+                "90°",
+                "180°",
+                "360°"
+              ],
+              "answer": 1,
+              "explanation": "Sudut pada garis lurus berjumlah 180°."
+            },
+            {
+              "type": "mcq",
+              "question": "Sudut 200° ialah sudut…",
+              "choices": [
+                "Cakah",
+                "Refleks",
+                "Tirus"
+              ],
+              "answer": 1,
+              "explanation": "Sudut refleks lebih besar daripada 180° dan kurang daripada 360°."
+            },
+            {
+              "type": "mcq",
+              "question": "Satu sudut tegak dibahagi dua sama besar. Setiap sudut ialah…",
+              "choices": [
+                "45°",
+                "60°",
+                "90°"
+              ],
+              "answer": 0,
+              "explanation": "90° ÷ 2 = 45°."
+            },
+            {
+              "type": "mcq",
+              "question": "Sudut pelengkap kepada 35° ialah…",
+              "choices": [
+                "45°",
+                "55°",
+                "145°"
+              ],
+              "answer": 1,
+              "explanation": "Sudut pelengkap berjumlah 90°; 90° − 35° = 55°."
+            },
+            {
+              "type": "mcq",
+              "question": "Sudut 135° ialah…",
+              "choices": [
+                "Tirus",
+                "Tegak",
+                "Cakah"
+              ],
+              "answer": 2,
+              "explanation": "135° lebih besar daripada 90° dan kurang daripada 180°."
             }
           ]
         }
