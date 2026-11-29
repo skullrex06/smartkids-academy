@@ -1,6 +1,6 @@
 {
   "language": "ms-MY",
-  "version": 10,
+  "version": 11,
   "curriculumNote": "Rangka kandungan awal berasaskan KSPK dan KSSR Malaysia. Semakan penjajaran terperinci terhadap dokumen DSKP rasmi perlu dibuat sebelum dilabel lengkap.",
   "ageBands": [
     {
@@ -974,6 +974,28 @@
               ],
               "answer": 0,
               "explanation": "Sun begins with the /s/ sound, represented by S."
+            },
+            {
+              "type": "mcq",
+              "question": "Which word begins with /b/?",
+              "choices": [
+                "cat",
+                "ball",
+                "sun"
+              ],
+              "answer": 1,
+              "explanation": "Ball begins with the /b/ sound."
+            },
+            {
+              "type": "mcq",
+              "question": "Which letter makes the first sound in “fish”?",
+              "choices": [
+                "f",
+                "s",
+                "h"
+              ],
+              "answer": 0,
+              "explanation": "Fish begins with the letter f and its /f/ sound."
             }
           ]
         },
@@ -1000,6 +1022,28 @@
               ],
               "answer": 1,
               "explanation": "'Runs' tells what Ali does."
+            },
+            {
+              "type": "mcq",
+              "question": "Choose the correct sentence.",
+              "choices": [
+                "She are happy.",
+                "She is happy.",
+                "She am happy."
+              ],
+              "answer": 1,
+              "explanation": "Use “is” with she."
+            },
+            {
+              "type": "mcq",
+              "question": "Which word names an animal?",
+              "choices": [
+                "chair",
+                "tiger",
+                "blue"
+              ],
+              "answer": 1,
+              "explanation": "Tiger is the name of an animal."
             }
           ]
         },
@@ -1026,6 +1070,28 @@
               ],
               "answer": 0,
               "explanation": "Umbrella dan raincoat ialah petunjuk bahawa hujan mungkin turun."
+            },
+            {
+              "type": "mcq",
+              "question": "A passage says, “Aina took an umbrella because the sky was dark.” Why did she take it?",
+              "choices": [
+                "She expected rain.",
+                "She wanted shade indoors.",
+                "She was going swimming."
+              ],
+              "answer": 0,
+              "explanation": "The dark sky suggests rain, which explains the umbrella."
+            },
+            {
+              "type": "mcq",
+              "question": "Which detail best supports that it may rain?",
+              "choices": [
+                "The sky was dark.",
+                "Aina has a bag.",
+                "She walked slowly."
+              ],
+              "answer": 0,
+              "explanation": "A dark sky is the clue connected to possible rain."
             }
           ]
         },
@@ -1052,6 +1118,28 @@
               ],
               "answer": 0,
               "explanation": "Book bermaksud buku."
+            },
+            {
+              "type": "mcq",
+              "question": "Which word is a greeting?",
+              "choices": [
+                "Hello",
+                "Table",
+                "Green"
+              ],
+              "answer": 0,
+              "explanation": "Hello is used to greet someone."
+            },
+            {
+              "type": "mcq",
+              "question": "Which word names something you eat?",
+              "choices": [
+                "Apple",
+                "Pencil",
+                "Window"
+              ],
+              "answer": 0,
+              "explanation": "An apple is food."
             }
           ]
         },
@@ -1078,6 +1166,28 @@
               ],
               "answer": 1,
               "explanation": "Tanda soal (?) digunakan pada akhir soalan."
+            },
+            {
+              "type": "mcq",
+              "question": "Which punctuation mark ends a question?",
+              "choices": [
+                ".",
+                "?",
+                "!"
+              ],
+              "answer": 1,
+              "explanation": "A question usually ends with a question mark."
+            },
+            {
+              "type": "mcq",
+              "question": "Choose the correctly punctuated sentence.",
+              "choices": [
+                "I see a cat.",
+                "I see a cat?",
+                "I see a cat,"
+              ],
+              "answer": 0,
+              "explanation": "A statement ends with a full stop."
             }
           ]
         },
@@ -1104,6 +1214,28 @@
               ],
               "answer": 1,
               "explanation": "Finally menunjukkan langkah terakhir."
+            },
+            {
+              "type": "mcq",
+              "question": "Which sentence is a good topic sentence about pets?",
+              "choices": [
+                "Pets need care and attention.",
+                "My pencil is blue.",
+                "Yesterday was Tuesday."
+              ],
+              "answer": 0,
+              "explanation": "It introduces the paragraph topic: caring for pets."
+            },
+            {
+              "type": "mcq",
+              "question": "Which detail supports a paragraph about exercise?",
+              "choices": [
+                "Walking keeps our bodies active.",
+                "The moon is far away.",
+                "A book has pages."
+              ],
+              "answer": 0,
+              "explanation": "The detail relates directly to exercise."
             }
           ]
         },
@@ -1130,6 +1262,28 @@
               ],
               "answer": 1,
               "explanation": "Yesterday menunjukkan masa lampau; walked ialah bentuk lampau."
+            },
+            {
+              "type": "mcq",
+              "question": "Choose the past-tense verb: “Yesterday, we ___ football.”",
+              "choices": [
+                "play",
+                "played",
+                "playing"
+              ],
+              "answer": 1,
+              "explanation": "Played is the past tense of play."
+            },
+            {
+              "type": "mcq",
+              "question": "Choose the correct sentence.",
+              "choices": [
+                "He go to school yesterday.",
+                "He went to school yesterday.",
+                "He going to school yesterday."
+              ],
+              "answer": 1,
+              "explanation": "Went is the past tense of go."
             }
           ]
         },
@@ -1156,6 +1310,28 @@
               ],
               "answer": 0,
               "explanation": "Menguap dan menggosok mata ialah petunjuk mengantuk."
+            },
+            {
+              "type": "mcq",
+              "question": "Mira put on a coat and opened an umbrella. What can you infer?",
+              "choices": [
+                "It may be cold or rainy.",
+                "She is going to sleep.",
+                "It is definitely sunny."
+              ],
+              "answer": 0,
+              "explanation": "A coat and umbrella suggest cold or wet weather."
+            },
+            {
+              "type": "mcq",
+              "question": "Ben yawned and rubbed his eyes during class. What is a reasonable inference?",
+              "choices": [
+                "He may be tired.",
+                "He is hungry for sure.",
+                "He is running."
+              ],
+              "answer": 0,
+              "explanation": "Yawning and rubbing eyes can indicate tiredness."
             }
           ]
         },
@@ -1180,6 +1356,28 @@
               ],
               "answer": 0,
               "explanation": "'See' melengkapkan ayat dengan makna yang sesuai."
+            },
+            {
+              "type": "mcq",
+              "question": "Which is a common sight word?",
+              "choices": [
+                "the",
+                "elephant",
+                "mountain"
+              ],
+              "answer": 0,
+              "explanation": "“The” is a frequently used sight word."
+            },
+            {
+              "type": "mcq",
+              "question": "Complete: “I ___ a book.”",
+              "choices": [
+                "am",
+                "have",
+                "blue"
+              ],
+              "answer": 1,
+              "explanation": "“I have a book” is a correct sentence."
             }
           ]
         },
@@ -1204,6 +1402,28 @@
               ],
               "answer": 1,
               "explanation": "Bentuk jamak biasa bagi book ialah books."
+            },
+            {
+              "type": "mcq",
+              "question": "What is the plural of “box”?",
+              "choices": [
+                "boxs",
+                "boxes",
+                "box"
+              ],
+              "answer": 1,
+              "explanation": "Add -es to box to form boxes."
+            },
+            {
+              "type": "mcq",
+              "question": "Choose the plural of “baby”.",
+              "choices": [
+                "babys",
+                "babies",
+                "babyes"
+              ],
+              "answer": 1,
+              "explanation": "Change y to i and add -es: babies."
             }
           ]
         },
@@ -1228,6 +1448,28 @@
               ],
               "answer": 1,
               "explanation": "'Yesterday' menunjukkan masa lampau; played ialah bentuk lampau."
+            },
+            {
+              "type": "mcq",
+              "question": "What is the past tense of “jump”?",
+              "choices": [
+                "jumped",
+                "jumps",
+                "jumping"
+              ],
+              "answer": 0,
+              "explanation": "Add -ed to form jumped."
+            },
+            {
+              "type": "mcq",
+              "question": "Choose the correct sentence.",
+              "choices": [
+                "They eat lunch yesterday.",
+                "They ate lunch yesterday.",
+                "They eating lunch yesterday."
+              ],
+              "answer": 1,
+              "explanation": "Ate is the past tense of eat."
             }
           ]
         },
@@ -1252,6 +1494,28 @@
               ],
               "answer": 1,
               "explanation": "'So' memperkenalkan hasil daripada hujan."
+            },
+            {
+              "type": "mcq",
+              "question": "Choose the cause-and-effect connector: “It rained, ___ the match was cancelled.”",
+              "choices": [
+                "so",
+                "but",
+                "although"
+              ],
+              "answer": 0,
+              "explanation": "So introduces the result."
+            },
+            {
+              "type": "mcq",
+              "question": "Complete: “She stayed home ___ she was ill.”",
+              "choices": [
+                "because",
+                "or",
+                "yet"
+              ],
+              "answer": 0,
+              "explanation": "Because introduces the reason."
             }
           ]
         },
@@ -1276,6 +1540,28 @@
               ],
               "answer": 1,
               "explanation": "Idea utama ialah mesej pusat yang disokong oleh butiran."
+            },
+            {
+              "type": "mcq",
+              "question": "A paragraph explains how bees help flowers reproduce. What is likely its main idea?",
+              "choices": [
+                "Bees help pollinate flowers.",
+                "Bees are always yellow.",
+                "Flowers need no insects."
+              ],
+              "answer": 0,
+              "explanation": "The main idea is the role of bees in pollination."
+            },
+            {
+              "type": "mcq",
+              "question": "Which detail best supports the idea that reading is useful?",
+              "choices": [
+                "It can build knowledge and vocabulary.",
+                "Books have covers.",
+                "Some pages are white."
+              ],
+              "answer": 0,
+              "explanation": "This detail explains a benefit of reading."
             }
           ]
         },
@@ -1300,6 +1586,28 @@
               ],
               "answer": 1,
               "explanation": "Permulaan ayat dan nama tempat Johor menggunakan huruf besar."
+            },
+            {
+              "type": "mcq",
+              "question": "Choose the correctly edited sentence.",
+              "choices": [
+                "The children was excited.",
+                "The children were excited.",
+                "The children is excited."
+              ],
+              "answer": 1,
+              "explanation": "Plural subject “children” takes “were”."
+            },
+            {
+              "type": "mcq",
+              "question": "Which sentence uses the apostrophe correctly?",
+              "choices": [
+                "The girls bag is red.",
+                "The girl's bag is red.",
+                "The girls' bag's is red."
+              ],
+              "answer": 1,
+              "explanation": "The apostrophe in girl's shows one girl owns the bag."
             }
           ]
         },
@@ -2577,5 +2885,5 @@
       ]
     }
   ],
-  "contentStatus": "Kelompok Matematik dilengkapkan kepada sekurang-kurangnya tiga soalan bagi setiap modul. Audit struktur dan jawapan dijalankan; kandungan subjek lain masih perlu diperdalam dan pemetaan DSKP rasmi serta semakan guru belum selesai."
+  "contentStatus": "Latihan Matematik diperdalam kepada tiga soalan setiap modul; kelompok Bahasa Inggeris turut diperdalam. Audit pilihan dan indeks jawapan dijalankan. Kandungan Sains dan Dunia di Sekeliling Kita masih dalam pembangunan; semakan guru dan pemetaan DSKP rasmi masih diperlukan."
 }
