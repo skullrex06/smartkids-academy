@@ -1,7 +1,7 @@
 {
   "language": "ms-MY",
-  "version": 17,
-  "curriculumNote": "Rangka kandungan awal berasaskan KSPK dan KSSR Malaysia. Semakan penjajaran terperinci terhadap dokumen DSKP rasmi perlu dibuat sebelum dilabel lengkap.",
+  "version": 18,
+  "curriculumNote": "Kandungan pembelajaran umum untuk kanak-kanak, disusun mengikut subjek yang lazim ditawarkan dalam konteks pendidikan Malaysia. Bukan pemetaan rasmi KSPK/KSSR/DSKP.",
   "ageBands": [
     {
       "id": "preschool-4-6",
@@ -2412,7 +2412,7 @@
     },
     {
       "id": "english",
-      "name": "Bahasa Inggeris",
+      "name": "English",
       "modules": [
         {
           "id": "eng-46",
@@ -3805,548 +3805,1301 @@
       ]
     },
     {
-      "id": "world-around-us",
-      "name": "Dunia di Sekeliling Kita",
+      "id": "bahasa-melayu",
+      "name": "Bahasa Melayu",
       "modules": [
         {
-          "id": "wau-46",
+          "id": "bm-46",
           "ages": "4–6",
-          "title": "Diri, keluarga dan keselamatan",
+          "title": "Huruf dan perkataan mudah",
           "objectives": [
-            "Mengenal ahli keluarga dan komuniti",
-            "Mengenal amalan keselamatan asas"
+            "Kenal huruf vokal dan konsonan; gabungkan bunyi untuk membaca perkataan mudah."
           ],
           "lesson": [
-            "Nama dan peranan ahli keluarga boleh berbeza antara keluarga.",
-            "Beritahu orang dewasa yang dipercayai jika berasa tidak selamat."
+            "Kenal huruf vokal dan konsonan; gabungkan bunyi untuk membaca perkataan mudah."
           ],
           "practice": [
             {
               "type": "mcq",
-              "question": "Jika tersesat di tempat awam, siapa yang patut dicari?",
+              "question": "Huruf vokal ialah…",
               "choices": [
-                "Orang dewasa yang dipercayai atau petugas beruniform",
-                "Orang yang tidak dikenali di tempat sunyi",
-                "Keluar seorang diri"
+                "a, e, i, o, u",
+                "b, c, d, f, g",
+                "k, l, m, n, p"
               ],
               "answer": 0,
-              "explanation": "Cari petugas yang boleh dikenal pasti atau orang dewasa yang dipercayai dan minta bantuan."
-            }
-          ]
-        },
-        {
-          "id": "wau-79",
-          "ages": "7–9",
-          "title": "Komuniti dan alam sekitar",
-          "objectives": [
-            "Menerangkan peranan komuniti",
-            "Mengamalkan penjagaan alam sekitar"
-          ],
-          "lesson": [
-            "Komuniti terdiri daripada orang yang tinggal atau bekerja di kawasan yang sama.",
-            "Kurangkan sampah, guna semula bahan dan asingkan bahan kitar semula apabila tersedia."
-          ],
-          "practice": [
-            {
-              "type": "mcq",
-              "question": "Apakah tindakan yang membantu mengurangkan sampah?",
-              "choices": [
-                "Menggunakan semula bekas",
-                "Membuang semua barang selepas sekali guna",
-                "Meninggalkan sampah di taman"
-              ],
-              "answer": 0,
-              "explanation": "Menggunakan semula bekas mengurangkan jumlah sampah."
-            }
-          ]
-        },
-        {
-          "id": "wau-1012",
-          "ages": "10–12",
-          "title": "Malaysia dan tanggungjawab warga",
-          "objectives": [
-            "Mengenal kepelbagaian masyarakat Malaysia",
-            "Menjelaskan tanggungjawab menjaga kemudahan awam"
-          ],
-          "lesson": [
-            "Malaysia mempunyai masyarakat yang pelbagai budaya, bahasa dan amalan.",
-            "Kemudahan awam dijaga bersama dengan menggunakan secara bertanggungjawab dan melaporkan kerosakan."
-          ],
-          "practice": [
-            {
-              "type": "mcq",
-              "question": "Mengapa kemudahan awam perlu dijaga?",
-              "choices": [
-                "Supaya semua orang dapat menggunakannya dengan selamat",
-                "Supaya hanya seorang boleh menggunakannya",
-                "Supaya cepat rosak"
-              ],
-              "answer": 0,
-              "explanation": "Kemudahan awam dikongsi oleh masyarakat dan perlu kekal selamat serta berfungsi."
-            }
-          ]
-        },
-        {
-          "id": "wau-preschool-community",
-          "ages": "4–6",
-          "title": "Tempat dalam komuniti",
-          "objectives": [
-            "Mengenal tempat seperti sekolah, klinik dan balai bomba",
-            "Memadankan tempat dengan fungsi"
-          ],
-          "lesson": [
-            "Tempat komuniti menyediakan perkhidmatan berbeza.",
-            "Klinik membantu menjaga kesihatan; balai bomba menempatkan anggota dan peralatan memadam kebakaran."
-          ],
-          "practice": [
-            {
-              "type": "mcq",
-              "question": "Di manakah orang mendapatkan rawatan kesihatan asas?",
-              "choices": [
-                "Klinik",
-                "Perpustakaan",
-                "Padang"
-              ],
-              "answer": 0,
-              "explanation": "Klinik menyediakan perkhidmatan kesihatan."
-            }
-          ]
-        },
-        {
-          "id": "wau-primary1-maps",
-          "ages": "7–9",
-          "title": "Arah dan peta mudah",
-          "objectives": [
-            "Menggunakan arah kiri, kanan, depan dan belakang",
-            "Membaca simbol pada peta mudah"
-          ],
-          "lesson": [
-            "Peta menggunakan simbol untuk mewakili tempat atau ciri.",
-            "Semak petunjuk peta untuk mengetahui maksud simbol."
-          ],
-          "practice": [
-            {
-              "type": "mcq",
-              "question": "Apakah fungsi petunjuk peta?",
-              "choices": [
-                "Menerangkan maksud simbol",
-                "Menunjukkan cuaca esok",
-                "Mengira masa"
-              ],
-              "answer": 0,
-              "explanation": "Petunjuk peta menerangkan simbol yang digunakan."
-            }
-          ]
-        },
-        {
-          "id": "wau-primary3-culture",
-          "ages": "7–9",
-          "title": "Budaya dan perayaan",
-          "objectives": [
-            "Menghormati kepelbagaian budaya",
-            "Mengenal amalan perayaan secara hormat"
-          ],
-          "lesson": [
-            "Masyarakat Malaysia mempunyai pelbagai perayaan dan tradisi.",
-            "Tanya dengan sopan dan elakkan menganggap semua orang daripada sesuatu kumpulan mengamalkan perkara yang sama."
-          ],
-          "practice": [
-            {
-              "type": "mcq",
-              "question": "Apakah cara yang baik apabila belajar tentang perayaan rakan?",
-              "choices": [
-                "Bertanya dengan sopan",
-                "Mengejek amalan mereka",
-                "Menganggap semua keluarga sama"
-              ],
-              "answer": 0,
-              "explanation": "Bertanya dengan sopan menunjukkan rasa hormat."
-            }
-          ]
-        },
-        {
-          "id": "wau-primary4-geography",
-          "ages": "10–12",
-          "title": "Cuaca dan bentuk muka bumi",
-          "objectives": [
-            "Membezakan cuaca dan iklim secara asas",
-            "Mengenal bentuk muka bumi seperti bukit, lembah dan dataran"
-          ],
-          "lesson": [
-            "Cuaca menerangkan keadaan atmosfera dalam masa singkat; iklim ialah corak keadaan dalam tempoh panjang.",
-            "Bentuk muka bumi mempengaruhi cara manusia tinggal dan menggunakan kawasan."
-          ],
-          "practice": [
-            {
-              "type": "mcq",
-              "question": "Keadaan hujan pada petang ini ialah contoh…",
-              "choices": [
-                "Cuaca",
-                "Iklim",
-                "Sejarah"
-              ],
-              "answer": 0,
-              "explanation": "Cuaca merujuk keadaan atmosfera pada masa dan tempat tertentu."
-            }
-          ]
-        },
-        {
-          "id": "wau-primary5-civic",
-          "ages": "10–12",
-          "title": "Hak, tanggungjawab dan komuniti",
-          "objectives": [
-            "Mengenal hak dan tanggungjawab asas",
-            "Menerangkan cara menyumbang kepada komuniti"
-          ],
-          "lesson": [
-            "Hak datang bersama tanggungjawab menghormati hak orang lain.",
-            "Menyertai aktiviti kebersihan atau membantu komuniti ialah contoh sumbangan."
-          ],
-          "practice": [
-            {
-              "type": "mcq",
-              "question": "Yang manakah contoh tanggungjawab di sekolah?",
-              "choices": [
-                "Menjaga kemudahan bersama",
-                "Merosakkan buku perpustakaan",
-                "Mengganggu pembelajaran orang lain"
-              ],
-              "answer": 0,
-              "explanation": "Menjaga kemudahan membantu semua murid menggunakannya."
-            }
-          ]
-        },
-        {
-          "id": "wau-y1-school",
-          "ages": "Tahun 1",
-          "title": "Peraturan dan keselamatan sekolah",
-          "objectives": [
-            "Mengenal peraturan yang membantu keselamatan dan pembelajaran."
-          ],
-          "lesson": [
-            "Berjalan di koridor, ikut arahan keselamatan dan minta bantuan guru apabila perlu."
-          ],
-          "practice": [
-            {
-              "type": "mcq",
-              "question": "Apakah tindakan selamat di koridor sekolah?",
-              "choices": [
-                "Berlari laju",
-                "Berjalan dengan tertib",
-                "Menolak rakan"
-              ],
-              "answer": 1,
-              "explanation": "Berjalan dengan tertib mengurangkan risiko terjatuh atau melanggar orang."
-            }
-          ]
-        },
-        {
-          "id": "wau-y2-neighbourhood",
-          "ages": "Tahun 2",
-          "title": "Kawasan kejiranan",
-          "objectives": [
-            "Mengenal tempat dan perkhidmatan di kawasan setempat."
-          ],
-          "lesson": [
-            "Peta kawasan membantu kita mencari kemudahan seperti sekolah, klinik dan kedai."
-          ],
-          "practice": [
-            {
-              "type": "mcq",
-              "question": "Tempat untuk meminjam buku ialah…",
-              "choices": [
-                "Perpustakaan",
-                "Balai bomba",
-                "Klinik"
-              ],
-              "answer": 0,
-              "explanation": "Perpustakaan menyediakan bahan bacaan untuk dipinjam."
-            }
-          ]
-        },
-        {
-          "id": "wau-y3-environment",
-          "ages": "Tahun 3",
-          "title": "Penjagaan alam sekitar",
-          "objectives": [
-            "Memilih amalan yang mengurangkan pencemaran."
-          ],
-          "lesson": [
-            "Kurangkan penggunaan sekali guna, gunakan semula barang dan buang sampah di tempat sesuai."
-          ],
-          "practice": [
-            {
-              "type": "mcq",
-              "question": "Tindakan manakah mengurangkan pencemaran?",
-              "choices": [
-                "Membakar sampah terbuka",
-                "Membuang sampah ke sungai",
-                "Mengasingkan bahan untuk dikitar semula"
-              ],
-              "answer": 2,
-              "explanation": "Pengasingan bahan membantu kitar semula dan mengurangkan sampah."
-            }
-          ]
-        },
-        {
-          "id": "wau-y4-map",
-          "ages": "Tahun 4",
-          "title": "Skala dan simbol peta",
-          "objectives": [
-            "Membaca simbol serta memahami skala mudah."
-          ],
-          "lesson": [
-            "Skala menunjukkan hubungan jarak pada peta dengan jarak sebenar. Semak unit sebelum mengira."
-          ],
-          "practice": [
-            {
-              "type": "mcq",
-              "question": "Jika 1 cm pada peta mewakili 1 km, 3 cm mewakili…",
-              "choices": [
-                "1 km",
-                "2 km",
-                "3 km"
-              ],
-              "answer": 2,
-              "explanation": "Setiap sentimeter mewakili 1 km; 3 cm mewakili 3 km."
-            }
-          ]
-        },
-        {
-          "id": "wau-y5-history",
-          "ages": "Tahun 5",
-          "title": "Sumber sejarah",
-          "objectives": [
-            "Membezakan sumber primer dan sekunder secara asas."
-          ],
-          "lesson": [
-            "Sumber primer berasal daripada zaman atau peristiwa yang dikaji; sumber sekunder menghuraikan atau mentafsir sumber lain."
-          ],
-          "practice": [
-            {
-              "type": "mcq",
-              "question": "Surat asal yang ditulis semasa sesuatu peristiwa ialah…",
-              "choices": [
-                "Sumber primer",
-                "Sumber sekunder",
-                "Peta moden"
-              ],
-              "answer": 0,
-              "explanation": "Surat asal daripada tempoh peristiwa ialah sumber primer."
-            }
-          ]
-        },
-        {
-          "id": "wau-y6-citizenship",
-          "ages": "Tahun 6",
-          "title": "Peranan dan tanggungjawab warga",
-          "objectives": [
-            "Menerangkan kepentingan menghormati undang-undang dan hak orang lain."
-          ],
-          "lesson": [
-            "Tanggungjawab warga termasuk mematuhi peraturan, menghormati kepelbagaian dan menjaga harta awam."
-          ],
-          "practice": [
-            {
-              "type": "mcq",
-              "question": "Apakah contoh menjaga harta awam?",
-              "choices": [
-                "Merosakkan bangku taman",
-                "Melaporkan kerosakan kepada pihak berkenaan",
-                "Menconteng dinding"
-              ],
-              "answer": 1,
-              "explanation": "Melaporkan kerosakan membantu pihak berkenaan membaikinya."
-            }
-          ]
-        },
-        {
-          "id": "wau-preschool-healthy",
-          "ages": "4–6",
-          "title": "Amalan hidup sihat",
-          "objectives": [
-            "Mengenal amalan kebersihan diri",
-            "Memilih tabiat yang menjaga kesihatan"
-          ],
-          "lesson": [
-            "Basuh tangan dengan sabun sebelum makan dan selepas menggunakan tandas.",
-            "Makan pelbagai makanan, minum air dan dapatkan rehat yang cukup."
-          ],
-          "practice": [
-            {
-              "type": "mcq",
-              "question": "Bilakah kita patut membasuh tangan dengan sabun?",
-              "choices": [
-                "Sebelum makan",
-                "Hanya apabila tangan kelihatan kotor",
-                "Tidak perlu"
-              ],
-              "answer": 0,
-              "explanation": "Basuh tangan sebelum makan membantu mengurangkan kuman."
+              "explanation": "Lima huruf vokal ialah a, e, i, o dan u."
             },
             {
               "type": "mcq",
-              "question": "Apakah pilihan minuman harian yang baik?",
+              "question": "Perkataan yang bermula dengan huruf ‘b’ ialah…",
               "choices": [
-                "Air kosong",
-                "Minuman terlalu manis setiap kali",
-                "Minuman tenaga"
+                "bola",
+                "susu",
+                "ikan"
               ],
               "answer": 0,
-              "explanation": "Air kosong membantu memenuhi keperluan cecair badan."
+              "explanation": "Bola bermula dengan huruf b."
+            },
+            {
+              "type": "mcq",
+              "question": "Pilih ayat yang lengkap.",
+              "choices": [
+                "Ali makan nasi.",
+                "Ali nasi makan?",
+                "Makan Ali nasi"
+              ],
+              "answer": 0,
+              "explanation": "Ayat lengkap menyampaikan maksud yang jelas."
             }
           ]
         },
         {
-          "id": "wau-y2-transport",
+          "id": "bm-79",
           "ages": "7–9",
-          "title": "Pengangkutan dan keselamatan jalan raya",
+          "title": "Membaca dan membina ayat",
           "objectives": [
-            "Mengenal jenis pengangkutan",
-            "Mengamalkan langkah keselamatan asas"
+            "Baca petikan ringkas, kenal idea utama dan bina ayat mudah dengan tanda baca."
           ],
           "lesson": [
-            "Pengangkutan darat, air dan udara mempunyai kegunaan berbeza.",
-            "Gunakan lintasan yang sesuai, lihat kiri dan kanan, serta ikut arahan orang dewasa."
+            "Baca petikan ringkas, kenal idea utama dan bina ayat mudah dengan tanda baca."
           ],
           "practice": [
             {
               "type": "mcq",
-              "question": "Di manakah tempat yang lebih selamat untuk melintas jalan?",
+              "question": "Tanda noktah digunakan untuk…",
               "choices": [
-                "Lintasan pejalan kaki",
-                "Di antara kereta yang bergerak",
-                "Di selekoh"
+                "Mengakhiri ayat penyata",
+                "Memisahkan suku kata",
+                "Menunjukkan soalan"
               ],
               "answer": 0,
-              "explanation": "Gunakan lintasan pejalan kaki dan ikut isyarat serta arahan keselamatan."
+              "explanation": "Noktah menandakan akhir ayat penyata."
             },
             {
               "type": "mcq",
-              "question": "Apakah alat keselamatan yang perlu dipakai ketika menaiki kereta?",
+              "question": "Pilih kata kerja.",
               "choices": [
-                "Tali pinggang keledar",
-                "Topi keledar basikal sahaja",
-                "Sarung tangan"
+                "berlari",
+                "cantik",
+                "meja"
               ],
               "answer": 0,
-              "explanation": "Tali pinggang keledar membantu melindungi penumpang."
+              "explanation": "Berlari ialah perbuatan."
+            },
+            {
+              "type": "mcq",
+              "question": "Ayat tanya biasanya berakhir dengan…",
+              "choices": [
+                "tanda soal (?)",
+                "noktah sahaja",
+                "koma"
+              ],
+              "answer": 0,
+              "explanation": "Tanda soal digunakan pada akhir ayat tanya."
             }
           ]
         },
         {
-          "id": "wau-y3-resources",
-          "ages": "7–9",
-          "title": "Sumber semula jadi",
+          "id": "bm-1012",
+          "ages": "10–12",
+          "title": "Pemahaman dan penulisan",
           "objectives": [
-            "Mengenal sumber semula jadi",
-            "Menerangkan cara menggunakan sumber secara berhemah"
+            "Kenal isi tersurat dan tersirat serta tulis perenggan yang tersusun."
           ],
           "lesson": [
-            "Air, tanah, hutan dan mineral ialah sumber semula jadi.",
-            "Gunakan air dan elektrik dengan cermat; elakkan pembaziran."
+            "Kenal isi tersurat dan tersirat serta tulis perenggan yang tersusun."
           ],
           "practice": [
             {
               "type": "mcq",
-              "question": "Yang manakah sumber semula jadi?",
+              "question": "Apakah tujuan idea utama dalam perenggan?",
               "choices": [
-                "Air sungai",
-                "Botol plastik buatan",
-                "Meja kayu yang siap"
+                "Menyampaikan perkara utama",
+                "Menghias tulisan",
+                "Menggantikan semua tanda baca"
               ],
               "answer": 0,
-              "explanation": "Air sungai ialah sumber semula jadi."
+              "explanation": "Idea utama menyatakan perkara terpenting dalam perenggan."
             },
             {
               "type": "mcq",
-              "question": "Cara menjimatkan air ialah…",
+              "question": "Kata hubung yang sesuai untuk menunjukkan sebab ialah…",
               "choices": [
-                "Menutup paip ketika tidak digunakan",
+                "kerana",
+                "tetapi",
+                "atau"
+              ],
+              "answer": 0,
+              "explanation": "Kerana menghubungkan sebab dengan akibat."
+            },
+            {
+              "type": "mcq",
+              "question": "Sebelum menghantar karangan, kita patut…",
+              "choices": [
+                "menyemak ejaan dan tanda baca",
+                "memadam tajuk",
+                "menambah ayat tanpa membaca semula"
+              ],
+              "answer": 0,
+              "explanation": "Semakan membantu membetulkan kesilapan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "life-skills",
+      "name": "Kemahiran Hidup",
+      "modules": [
+        {
+          "id": "life-46",
+          "ages": "4–6",
+          "title": "Mengurus diri",
+          "objectives": [
+            "Amalkan kebersihan, menyusun barang dan meminta bantuan apabila perlu."
+          ],
+          "lesson": [
+            "Amalkan kebersihan, menyusun barang dan meminta bantuan apabila perlu."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "Sebelum menyediakan makanan, kita perlu…",
+              "choices": [
+                "membasuh tangan",
+                "menyentuh sampah",
+                "meninggalkan makanan terbuka"
+              ],
+              "answer": 0,
+              "explanation": "Tangan bersih membantu menjaga kebersihan makanan."
+            },
+            {
+              "type": "mcq",
+              "question": "Barang permainan selepas digunakan patut…",
+              "choices": [
+                "disimpan di tempatnya",
+                "ditinggalkan di lantai",
+                "disembunyikan di luar"
+              ],
+              "answer": 0,
+              "explanation": "Menyimpan barang mengurangkan risiko tersadung dan kehilangan."
+            },
+            {
+              "type": "mcq",
+              "question": "Jika tidak pasti cara menggunakan alat, kita patut…",
+              "choices": [
+                "bertanya orang dewasa",
+                "mencuba secara berbahaya",
+                "mengabaikan arahan"
+              ],
+              "answer": 0,
+              "explanation": "Minta tunjuk ajar untuk menggunakan alat dengan selamat."
+            }
+          ]
+        },
+        {
+          "id": "life-79",
+          "ages": "7–9",
+          "title": "Keselamatan dan kemahiran praktikal",
+          "objectives": [
+            "Kenal bahaya di rumah dan sekolah; amalkan langkah keselamatan asas."
+          ],
+          "lesson": [
+            "Kenal bahaya di rumah dan sekolah; amalkan langkah keselamatan asas."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "Benda tajam perlu…",
+              "choices": [
+                "digunakan dengan pengawasan orang dewasa",
+                "dimainkan",
+                "dibawa berlari"
+              ],
+              "answer": 0,
+              "explanation": "Benda tajam boleh mencederakan."
+            },
+            {
+              "type": "mcq",
+              "question": "Jika tertumpah air di lantai, tindakan sesuai ialah…",
+              "choices": [
+                "maklumkan orang dewasa dan lap dengan selamat",
+                "biarkan sahaja",
+                "berlari melaluinya"
+              ],
+              "answer": 0,
+              "explanation": "Lantai basah boleh menyebabkan tergelincir."
+            },
+            {
+              "type": "mcq",
+              "question": "Apakah langkah berjimat cermat?",
+              "choices": [
+                "Menutup lampu apabila tidak digunakan",
                 "Membiarkan paip terbuka",
-                "Mencuci satu benda berulang kali tanpa sebab"
+                "Membazir kertas"
               ],
               "answer": 0,
-              "explanation": "Menutup paip mengelakkan pembaziran air."
+              "explanation": "Menutup lampu mengurangkan penggunaan elektrik."
             }
           ]
         },
         {
-          "id": "wau-y4-malaysia",
+          "id": "life-1012",
           "ages": "10–12",
-          "title": "Negeri dan ciri Malaysia",
+          "title": "Perancangan dan penyelesaian masalah",
           "objectives": [
-            "Mengenal negeri dan wilayah persekutuan Malaysia",
-            "Membaca maklumat asas pada peta Malaysia"
+            "Rancang tugasan mudah, gunakan sumber dengan berhemah dan nilai hasil kerja."
           ],
           "lesson": [
-            "Malaysia terdiri daripada negeri-negeri serta Wilayah Persekutuan.",
-            "Gunakan peta berlabel yang terkini untuk mencari lokasi dan semak arah mata angin."
+            "Rancang tugasan mudah, gunakan sumber dengan berhemah dan nilai hasil kerja."
           ],
           "practice": [
             {
               "type": "mcq",
-              "question": "Apakah alat yang membantu mengenal lokasi negeri pada peta?",
+              "question": "Langkah pertama merancang projek ialah…",
               "choices": [
-                "Petunjuk dan label peta",
-                "Termometer",
-                "Jam randik"
+                "menentukan tujuan dan bahan",
+                "terus membuang bahan",
+                "mengabaikan masa"
               ],
               "answer": 0,
-              "explanation": "Label dan petunjuk membantu mengenal lokasi serta simbol."
+              "explanation": "Tujuan dan bahan membantu menetapkan langkah kerja."
             },
             {
               "type": "mcq",
-              "question": "Arah mata angin yang bertentangan dengan utara ialah…",
+              "question": "Bahan kitar semula boleh digunakan untuk…",
               "choices": [
-                "Timur",
-                "Selatan",
-                "Barat"
+                "membina projek kreatif",
+                "menambah sampah tanpa sebab",
+                "mengotorkan ruang"
               ],
-              "answer": 1,
-              "explanation": "Selatan bertentangan dengan utara."
+              "answer": 0,
+              "explanation": "Penggunaan semula mengurangkan pembaziran."
+            },
+            {
+              "type": "mcq",
+              "question": "Selepas menyiapkan tugasan, kita patut…",
+              "choices": [
+                "menilai hasil dan mengemas tempat kerja",
+                "meninggalkan alat berselerak",
+                "menyalahkan orang lain"
+              ],
+              "answer": 0,
+              "explanation": "Penilaian dan mengemas ialah sebahagian kerja yang bertanggungjawab."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "physical-education",
+      "name": "Pendidikan Jasmani dan Kesihatan",
+      "modules": [
+        {
+          "id": "pe-46",
+          "ages": "4–6",
+          "title": "Pergerakan asas",
+          "objectives": [
+            "Berjalan, berlari, melompat dan mengimbang badan dengan selamat."
+          ],
+          "lesson": [
+            "Berjalan, berlari, melompat dan mengimbang badan dengan selamat."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "Sebelum aktiviti fizikal, kita patut…",
+              "choices": [
+                "memanaskan badan",
+                "terus melakukan gerakan paling sukar",
+                "duduk tanpa bergerak"
+              ],
+              "answer": 0,
+              "explanation": "Pemanasan menyediakan badan untuk aktiviti."
+            },
+            {
+              "type": "mcq",
+              "question": "Untuk mendarat selepas melompat, lutut perlu…",
+              "choices": [
+                "dibengkokkan sedikit",
+                "dikunci lurus",
+                "ditolak ke belakang"
+              ],
+              "answer": 0,
+              "explanation": "Lutut yang dibengkokkan membantu menyerap hentakan."
+            },
+            {
+              "type": "mcq",
+              "question": "Semasa bermain, kita perlu…",
+              "choices": [
+                "mengikut peraturan dan menjaga keselamatan",
+                "menolak pemain lain",
+                "mengabaikan arahan"
+              ],
+              "answer": 0,
+              "explanation": "Peraturan membantu semua bermain dengan selamat."
             }
           ]
         },
         {
-          "id": "wau-y6-community-history",
-          "ages": "10–12",
-          "title": "Perubahan komuniti dari masa ke masa",
+          "id": "pe-79",
+          "ages": "7–9",
+          "title": "Kecergasan dan permainan",
           "objectives": [
-            "Membandingkan keadaan dahulu dan sekarang menggunakan sumber",
-            "Mengenal sebab sesuatu tempat berubah"
+            "Bina daya tahan, koordinasi dan kerjasama melalui permainan."
           ],
           "lesson": [
-            "Foto lama, peta, cerita lisan dan rekod boleh membantu memahami perubahan komuniti.",
-            "Bezakan bukti yang diperhatikan daripada andaian tentang sebab perubahan."
+            "Bina daya tahan, koordinasi dan kerjasama melalui permainan."
           ],
           "practice": [
             {
               "type": "mcq",
-              "question": "Foto kawasan yang diambil 30 tahun lalu ialah…",
+              "question": "Aktiviti yang meningkatkan daya tahan ialah…",
               "choices": [
-                "Sumber yang boleh membantu kajian masa lalu",
-                "Bukti bahawa semua perkara kekal sama",
-                "Ramalan masa depan"
+                "berjalan pantas atau berjoging",
+                "duduk sepanjang masa",
+                "menonton televisyen"
               ],
               "answer": 0,
-              "explanation": "Foto lama boleh menjadi sumber untuk membandingkan perubahan."
+              "explanation": "Aktiviti aerobik membantu daya tahan."
             },
             {
               "type": "mcq",
-              "question": "Apabila membuat kesimpulan sejarah, kita patut…",
+              "question": "Dalam permainan berpasukan, komunikasi membantu…",
               "choices": [
-                "Menggunakan bukti yang ada",
-                "Mereka-reka butiran",
-                "Mengabaikan sumber bercanggah"
+                "kerjasama",
+                "mengelirukan semua pemain",
+                "menghentikan permainan"
               ],
               "answer": 0,
-              "explanation": "Kesimpulan perlu disokong oleh bukti dan dinilai secara teliti."
+              "explanation": "Komunikasi membantu pasukan bekerjasama."
+            },
+            {
+              "type": "mcq",
+              "question": "Jika berasa pening ketika bersenam, kita perlu…",
+              "choices": [
+                "berhenti dan beritahu guru/orang dewasa",
+                "teruskan dengan lebih laju",
+                "menyembunyikannya"
+              ],
+              "answer": 0,
+              "explanation": "Berhenti dan dapatkan bantuan apabila tidak sihat."
+            }
+          ]
+        },
+        {
+          "id": "pe-1012",
+          "ages": "10–12",
+          "title": "Kesihatan dan gaya hidup aktif",
+          "objectives": [
+            "Fahami kecergasan, rehat, hidrasi dan amalan kesihatan harian."
+          ],
+          "lesson": [
+            "Fahami kecergasan, rehat, hidrasi dan amalan kesihatan harian."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "Air ketika aktiviti fizikal membantu…",
+              "choices": [
+                "menggantikan cecair badan",
+                "menggantikan tidur",
+                "menjadikan pemanasan tidak perlu"
+              ],
+              "answer": 0,
+              "explanation": "Minum air membantu mengekalkan hidrasi."
+            },
+            {
+              "type": "mcq",
+              "question": "Apakah contoh aktiviti menguatkan otot?",
+              "choices": [
+                "senaman berat badan yang sesuai",
+                "tidur sahaja",
+                "membaca sambil duduk"
+              ],
+              "answer": 0,
+              "explanation": "Senaman sesuai boleh membantu kekuatan otot."
+            },
+            {
+              "type": "mcq",
+              "question": "Tidur yang cukup penting untuk…",
+              "choices": [
+                "pemulihan dan kesihatan",
+                "mengelakkan semua aktiviti",
+                "menggantikan makanan"
+              ],
+              "answer": 0,
+              "explanation": "Tidur menyokong pemulihan dan kesihatan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "islamic-education",
+      "name": "Pendidikan Islam",
+      "modules": [
+        {
+          "id": "islam-46",
+          "ages": "4–6",
+          "title": "Adab dan amalan harian",
+          "objectives": [
+            "Kenal adab baik, kebersihan dan amalan asas Islam dengan bimbingan keluarga/guru."
+          ],
+          "lesson": [
+            "Kenal adab baik, kebersihan dan amalan asas Islam dengan bimbingan keluarga/guru."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "Apakah ucapan ketika memulakan perbuatan baik?",
+              "choices": [
+                "Bismillah",
+                "Selamat tinggal",
+                "Terima kasih sahaja"
+              ],
+              "answer": 0,
+              "explanation": "Bismillah bermaksud dengan nama Allah."
+            },
+            {
+              "type": "mcq",
+              "question": "Kita menjaga kebersihan kerana…",
+              "choices": [
+                "kebersihan amalan yang baik dalam Islam",
+                "kebersihan tidak penting",
+                "supaya tidak perlu membantu"
+              ],
+              "answer": 0,
+              "explanation": "Islam menggalakkan kebersihan."
+            },
+            {
+              "type": "mcq",
+              "question": "Apabila menerima bantuan, kita patut…",
+              "choices": [
+                "mengucapkan terima kasih",
+                "mengejek pemberi",
+                "berpaling tanpa adab"
+              ],
+              "answer": 0,
+              "explanation": "Menghargai bantuan ialah adab yang baik."
+            }
+          ]
+        },
+        {
+          "id": "islam-79",
+          "ages": "7–9",
+          "title": "Ibadah dan akhlak",
+          "objectives": [
+            "Pelajari asas ibadah dan nilai amanah, hormat serta kasih sayang."
+          ],
+          "lesson": [
+            "Pelajari asas ibadah dan nilai amanah, hormat serta kasih sayang."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "Bilangan solat fardu sehari semalam ialah…",
+              "choices": [
+                "lima",
+                "tiga",
+                "tujuh"
+              ],
+              "answer": 0,
+              "explanation": "Solat fardu ialah lima waktu."
+            },
+            {
+              "type": "mcq",
+              "question": "Amanah bermaksud…",
+              "choices": [
+                "menjaga tanggungjawab dengan jujur",
+                "mengambil barang orang",
+                "menyembunyikan kesalahan"
+              ],
+              "answer": 0,
+              "explanation": "Amanah berkaitan tanggungjawab dan kejujuran."
+            },
+            {
+              "type": "mcq",
+              "question": "Apabila berbuat salah, kita patut…",
+              "choices": [
+                "mengaku dan berusaha membetulkan",
+                "menyalahkan orang lain",
+                "mengulanginya"
+              ],
+              "answer": 0,
+              "explanation": "Mengaku salah dan membaiki tindakan ialah akhlak baik."
+            }
+          ]
+        },
+        {
+          "id": "islam-1012",
+          "ages": "10–12",
+          "title": "Sirah, ibadah dan nilai",
+          "objectives": [
+            "Dalami pemahaman ibadah, sirah dan penerapan akhlak dalam kehidupan."
+          ],
+          "lesson": [
+            "Dalami pemahaman ibadah, sirah dan penerapan akhlak dalam kehidupan."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "Al-Quran diturunkan kepada Nabi…",
+              "choices": [
+                "Muhammad",
+                "Musa",
+                "Ibrahim"
+              ],
+              "answer": 0,
+              "explanation": "Al-Quran diturunkan kepada Nabi Muhammad."
+            },
+            {
+              "type": "mcq",
+              "question": "Puasa Ramadan mengajar kita…",
+              "choices": [
+                "kesabaran dan pengawalan diri",
+                "membazir makanan",
+                "mengabaikan orang lain"
+              ],
+              "answer": 0,
+              "explanation": "Puasa melatih kesabaran dan pengawalan diri."
+            },
+            {
+              "type": "mcq",
+              "question": "Sikap terhadap orang berlainan latar ialah…",
+              "choices": [
+                "berbuat baik dan menghormati",
+                "menghina",
+                "menolak tanpa sebab"
+              ],
+              "answer": 0,
+              "explanation": "Akhlak baik termasuk menghormati orang lain."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "moral-education",
+      "name": "Pendidikan Moral",
+      "modules": [
+        {
+          "id": "moral-46",
+          "ages": "4–6",
+          "title": "Baik hati dan hormat",
+          "objectives": [
+            "Kenal perasaan orang lain, berkongsi dan menggunakan kata-kata sopan."
+          ],
+          "lesson": [
+            "Kenal perasaan orang lain, berkongsi dan menggunakan kata-kata sopan."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "Jika rakan terjatuh, kita patut…",
+              "choices": [
+                "bertanya sama ada dia perlukan bantuan",
+                "mentertawakannya",
+                "meninggalkannya"
+              ],
+              "answer": 0,
+              "explanation": "Membantu menunjukkan keprihatinan."
+            },
+            {
+              "type": "mcq",
+              "question": "Kata yang sopan ialah…",
+              "choices": [
+                "tolong",
+                "ambil sekarang!",
+                "diam!"
+              ],
+              "answer": 0,
+              "explanation": "‘Tolong’ ialah kata yang sopan."
+            },
+            {
+              "type": "mcq",
+              "question": "Berkongsi alat permainan bermaksud…",
+              "choices": [
+                "memberi peluang kepada orang lain",
+                "mengambil semuanya",
+                "menyembunyikannya"
+              ],
+              "answer": 0,
+              "explanation": "Berkongsi menunjukkan sikap baik hati."
+            }
+          ]
+        },
+        {
+          "id": "moral-79",
+          "ages": "7–9",
+          "title": "Jujur dan bertanggungjawab",
+          "objectives": [
+            "Amalkan kejujuran, menepati janji dan menjaga harta bersama."
+          ],
+          "lesson": [
+            "Amalkan kejujuran, menepati janji dan menjaga harta bersama."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "Menemui barang yang bukan milik kita, kita patut…",
+              "choices": [
+                "serahkan kepada guru atau pemilik",
+                "menyimpannya diam-diam",
+                "membuangnya"
+              ],
+              "answer": 0,
+              "explanation": "Memulangkan barang ialah tindakan jujur."
+            },
+            {
+              "type": "mcq",
+              "question": "Tanggungjawab murid termasuk…",
+              "choices": [
+                "menjaga barang dan menyiapkan tugasan",
+                "merosakkan kemudahan",
+                "mengganggu rakan"
+              ],
+              "answer": 0,
+              "explanation": "Murid bertanggungjawab terhadap tugasan dan barang."
+            },
+            {
+              "type": "mcq",
+              "question": "Jika berjanji membantu, kita patut…",
+              "choices": [
+                "menunaikan janji jika mampu",
+                "melupakannya dengan sengaja",
+                "menipu tentangnya"
+              ],
+              "answer": 0,
+              "explanation": "Menepati janji membina kepercayaan."
+            }
+          ]
+        },
+        {
+          "id": "moral-1012",
+          "ages": "10–12",
+          "title": "Nilai, keputusan dan masyarakat",
+          "objectives": [
+            "Pertimbangkan kesan tindakan, keadilan dan hormat dalam situasi harian."
+          ],
+          "lesson": [
+            "Pertimbangkan kesan tindakan, keadilan dan hormat dalam situasi harian."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "Keputusan yang adil ialah…",
+              "choices": [
+                "mendengar semua pihak sebelum memutuskan",
+                "memilih kawan sahaja",
+                "mengabaikan fakta"
+              ],
+              "answer": 0,
+              "explanation": "Keadilan memerlukan pertimbangan yang saksama."
+            },
+            {
+              "type": "mcq",
+              "question": "Apabila tidak bersetuju, kita patut…",
+              "choices": [
+                "berbincang dengan hormat",
+                "menjerit dan menghina",
+                "menyebarkan khabar angin"
+              ],
+              "answer": 0,
+              "explanation": "Perbincangan hormat membantu menyelesaikan konflik."
+            },
+            {
+              "type": "mcq",
+              "question": "Menjaga kemudahan awam menunjukkan…",
+              "choices": [
+                "tanggungjawab terhadap masyarakat",
+                "sikap mementingkan diri",
+                "tidak peduli"
+              ],
+              "answer": 0,
+              "explanation": "Kemudahan awam digunakan bersama."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "arts",
+      "name": "Pendidikan Seni Visual",
+      "modules": [
+        {
+          "id": "art-46",
+          "ages": "4–6",
+          "title": "Garisan, bentuk dan warna",
+          "objectives": [
+            "Teroka garisan, bentuk dan warna melalui aktiviti melukis dan menghasilkan karya."
+          ],
+          "lesson": [
+            "Teroka garisan, bentuk dan warna melalui aktiviti melukis dan menghasilkan karya."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "Warna primer dalam seni ialah…",
+              "choices": [
+                "merah, biru dan kuning",
+                "hijau, ungu dan jingga",
+                "hitam, putih dan kelabu"
+              ],
+              "answer": 0,
+              "explanation": "Dalam asas seni tradisional, merah, biru dan kuning dianggap warna primer."
+            },
+            {
+              "type": "mcq",
+              "question": "Alat yang sesuai untuk melukis garisan ialah…",
+              "choices": [
+                "pensel",
+                "sudu",
+                "cawan"
+              ],
+              "answer": 0,
+              "explanation": "Pensel boleh digunakan untuk melukis."
+            },
+            {
+              "type": "mcq",
+              "question": "Bentuk bulatan mempunyai…",
+              "choices": [
+                "garis lengkung tanpa bucu",
+                "tiga bucu",
+                "empat sisi lurus"
+              ],
+              "answer": 0,
+              "explanation": "Bulatan tidak mempunyai bucu."
+            }
+          ]
+        },
+        {
+          "id": "art-79",
+          "ages": "7–9",
+          "title": "Corak dan komposisi",
+          "objectives": [
+            "Gunakan ulangan, imbangan dan susunan unsur untuk menghasilkan karya."
+          ],
+          "lesson": [
+            "Gunakan ulangan, imbangan dan susunan unsur untuk menghasilkan karya."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "Corak ulangan terbentuk apabila…",
+              "choices": [
+                "motif diulang",
+                "semua bentuk dipadam",
+                "warna tidak digunakan"
+              ],
+              "answer": 0,
+              "explanation": "Ulangan motif membentuk corak."
+            },
+            {
+              "type": "mcq",
+              "question": "Kolaj ialah karya yang dibuat dengan…",
+              "choices": [
+                "menampal bahan pada permukaan",
+                "hanya melipat kertas",
+                "mengukir batu sahaja"
+              ],
+              "answer": 0,
+              "explanation": "Kolaj menggunakan bahan yang ditampal."
+            },
+            {
+              "type": "mcq",
+              "question": "Sebelum menggunakan gunting, murid perlu…",
+              "choices": [
+                "mengikut arahan keselamatan",
+                "berlari sambil memegangnya",
+                "menghalakannya kepada orang"
+              ],
+              "answer": 0,
+              "explanation": "Gunting perlu digunakan dengan selamat."
+            }
+          ]
+        },
+        {
+          "id": "art-1012",
+          "ages": "10–12",
+          "title": "Reka cipta dan apresiasi seni",
+          "objectives": [
+            "Rancang karya, pilih bahan dan huraikan pilihan visual secara ringkas."
+          ],
+          "lesson": [
+            "Rancang karya, pilih bahan dan huraikan pilihan visual secara ringkas."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "Apakah maksud komposisi dalam karya?",
+              "choices": [
+                "susunan unsur seni",
+                "harga bahan",
+                "nama alat sahaja"
+              ],
+              "answer": 0,
+              "explanation": "Komposisi ialah susunan unsur dalam karya."
+            },
+            {
+              "type": "mcq",
+              "question": "Apresiasi seni melibatkan…",
+              "choices": [
+                "memerhati dan memberi pandangan berasas",
+                "merosakkan karya",
+                "menyalin tanpa melihat"
+              ],
+              "answer": 0,
+              "explanation": "Apresiasi ialah menghargai dan membincangkan karya."
+            },
+            {
+              "type": "mcq",
+              "question": "Bahan terpakai untuk karya patut dipilih dengan…",
+              "choices": [
+                "mengambil kira keselamatan dan kesesuaian",
+                "mengabaikan kebersihan",
+                "menggunakan bahan berbahaya"
+              ],
+              "answer": 0,
+              "explanation": "Pilih bahan yang selamat dan sesuai."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "music",
+      "name": "Pendidikan Muzik",
+      "modules": [
+        {
+          "id": "music-46",
+          "ages": "4–6",
+          "title": "Bunyi dan irama",
+          "objectives": [
+            "Kenal bunyi, rentak dan perbezaan bunyi kuat/perlahan."
+          ],
+          "lesson": [
+            "Kenal bunyi, rentak dan perbezaan bunyi kuat/perlahan."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "Irama berkaitan dengan…",
+              "choices": [
+                "susunan bunyi dan senyap dalam masa",
+                "warna lukisan",
+                "bentuk geometri"
+              ],
+              "answer": 0,
+              "explanation": "Irama ialah corak bunyi dan senyap mengikut masa."
+            },
+            {
+              "type": "mcq",
+              "question": "Bunyi yang perlahan disebut…",
+              "choices": [
+                "lembut",
+                "kuat",
+                "pantas"
+              ],
+              "answer": 0,
+              "explanation": "Lembut menerangkan dinamik bunyi perlahan."
+            },
+            {
+              "type": "mcq",
+              "question": "Alat muzik yang dipukul ialah…",
+              "choices": [
+                "gendang",
+                "seruling",
+                "biola"
+              ],
+              "answer": 0,
+              "explanation": "Gendang dimainkan dengan dipukul."
+            }
+          ]
+        },
+        {
+          "id": "music-79",
+          "ages": "7–9",
+          "title": "Nyanyian dan alat muzik",
+          "objectives": [
+            "Ikut tempo, nyanyi bersama dan kenal keluarga alat muzik."
+          ],
+          "lesson": [
+            "Ikut tempo, nyanyi bersama dan kenal keluarga alat muzik."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "Tempo ialah…",
+              "choices": [
+                "kelajuan muzik",
+                "tinggi rendah nada sahaja",
+                "warna alat"
+              ],
+              "answer": 0,
+              "explanation": "Tempo menunjukkan kelajuan muzik."
+            },
+            {
+              "type": "mcq",
+              "question": "Apabila menyanyi berkumpulan, kita perlu…",
+              "choices": [
+                "mendengar dan mengikut tempo bersama",
+                "menyanyi sesuka hati tanpa mendengar",
+                "menutup telinga"
+              ],
+              "answer": 0,
+              "explanation": "Mendengar membantu nyanyian berkumpulan."
+            },
+            {
+              "type": "mcq",
+              "question": "Seruling menghasilkan bunyi melalui…",
+              "choices": [
+                "tiupan udara",
+                "dipukul dengan kayu",
+                "digoncang"
+              ],
+              "answer": 0,
+              "explanation": "Seruling ialah alat muzik tiupan."
+            }
+          ]
+        },
+        {
+          "id": "music-1012",
+          "ages": "10–12",
+          "title": "Ekspresi dan ciptaan muzik",
+          "objectives": [
+            "Gunakan dinamik, tempo dan corak untuk mencipta atau mempersembahkan muzik."
+          ],
+          "lesson": [
+            "Gunakan dinamik, tempo dan corak untuk mencipta atau mempersembahkan muzik."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "Dinamik muzik merujuk kepada…",
+              "choices": [
+                "kuat atau lembut bunyi",
+                "panjang alat sahaja",
+                "bilangan pemain sahaja"
+              ],
+              "answer": 0,
+              "explanation": "Dinamik menerangkan tahap kuat atau lembut."
+            },
+            {
+              "type": "mcq",
+              "question": "Improvisasi bermaksud…",
+              "choices": [
+                "mencipta muzik secara spontan",
+                "menyalin nota sahaja",
+                "berhenti bermain"
+              ],
+              "answer": 0,
+              "explanation": "Improvisasi ialah penciptaan spontan."
+            },
+            {
+              "type": "mcq",
+              "question": "Semasa persembahan, penonton patut…",
+              "choices": [
+                "mendengar dengan hormat",
+                "mengganggu pemain",
+                "menjerit sepanjang masa"
+              ],
+              "answer": 0,
+              "explanation": "Menghormati persembahan membantu semua menikmati muzik."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "history",
+      "name": "Sejarah",
+      "modules": [
+        {
+          "id": "history-46",
+          "ages": "4–6",
+          "title": "Masa lalu dan masa kini",
+          "objectives": [
+            "Bezakan dahulu dan sekarang melalui objek, foto dan cerita."
+          ],
+          "lesson": [
+            "Bezakan dahulu dan sekarang melalui objek, foto dan cerita."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "Foto lama boleh membantu kita…",
+              "choices": [
+                "mengetahui keadaan pada masa lalu",
+                "meramal cuaca tepat",
+                "mengukur berat"
+              ],
+              "answer": 0,
+              "explanation": "Foto boleh menjadi sumber maklumat masa lalu."
+            },
+            {
+              "type": "mcq",
+              "question": "Susunan masa yang betul ialah…",
+              "choices": [
+                "dahulu, kemudian, sekarang",
+                "sekarang, dahulu, kemudian",
+                "kemudian, sekarang, dahulu"
+              ],
+              "answer": 0,
+              "explanation": "Susunan kronologi menunjukkan urutan masa."
+            },
+            {
+              "type": "mcq",
+              "question": "Cerita daripada orang yang mengalami peristiwa ialah…",
+              "choices": [
+                "sumber lisan",
+                "alat ukuran",
+                "peta cuaca"
+              ],
+              "answer": 0,
+              "explanation": "Cerita lisan boleh menjadi sumber sejarah."
+            }
+          ]
+        },
+        {
+          "id": "history-79",
+          "ages": "7–9",
+          "title": "Tokoh dan perubahan",
+          "objectives": [
+            "Gunakan sumber untuk mengetahui tokoh, tempat dan perubahan masyarakat."
+          ],
+          "lesson": [
+            "Gunakan sumber untuk mengetahui tokoh, tempat dan perubahan masyarakat."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "Muzium menyimpan…",
+              "choices": [
+                "bahan dan artifak sejarah",
+                "makanan harian sahaja",
+                "ramalan masa depan"
+              ],
+              "answer": 0,
+              "explanation": "Muzium memelihara bahan berkaitan sejarah."
+            },
+            {
+              "type": "mcq",
+              "question": "Apabila dua sumber berbeza, kita patut…",
+              "choices": [
+                "membandingkan bukti dan asal sumber",
+                "memilih secara rawak",
+                "mengabaikan kedua-duanya"
+              ],
+              "answer": 0,
+              "explanation": "Sumber perlu dinilai dan dibandingkan."
+            },
+            {
+              "type": "mcq",
+              "question": "Garis masa menunjukkan…",
+              "choices": [
+                "urutan peristiwa",
+                "jarak jalan raya sahaja",
+                "suhu harian"
+              ],
+              "answer": 0,
+              "explanation": "Garis masa menyusun peristiwa mengikut masa."
+            }
+          ]
+        },
+        {
+          "id": "history-1012",
+          "ages": "10–12",
+          "title": "Sumber dan tafsiran sejarah",
+          "objectives": [
+            "Nilai sumber primer/sekunder dan bina kesimpulan berdasarkan bukti."
+          ],
+          "lesson": [
+            "Nilai sumber primer/sekunder dan bina kesimpulan berdasarkan bukti."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "Diari asal daripada zaman peristiwa biasanya ialah…",
+              "choices": [
+                "sumber primer",
+                "sumber sekunder",
+                "fiksyen semestinya"
+              ],
+              "answer": 0,
+              "explanation": "Diari asal ialah sumber primer."
+            },
+            {
+              "type": "mcq",
+              "question": "Buku yang menghuraikan kajian sejarah terdahulu ialah…",
+              "choices": [
+                "sumber sekunder",
+                "sumber primer semestinya",
+                "artifak"
+              ],
+              "answer": 0,
+              "explanation": "Sumber sekunder mentafsir atau menghuraikan sumber lain."
+            },
+            {
+              "type": "mcq",
+              "question": "Kesimpulan sejarah yang baik perlu…",
+              "choices": [
+                "disokong bukti",
+                "berasaskan tekaan sahaja",
+                "mengabaikan sumber"
+              ],
+              "answer": 0,
+              "explanation": "Kesimpulan perlu berasaskan bukti."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "design-technology",
+      "name": "Reka Bentuk dan Teknologi",
+      "modules": [
+        {
+          "id": "rbt-46",
+          "ages": "4–6",
+          "title": "Mereka bentuk dan membina",
+          "objectives": [
+            "Kenal masalah mudah, lakar idea dan bina model menggunakan bahan selamat."
+          ],
+          "lesson": [
+            "Kenal masalah mudah, lakar idea dan bina model menggunakan bahan selamat."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "Langkah awal reka bentuk ialah…",
+              "choices": [
+                "mengenal pasti masalah",
+                "terus membuang bahan",
+                "mengabaikan pengguna"
+              ],
+              "answer": 0,
+              "explanation": "Masalah perlu dikenal pasti sebelum mereka bentuk."
+            },
+            {
+              "type": "mcq",
+              "question": "Lakaran digunakan untuk…",
+              "choices": [
+                "menunjukkan idea reka bentuk",
+                "mengukur suhu",
+                "menggantikan semua bahan"
+              ],
+              "answer": 0,
+              "explanation": "Lakaran membantu menyampaikan idea."
+            },
+            {
+              "type": "mcq",
+              "question": "Bahan binaan perlu dipilih berdasarkan…",
+              "choices": [
+                "fungsi dan keselamatan",
+                "warna sahaja",
+                "berat maksimum sahaja"
+              ],
+              "answer": 0,
+              "explanation": "Bahan mesti sesuai dan selamat."
+            }
+          ]
+        },
+        {
+          "id": "rbt-79",
+          "ages": "7–9",
+          "title": "Alat, bahan dan penyelesaian",
+          "objectives": [
+            "Gunakan alat dengan betul, fahami fungsi bahan dan uji model."
+          ],
+          "lesson": [
+            "Gunakan alat dengan betul, fahami fungsi bahan dan uji model."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "Selepas membina model, kita patut…",
+              "choices": [
+                "menguji dan menilai fungsinya",
+                "terus membuangnya",
+                "menganggapnya sempurna tanpa ujian"
+              ],
+              "answer": 0,
+              "explanation": "Ujian menunjukkan sama ada model berfungsi."
+            },
+            {
+              "type": "mcq",
+              "question": "Alat tajam digunakan…",
+              "choices": [
+                "mengikut arahan dan pengawasan sesuai",
+                "semasa berlari",
+                "tanpa perhatian"
+              ],
+              "answer": 0,
+              "explanation": "Penggunaan alat perlu selamat."
+            },
+            {
+              "type": "mcq",
+              "question": "Jika model tidak stabil, kita boleh…",
+              "choices": [
+                "ubah reka bentuk dan uji semula",
+                "menyalahkan bahan tanpa menyemak",
+                "berhenti tanpa menilai"
+              ],
+              "answer": 0,
+              "explanation": "Penambahbaikan berdasarkan ujian membantu model."
+            }
+          ]
+        },
+        {
+          "id": "rbt-1012",
+          "ages": "10–12",
+          "title": "Sistem dan inovasi",
+          "objectives": [
+            "Rancang penyelesaian, kenal komponen dan nilai impak reka bentuk."
+          ],
+          "lesson": [
+            "Rancang penyelesaian, kenal komponen dan nilai impak reka bentuk."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "Sistem terdiri daripada…",
+              "choices": [
+                "komponen yang bekerjasama",
+                "satu warna sahaja",
+                "bahan tanpa fungsi"
+              ],
+              "answer": 0,
+              "explanation": "Komponen sistem saling berhubung untuk menjalankan fungsi."
+            },
+            {
+              "type": "mcq",
+              "question": "Prototaip ialah…",
+              "choices": [
+                "model awal untuk diuji",
+                "produk yang tidak boleh diubah",
+                "laporan sejarah"
+              ],
+              "answer": 0,
+              "explanation": "Prototaip digunakan untuk menguji idea."
+            },
+            {
+              "type": "mcq",
+              "question": "Reka bentuk lestari mengambil kira…",
+              "choices": [
+                "penggunaan sumber dan kesan alam sekitar",
+                "rupa sahaja",
+                "pembaziran bahan"
+              ],
+              "answer": 0,
+              "explanation": "Reka bentuk lestari mengurangkan kesan negatif."
             }
           ]
         }
       ]
     }
   ],
-  "contentStatus": "Sasaran dikemas kini kepada 10 soalan bagi setiap modul. Penambahan dibuat secara berperingkat; modul Matematik pertama kini mempunyai 10 soalan. Audit automatik pilihan dan indeks jawapan dijalankan. Semua modul masih belum mencapai sasaran; semakan guru dan pemetaan DSKP rasmi diperlukan."
+  "contentStatus": "Kandungan subjek umum ditambah secara awal dengan modul tiga tahap umur dan latihan contoh. Kandungan perlu diperluas, disemak ketepatan dan kesesuaian umur sebelum dianggap lengkap."
 }
