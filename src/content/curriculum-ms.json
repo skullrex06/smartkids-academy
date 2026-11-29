@@ -1,6 +1,6 @@
 {
   "language": "ms-MY",
-  "version": 7,
+  "version": 8,
   "curriculumNote": "Rangka kandungan awal berasaskan KSPK dan KSSR Malaysia. Semakan penjajaran terperinci terhadap dokumen DSKP rasmi perlu dibuat sebelum dilabel lengkap.",
   "ageBands": [
     {
@@ -308,6 +308,28 @@
               ],
               "answer": 2,
               "explanation": "3 × 2 = 6 buku."
+            },
+            {
+              "type": "mcq",
+              "question": "Jadual menunjukkan 4 murid memilih epal dan 7 memilih pisang. Buah manakah lebih popular?",
+              "choices": [
+                "Epal",
+                "Pisang",
+                "Sama banyak"
+              ],
+              "answer": 1,
+              "explanation": "7 lebih besar daripada 4, jadi lebih ramai memilih pisang."
+            },
+            {
+              "type": "mcq",
+              "question": "Jika 1 simbol mewakili 3 buku, 4 simbol mewakili berapa buku?",
+              "choices": [
+                "7",
+                "12",
+                "13"
+              ],
+              "answer": 1,
+              "explanation": "4 × 3 = 12 buku."
             }
           ]
         },
@@ -334,6 +356,28 @@
               ],
               "answer": 1,
               "explanation": "5 × 3 = 15 cm²."
+            },
+            {
+              "type": "mcq",
+              "question": "Perimeter segi empat tepat dengan sisi 6 cm dan 2 cm ialah…",
+              "choices": [
+                "8 cm",
+                "16 cm",
+                "12 cm"
+              ],
+              "answer": 1,
+              "explanation": "6 + 2 + 6 + 2 = 16 cm."
+            },
+            {
+              "type": "mcq",
+              "question": "Luas segi empat tepat 4 cm × 7 cm ialah…",
+              "choices": [
+                "11 cm²",
+                "22 cm²",
+                "28 cm²"
+              ],
+              "answer": 2,
+              "explanation": "Luas = panjang × lebar = 4 × 7 = 28 cm²."
             }
           ]
         },
@@ -360,6 +404,28 @@
               ],
               "answer": 1,
               "explanation": "25 daripada 100 ialah satu perempat."
+            },
+            {
+              "type": "mcq",
+              "question": "10% daripada 80 ialah…",
+              "choices": [
+                "8",
+                "10",
+                "18"
+              ],
+              "answer": 0,
+              "explanation": "10% ialah satu persepuluh; 80 ÷ 10 = 8."
+            },
+            {
+              "type": "mcq",
+              "question": "50% bersamaan…",
+              "choices": [
+                "1/4",
+                "1/2",
+                "3/4"
+              ],
+              "answer": 1,
+              "explanation": "50 daripada 100 bersamaan satu perdua."
             }
           ]
         },
@@ -384,6 +450,28 @@
               ],
               "answer": 1,
               "explanation": "Selepas 59 ialah 60."
+            },
+            {
+              "type": "mcq",
+              "question": "Dalam nombor 72, digit 7 mewakili…",
+              "choices": [
+                "7 sa",
+                "7 puluh",
+                "7 ratus"
+              ],
+              "answer": 1,
+              "explanation": "Digit 7 berada pada tempat puluh, jadi nilainya 70."
+            },
+            {
+              "type": "mcq",
+              "question": "Nombor manakah lebih kecil daripada 46?",
+              "choices": [
+                "64",
+                " forty-seven",
+                "39"
+              ],
+              "answer": 2,
+              "explanation": "39 lebih kecil daripada 46."
             }
           ]
         },
@@ -408,6 +496,28 @@
               ],
               "answer": 1,
               "explanation": "RM2.00 + RM1.50 = RM3.50."
+            },
+            {
+              "type": "mcq",
+              "question": "RM5.00 − RM2.30 = ?",
+              "choices": [
+                "RM2.70",
+                "RM3.70",
+                "RM7.30"
+              ],
+              "answer": 0,
+              "explanation": "RM5.00 − RM2.00 = RM3.00; tolak RM0.30 menjadi RM2.70."
+            },
+            {
+              "type": "mcq",
+              "question": "Dua keping RM1 dan satu syiling 50 sen berjumlah…",
+              "choices": [
+                "RM1.50",
+                "RM2.50",
+                "RM3.50"
+              ],
+              "answer": 1,
+              "explanation": "RM1 + RM1 + RM0.50 = RM2.50."
             }
           ]
         },
@@ -2324,5 +2434,5 @@
       ]
     }
   ],
-  "contentStatus": "Kandungan sedang diperdalam secara berperingkat. Lima modul Matematik pertama kini mempunyai latihan tambahan. Keseluruhan kurikulum belum selesai dan masih memerlukan semakan guru serta pemetaan DSKP rasmi."
+  "contentStatus": "Kandungan sedang diperdalam. Modul Matematik seterusnya ditambah latihan; keseluruhan kurikulum belum selesai. Semakan guru dan pemetaan DSKP rasmi masih diperlukan."
 }
