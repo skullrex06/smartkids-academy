@@ -1,6 +1,6 @@
 {
   "language": "ms-MY",
-  "version": 3,
+  "version": 4,
   "curriculumNote": "Rangka kandungan awal berasaskan KSPK dan KSSR Malaysia. Semakan penjajaran terperinci terhadap dokumen DSKP rasmi perlu dibuat sebelum dilabel lengkap.",
   "ageBands": [
     {
@@ -396,6 +396,117 @@
               "explanation": "4 × 3 × 2 = 24 cm³."
             }
           ]
+        },
+        {
+          "id": "math-preschool-patterns",
+          "ages": "4–6",
+          "title": "Corak dan susunan",
+          "objectives": [
+            "Mengecam corak berulang",
+            "Melanjutkan corak menggunakan bentuk atau warna"
+          ],
+          "lesson": [
+            "Perhatikan unit yang berulang dalam corak.",
+            "Kenal pasti apa yang datang selepasnya dengan mengulang unit yang sama."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "Merah, biru, merah, biru, merah, __",
+              "choices": [
+                "Merah",
+                "Biru",
+                "Hijau"
+              ],
+              "answer": 1,
+              "explanation": "Corak merah-biru berulang; selepas merah ialah biru."
+            },
+            {
+              "type": "mcq",
+              "question": "Bulatan, segi tiga, bulatan, segi tiga, __",
+              "choices": [
+                "Bulatan",
+                "Segi empat",
+                "Segi tiga"
+              ],
+              "answer": 0,
+              "explanation": "Bentuk berulang secara berselang-seli."
+            }
+          ]
+        },
+        {
+          "id": "math-y2-multiplication",
+          "ages": "7–9",
+          "title": "Pendaraban sebagai kumpulan sama banyak",
+          "objectives": [
+            "Mewakilkan pendaraban menggunakan kumpulan sama banyak",
+            "Menghubungkan tambah berulang dengan pendaraban"
+          ],
+          "lesson": [
+            "3 kumpulan yang mempunyai 4 objek setiap satu boleh ditulis sebagai 4 + 4 + 4 atau 3 × 4.",
+            "Kira bilangan kumpulan dan bilangan objek dalam setiap kumpulan."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "4 kumpulan dengan 2 guli setiap kumpulan mempunyai…",
+              "choices": [
+                "6 guli",
+                "8 guli",
+                "10 guli"
+              ],
+              "answer": 1,
+              "explanation": "4 × 2 = 8 guli."
+            },
+            {
+              "type": "mcq",
+              "question": "5 + 5 + 5 bersamaan…",
+              "choices": [
+                "3 × 5",
+                "5 × 2",
+                "3 + 5"
+              ],
+              "answer": 0,
+              "explanation": "Tiga kumpulan lima ialah 3 × 5."
+            }
+          ]
+        },
+        {
+          "id": "math-y3-division",
+          "ages": "7–9",
+          "title": "Pembahagian sama rata",
+          "objectives": [
+            "Membahagi objek kepada kumpulan sama banyak",
+            "Menghubungkan pembahagian dengan pendaraban"
+          ],
+          "lesson": [
+            "Pembahagian sama rata bermaksud setiap kumpulan menerima bilangan yang sama.",
+            "Gunakan pendaraban untuk menyemak hasil bahagi."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "12 gula-gula dibahagi sama rata kepada 3 orang. Setiap orang mendapat…",
+              "choices": [
+                "3",
+                "4",
+                "5"
+              ],
+              "answer": 1,
+              "explanation": "12 ÷ 3 = 4."
+            },
+            {
+              "type": "mcq",
+              "question": "Jika 4 × 3 = 12, maka 12 ÷ 4 = …",
+              "choices": [
+                "2",
+                "3",
+                "4"
+              ],
+              "answer": 1,
+              "explanation": "Pendaraban dan pembahagian ialah operasi berkaitan."
+            }
+          ]
         }
       ]
     },
@@ -752,6 +863,117 @@
               ],
               "answer": 1,
               "explanation": "Permulaan ayat dan nama tempat Johor menggunakan huruf besar."
+            }
+          ]
+        },
+        {
+          "id": "eng-preschool-rhymes",
+          "ages": "4–6",
+          "title": "Bunyi dan rima mudah",
+          "objectives": [
+            "Mendengar perkataan yang berima",
+            "Mengecam bunyi akhir yang serupa"
+          ],
+          "lesson": [
+            "Perkataan berima mempunyai bunyi akhir yang sama atau hampir sama.",
+            "Dengar bunyi perkataan, bukan hanya lihat ejaannya."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "Which word rhymes with 'cat'?",
+              "choices": [
+                "Hat",
+                "Cup",
+                "Sun"
+              ],
+              "answer": 0,
+              "explanation": "Cat dan hat mempunyai bunyi akhir yang sama."
+            },
+            {
+              "type": "mcq",
+              "question": "Which pair rhymes?",
+              "choices": [
+                "Dog–log",
+                "Pen–sun",
+                "Book–car"
+              ],
+              "answer": 0,
+              "explanation": "Dog dan log berima."
+            }
+          ]
+        },
+        {
+          "id": "eng-y2-pronouns",
+          "ages": "7–9",
+          "title": "Kata ganti nama",
+          "objectives": [
+            "Mengenal kata ganti nama asas",
+            "Menggantikan kata nama dengan kata ganti nama yang sesuai"
+          ],
+          "lesson": [
+            "He digunakan untuk lelaki; she untuk perempuan; it untuk benda atau haiwan apabila jantina tidak dinyatakan; they untuk jamak.",
+            "Pilih kata ganti nama yang sepadan dengan orang atau benda yang dirujuk."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "Aina is my friend. ___ is kind.",
+              "choices": [
+                "He",
+                "She",
+                "It"
+              ],
+              "answer": 1,
+              "explanation": "She merujuk kepada Aina dalam ayat ini."
+            },
+            {
+              "type": "mcq",
+              "question": "The books are new. ___ are on the table.",
+              "choices": [
+                "They",
+                "It",
+                "He"
+              ],
+              "answer": 0,
+              "explanation": "They digunakan untuk kata nama jamak."
+            }
+          ]
+        },
+        {
+          "id": "eng-y3-adjectives",
+          "ages": "7–9",
+          "title": "Kata adjektif",
+          "objectives": [
+            "Mengenal perkataan yang menerangkan kata nama",
+            "Memilih adjektif sesuai mengikut konteks"
+          ],
+          "lesson": [
+            "Kata adjektif menerangkan ciri seperti saiz, warna atau perasaan.",
+            "Letakkan adjektif sebelum kata nama dalam contoh mudah: a red ball."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "Which word describes the ball in 'a red ball'?",
+              "choices": [
+                "a",
+                "red",
+                "ball"
+              ],
+              "answer": 1,
+              "explanation": "Red menerangkan warna bola."
+            },
+            {
+              "type": "mcq",
+              "question": "Choose the best adjective: The elephant is ___.",
+              "choices": [
+                "large",
+                "quickly",
+                "jump"
+              ],
+              "answer": 0,
+              "explanation": "Large menerangkan saiz gajah."
             }
           ]
         }
@@ -1112,6 +1334,117 @@
               "explanation": "Jantung mengepam darah ke seluruh badan."
             }
           ]
+        },
+        {
+          "id": "sci-preschool-weather",
+          "ages": "4–6",
+          "title": "Pemerhatian cuaca",
+          "objectives": [
+            "Mengenal keadaan cuaca biasa",
+            "Memilih pakaian sesuai berdasarkan cuaca"
+          ],
+          "lesson": [
+            "Cuaca boleh cerah, hujan atau berangin.",
+            "Perhatikan keadaan di luar bersama orang dewasa dan pilih pakaian yang sesuai."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "Apakah yang sesuai dibawa ketika hujan?",
+              "choices": [
+                "Payung",
+                "Cermin mata renang",
+                "Kipas"
+              ],
+              "answer": 0,
+              "explanation": "Payung membantu melindungi daripada hujan."
+            },
+            {
+              "type": "mcq",
+              "question": "Langit gelap dan hujan turun. Cuaca ialah…",
+              "choices": [
+                "Hujan",
+                "Cerah",
+                "Bersalji"
+              ],
+              "answer": 0,
+              "explanation": "Hujan sedang turun, jadi cuaca hujan."
+            }
+          ]
+        },
+        {
+          "id": "sci-y2-senses",
+          "ages": "7–9",
+          "title": "Deria dan maklumat",
+          "objectives": [
+            "Menghubungkan deria dengan maklumat yang diterima",
+            "Mengamalkan keselamatan ketika menggunakan deria"
+          ],
+          "lesson": [
+            "Deria membantu mengumpul maklumat tentang persekitaran.",
+            "Jangan merasa atau menghidu bahan yang tidak diketahui; minta bantuan orang dewasa."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "Deria manakah membantu mengenal bunyi siren?",
+              "choices": [
+                "Pendengaran",
+                "Penglihatan",
+                "Rasa"
+              ],
+              "answer": 0,
+              "explanation": "Telinga mengesan bunyi siren."
+            },
+            {
+              "type": "mcq",
+              "question": "Apakah tindakan selamat terhadap bahan yang tidak dikenali?",
+              "choices": [
+                "Merasa sedikit",
+                "Menghidu dekat-dekat",
+                "Tidak menyentuh atau merasa dan bertanya orang dewasa"
+              ],
+              "answer": 2,
+              "explanation": "Bahan tidak dikenali mungkin berbahaya; minta bantuan orang dewasa."
+            }
+          ]
+        },
+        {
+          "id": "sci-y3-weather-water",
+          "ages": "7–9",
+          "title": "Air dan perubahan keadaan",
+          "objectives": [
+            "Memerhati perubahan air apabila dipanaskan atau disejukkan",
+            "Mengenal penyejatan dan pemeluwapan secara asas"
+          ],
+          "lesson": [
+            "Air boleh berubah keadaan apabila menerima atau kehilangan haba.",
+            "Penyejatan ialah perubahan cecair menjadi gas; pemeluwapan ialah gas menjadi cecair."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "Titisan air di luar gelas berisi air sejuk terbentuk apabila wap air…",
+              "choices": [
+                "Memeluwap",
+                "Membeku terus",
+                "Hilang"
+              ],
+              "answer": 0,
+              "explanation": "Wap air di udara menyejuk lalu memeluwap menjadi titisan."
+            },
+            {
+              "type": "mcq",
+              "question": "Air yang berubah menjadi wap melalui pemanasan mengalami…",
+              "choices": [
+                "Penyejatan",
+                "Pembekuan",
+                "Peleburan"
+              ],
+              "answer": 0,
+              "explanation": "Penyejatan ialah perubahan cecair kepada gas."
+            }
+          ]
         }
       ]
     },
@@ -1470,9 +1803,120 @@
               "explanation": "Melaporkan kerosakan membantu pihak berkenaan membaikinya."
             }
           ]
+        },
+        {
+          "id": "wau-preschool-healthy",
+          "ages": "4–6",
+          "title": "Amalan hidup sihat",
+          "objectives": [
+            "Mengenal amalan kebersihan diri",
+            "Memilih tabiat yang menjaga kesihatan"
+          ],
+          "lesson": [
+            "Basuh tangan dengan sabun sebelum makan dan selepas menggunakan tandas.",
+            "Makan pelbagai makanan, minum air dan dapatkan rehat yang cukup."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "Bilakah kita patut membasuh tangan dengan sabun?",
+              "choices": [
+                "Sebelum makan",
+                "Hanya apabila tangan kelihatan kotor",
+                "Tidak perlu"
+              ],
+              "answer": 0,
+              "explanation": "Basuh tangan sebelum makan membantu mengurangkan kuman."
+            },
+            {
+              "type": "mcq",
+              "question": "Apakah pilihan minuman harian yang baik?",
+              "choices": [
+                "Air kosong",
+                "Minuman terlalu manis setiap kali",
+                "Minuman tenaga"
+              ],
+              "answer": 0,
+              "explanation": "Air kosong membantu memenuhi keperluan cecair badan."
+            }
+          ]
+        },
+        {
+          "id": "wau-y2-transport",
+          "ages": "7–9",
+          "title": "Pengangkutan dan keselamatan jalan raya",
+          "objectives": [
+            "Mengenal jenis pengangkutan",
+            "Mengamalkan langkah keselamatan asas"
+          ],
+          "lesson": [
+            "Pengangkutan darat, air dan udara mempunyai kegunaan berbeza.",
+            "Gunakan lintasan yang sesuai, lihat kiri dan kanan, serta ikut arahan orang dewasa."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "Di manakah tempat yang lebih selamat untuk melintas jalan?",
+              "choices": [
+                "Lintasan pejalan kaki",
+                "Di antara kereta yang bergerak",
+                "Di selekoh"
+              ],
+              "answer": 0,
+              "explanation": "Gunakan lintasan pejalan kaki dan ikut isyarat serta arahan keselamatan."
+            },
+            {
+              "type": "mcq",
+              "question": "Apakah alat keselamatan yang perlu dipakai ketika menaiki kereta?",
+              "choices": [
+                "Tali pinggang keledar",
+                "Topi keledar basikal sahaja",
+                "Sarung tangan"
+              ],
+              "answer": 0,
+              "explanation": "Tali pinggang keledar membantu melindungi penumpang."
+            }
+          ]
+        },
+        {
+          "id": "wau-y3-resources",
+          "ages": "7–9",
+          "title": "Sumber semula jadi",
+          "objectives": [
+            "Mengenal sumber semula jadi",
+            "Menerangkan cara menggunakan sumber secara berhemah"
+          ],
+          "lesson": [
+            "Air, tanah, hutan dan mineral ialah sumber semula jadi.",
+            "Gunakan air dan elektrik dengan cermat; elakkan pembaziran."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "Yang manakah sumber semula jadi?",
+              "choices": [
+                "Air sungai",
+                "Botol plastik buatan",
+                "Meja kayu yang siap"
+              ],
+              "answer": 0,
+              "explanation": "Air sungai ialah sumber semula jadi."
+            },
+            {
+              "type": "mcq",
+              "question": "Cara menjimatkan air ialah…",
+              "choices": [
+                "Menutup paip ketika tidak digunakan",
+                "Membiarkan paip terbuka",
+                "Mencuci satu benda berulang kali tanpa sebab"
+              ],
+              "answer": 0,
+              "explanation": "Menutup paip mengelakkan pembaziran air."
+            }
+          ]
         }
       ]
     }
   ],
-  "contentStatus": "Kandungan diperluas dengan modul contoh mengikut Tahun 1–6; perlu semakan dan pemetaan DSKP rasmi."
+  "contentStatus": "Kandungan Bahasa Melayu diperluas; belum disemak silang secara menyeluruh dengan DSKP rasmi."
 }
