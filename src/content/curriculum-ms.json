@@ -1,6 +1,6 @@
 {
   "language": "ms-MY",
-  "version": 2,
+  "version": 3,
   "curriculumNote": "Rangka kandungan awal berasaskan KSPK dan KSSR Malaysia. Semakan penjajaran terperinci terhadap dokumen DSKP rasmi perlu dibuat sebelum dilabel lengkap.",
   "ageBands": [
     {
@@ -252,6 +252,150 @@
               "explanation": "25 daripada 100 ialah satu perempat."
             }
           ]
+        },
+        {
+          "id": "math-y1-number",
+          "ages": "Tahun 1",
+          "title": "Nilai nombor hingga 100",
+          "objectives": [
+            "Membaca dan menulis nombor hingga 100; membandingkan nombor."
+          ],
+          "lesson": [
+            "Dua digit mempunyai puluh dan sa. Dalam 46, terdapat 4 puluh dan 6 sa."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "Nombor selepas 59 ialah…",
+              "choices": [
+                "58",
+                "60",
+                "69"
+              ],
+              "answer": 1,
+              "explanation": "Selepas 59 ialah 60."
+            }
+          ]
+        },
+        {
+          "id": "math-y2-money",
+          "ages": "Tahun 2",
+          "title": "Wang dan nilai",
+          "objectives": [
+            "Mengenal nilai wang Malaysia; menyelesaikan tambah wang mudah."
+          ],
+          "lesson": [
+            "Gabungkan nilai wang untuk mencari jumlah. Pastikan unit ringgit dan sen ditulis dengan betul."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "RM2 + RM1.50 = ?",
+              "choices": [
+                "RM2.50",
+                "RM3.50",
+                "RM4.50"
+              ],
+              "answer": 1,
+              "explanation": "RM2.00 + RM1.50 = RM3.50."
+            }
+          ]
+        },
+        {
+          "id": "math-y3-time",
+          "ages": "Tahun 3",
+          "title": "Masa dan tempoh",
+          "objectives": [
+            "Membaca jam; mengira tempoh mudah."
+          ],
+          "lesson": [
+            "Satu jam bersamaan 60 minit. Kira dari masa mula ke masa tamat."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "Dari 2:00 hingga 3:30 ialah…",
+              "choices": [
+                "30 minit",
+                "1 jam 30 minit",
+                "2 jam"
+              ],
+              "answer": 1,
+              "explanation": "Dari 2:00 ke 3:00 satu jam, kemudian 30 minit lagi."
+            }
+          ]
+        },
+        {
+          "id": "math-y4-fractions",
+          "ages": "Tahun 4",
+          "title": "Tambah pecahan penyebut sama",
+          "objectives": [
+            "Menambah pecahan mudah yang mempunyai penyebut sama."
+          ],
+          "lesson": [
+            "Apabila penyebut sama, tambah pengangka dan kekalkan penyebut."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "2/7 + 3/7 = ?",
+              "choices": [
+                "5/7",
+                "5/14",
+                "6/7"
+              ],
+              "answer": 0,
+              "explanation": "Tambah pengangka: 2 + 3 = 5; penyebut kekal 7."
+            }
+          ]
+        },
+        {
+          "id": "math-y5-decimal",
+          "ages": "Tahun 5",
+          "title": "Operasi perpuluhan",
+          "objectives": [
+            "Menambah perpuluhan dengan menyusun nilai tempat."
+          ],
+          "lesson": [
+            "Susun titik perpuluhan sebaris sebelum menambah."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "1.25 + 0.5 = ?",
+              "choices": [
+                "1.30",
+                "1.75",
+                "1.75"
+              ],
+              "answer": 1,
+              "explanation": "0.5 ialah 0.50; 1.25 + 0.50 = 1.75."
+            }
+          ]
+        },
+        {
+          "id": "math-y6-volume",
+          "ages": "Tahun 6",
+          "title": "Isi padu kuboid",
+          "objectives": [
+            "Mengira isi padu menggunakan panjang, lebar dan tinggi."
+          ],
+          "lesson": [
+            "Isi padu kuboid = panjang × lebar × tinggi; unitnya kubik."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "Kuboid 4 cm × 3 cm × 2 cm mempunyai isi padu…",
+              "choices": [
+                "9 cm³",
+                "24 cm³",
+                "24 cm²"
+              ],
+              "answer": 1,
+              "explanation": "4 × 3 × 2 = 24 cm³."
+            }
+          ]
         }
       ]
     },
@@ -464,6 +608,150 @@
               ],
               "answer": 0,
               "explanation": "Menguap dan menggosok mata ialah petunjuk mengantuk."
+            }
+          ]
+        },
+        {
+          "id": "eng-y1-sightwords",
+          "ages": "Tahun 1",
+          "title": "Perkataan lazim",
+          "objectives": [
+            "Mengecam perkataan lazim dalam ayat ringkas."
+          ],
+          "lesson": [
+            "Baca perkataan mengikut konteks ayat, bukan meneka daripada huruf pertama sahaja."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "Choose the correct word: I ___ a cat.",
+              "choices": [
+                "see",
+                "blue",
+                "under"
+              ],
+              "answer": 0,
+              "explanation": "'See' melengkapkan ayat dengan makna yang sesuai."
+            }
+          ]
+        },
+        {
+          "id": "eng-y2-plurals",
+          "ages": "Tahun 2",
+          "title": "Kata nama tunggal dan jamak",
+          "objectives": [
+            "Mengenal bentuk jamak kata nama biasa."
+          ],
+          "lesson": [
+            "Banyak kata nama ditambah -s untuk menunjukkan lebih daripada satu; ada bentuk tidak sekata."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "One book, two…",
+              "choices": [
+                "book",
+                "books",
+                "bookes"
+              ],
+              "answer": 1,
+              "explanation": "Bentuk jamak biasa bagi book ialah books."
+            }
+          ]
+        },
+        {
+          "id": "eng-y3-past",
+          "ages": "Tahun 3",
+          "title": "Kata kerja lampau",
+          "objectives": [
+            "Menggunakan kata kerja lampau biasa dalam ayat."
+          ],
+          "lesson": [
+            "Kata kerja biasa sering menerima -ed untuk tindakan yang telah berlaku."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "Yesterday, they ___ football.",
+              "choices": [
+                "play",
+                "played",
+                "playing"
+              ],
+              "answer": 1,
+              "explanation": "'Yesterday' menunjukkan masa lampau; played ialah bentuk lampau."
+            }
+          ]
+        },
+        {
+          "id": "eng-y4-connectors",
+          "ages": "Tahun 4",
+          "title": "Kata hubung sebab dan akibat",
+          "objectives": [
+            "Menghubungkan idea menggunakan because dan so."
+          ],
+          "lesson": [
+            "Because memperkenalkan sebab; so memperkenalkan hasil."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "It rained, ___ we stayed inside.",
+              "choices": [
+                "because",
+                "so",
+                "but"
+              ],
+              "answer": 1,
+              "explanation": "'So' memperkenalkan hasil daripada hujan."
+            }
+          ]
+        },
+        {
+          "id": "eng-y5-comprehension",
+          "ages": "Tahun 5",
+          "title": "Mengenal idea utama",
+          "objectives": [
+            "Mengenal idea utama dan butiran sokongan dalam petikan."
+          ],
+          "lesson": [
+            "Idea utama menerangkan perkara paling penting; butiran menyokongnya."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "Which sentence best states the main idea of a paragraph about recycling?",
+              "choices": [
+                "A minor example",
+                "The paragraph's central message",
+                "An unrelated detail"
+              ],
+              "answer": 1,
+              "explanation": "Idea utama ialah mesej pusat yang disokong oleh butiran."
+            }
+          ]
+        },
+        {
+          "id": "eng-y6-editing",
+          "ages": "Tahun 6",
+          "title": "Menyunting ayat",
+          "objectives": [
+            "Mengesan kesalahan asas huruf besar dan tanda baca."
+          ],
+          "lesson": [
+            "Nama khas dan permulaan ayat menggunakan huruf besar; ayat penyata berakhir dengan noktah."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "Choose the correctly written sentence.",
+              "choices": [
+                "my friend lives in johor",
+                "My friend lives in Johor.",
+                "My Friend lives in johor"
+              ],
+              "answer": 1,
+              "explanation": "Permulaan ayat dan nama tempat Johor menggunakan huruf besar."
             }
           ]
         }
@@ -680,6 +968,150 @@
               "explanation": "Belalang memperoleh tenaga dengan memakan rumput, jadi ia pengguna."
             }
           ]
+        },
+        {
+          "id": "sci-y1-body",
+          "ages": "Tahun 1",
+          "title": "Bahagian tubuh dan fungsi",
+          "objectives": [
+            "Memadankan bahagian tubuh dengan fungsi asas."
+          ],
+          "lesson": [
+            "Bahagian tubuh membantu kita bergerak, mengesan persekitaran dan melakukan aktiviti."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "Bahagian tubuh untuk menghidu ialah…",
+              "choices": [
+                "Hidung",
+                "Telinga",
+                "Lutut"
+              ],
+              "answer": 0,
+              "explanation": "Hidung digunakan untuk menghidu."
+            }
+          ]
+        },
+        {
+          "id": "sci-y2-animal",
+          "ages": "Tahun 2",
+          "title": "Haiwan dan ciri",
+          "objectives": [
+            "Mengelaskan haiwan berdasarkan ciri yang boleh diperhatikan."
+          ],
+          "lesson": [
+            "Haiwan boleh dikelaskan menggunakan ciri seperti penutup badan, cara bergerak atau habitat."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "Haiwan yang mempunyai bulu pelepah ialah…",
+              "choices": [
+                "Ikan",
+                "Ayam",
+                "Kucing"
+              ],
+              "answer": 1,
+              "explanation": "Ayam ialah burung dan mempunyai bulu pelepah."
+            }
+          ]
+        },
+        {
+          "id": "sci-y3-light",
+          "ages": "Tahun 3",
+          "title": "Cahaya dan bayang-bayang",
+          "objectives": [
+            "Menerangkan bagaimana bayang-bayang terbentuk."
+          ],
+          "lesson": [
+            "Bayang-bayang terbentuk apabila objek menghalang cahaya. Saiznya boleh berubah mengikut kedudukan sumber cahaya dan objek."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "Apakah yang diperlukan untuk membentuk bayang-bayang yang jelas?",
+              "choices": [
+                "Cahaya dan objek yang menghalangnya",
+                "Bunyi sahaja",
+                "Air sahaja"
+              ],
+              "answer": 0,
+              "explanation": "Objek menghalang cahaya lalu membentuk bayang-bayang."
+            }
+          ]
+        },
+        {
+          "id": "sci-y4-electricity",
+          "ages": "Tahun 4",
+          "title": "Litar elektrik ringkas",
+          "objectives": [
+            "Mengenal komponen litar dan keperluan litar lengkap."
+          ],
+          "lesson": [
+            "Arus mengalir dalam litar lengkap. Suis terbuka memutuskan laluan arus."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "Mengapa mentol tidak menyala dalam litar terbuka?",
+              "choices": [
+                "Laluan arus terputus",
+                "Bateri terlalu besar",
+                "Wayar menghasilkan cahaya"
+              ],
+              "answer": 0,
+              "explanation": "Litar terbuka mempunyai laluan yang terputus."
+            }
+          ]
+        },
+        {
+          "id": "sci-y5-matter",
+          "ages": "Tahun 5",
+          "title": "Keadaan jirim",
+          "objectives": [
+            "Membezakan pepejal, cecair dan gas berdasarkan sifat."
+          ],
+          "lesson": [
+            "Pepejal mempunyai bentuk tetap; cecair mengikut bentuk bekas; gas memenuhi ruang yang tersedia."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "Bahan yang mengikut bentuk bekas tetapi mempunyai isi padu tetap ialah…",
+              "choices": [
+                "Pepejal",
+                "Cecair",
+                "Gas"
+              ],
+              "answer": 1,
+              "explanation": "Cecair mengikut bentuk bekas dan mempunyai isi padu tetap."
+            }
+          ]
+        },
+        {
+          "id": "sci-y6-human",
+          "ages": "Tahun 6",
+          "title": "Sistem tubuh manusia",
+          "objectives": [
+            "Menerangkan fungsi asas sistem pernafasan dan peredaran darah."
+          ],
+          "lesson": [
+            "Sistem pernafasan mengambil oksigen dan menyingkirkan karbon dioksida. Darah mengangkut bahan ke seluruh badan."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "Organ utama yang mengepam darah ialah…",
+              "choices": [
+                "Paru-paru",
+                "Jantung",
+                "Perut"
+              ],
+              "answer": 1,
+              "explanation": "Jantung mengepam darah ke seluruh badan."
+            }
+          ]
         }
       ]
     },
@@ -894,9 +1326,153 @@
               "explanation": "Menjaga kemudahan membantu semua murid menggunakannya."
             }
           ]
+        },
+        {
+          "id": "wau-y1-school",
+          "ages": "Tahun 1",
+          "title": "Peraturan dan keselamatan sekolah",
+          "objectives": [
+            "Mengenal peraturan yang membantu keselamatan dan pembelajaran."
+          ],
+          "lesson": [
+            "Berjalan di koridor, ikut arahan keselamatan dan minta bantuan guru apabila perlu."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "Apakah tindakan selamat di koridor sekolah?",
+              "choices": [
+                "Berlari laju",
+                "Berjalan dengan tertib",
+                "Menolak rakan"
+              ],
+              "answer": 1,
+              "explanation": "Berjalan dengan tertib mengurangkan risiko terjatuh atau melanggar orang."
+            }
+          ]
+        },
+        {
+          "id": "wau-y2-neighbourhood",
+          "ages": "Tahun 2",
+          "title": "Kawasan kejiranan",
+          "objectives": [
+            "Mengenal tempat dan perkhidmatan di kawasan setempat."
+          ],
+          "lesson": [
+            "Peta kawasan membantu kita mencari kemudahan seperti sekolah, klinik dan kedai."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "Tempat untuk meminjam buku ialah…",
+              "choices": [
+                "Perpustakaan",
+                "Balai bomba",
+                "Klinik"
+              ],
+              "answer": 0,
+              "explanation": "Perpustakaan menyediakan bahan bacaan untuk dipinjam."
+            }
+          ]
+        },
+        {
+          "id": "wau-y3-environment",
+          "ages": "Tahun 3",
+          "title": "Penjagaan alam sekitar",
+          "objectives": [
+            "Memilih amalan yang mengurangkan pencemaran."
+          ],
+          "lesson": [
+            "Kurangkan penggunaan sekali guna, gunakan semula barang dan buang sampah di tempat sesuai."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "Tindakan manakah mengurangkan pencemaran?",
+              "choices": [
+                "Membakar sampah terbuka",
+                "Membuang sampah ke sungai",
+                "Mengasingkan bahan untuk dikitar semula"
+              ],
+              "answer": 2,
+              "explanation": "Pengasingan bahan membantu kitar semula dan mengurangkan sampah."
+            }
+          ]
+        },
+        {
+          "id": "wau-y4-map",
+          "ages": "Tahun 4",
+          "title": "Skala dan simbol peta",
+          "objectives": [
+            "Membaca simbol serta memahami skala mudah."
+          ],
+          "lesson": [
+            "Skala menunjukkan hubungan jarak pada peta dengan jarak sebenar. Semak unit sebelum mengira."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "Jika 1 cm pada peta mewakili 1 km, 3 cm mewakili…",
+              "choices": [
+                "1 km",
+                "2 km",
+                "3 km"
+              ],
+              "answer": 2,
+              "explanation": "Setiap sentimeter mewakili 1 km; 3 cm mewakili 3 km."
+            }
+          ]
+        },
+        {
+          "id": "wau-y5-history",
+          "ages": "Tahun 5",
+          "title": "Sumber sejarah",
+          "objectives": [
+            "Membezakan sumber primer dan sekunder secara asas."
+          ],
+          "lesson": [
+            "Sumber primer berasal daripada zaman atau peristiwa yang dikaji; sumber sekunder menghuraikan atau mentafsir sumber lain."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "Surat asal yang ditulis semasa sesuatu peristiwa ialah…",
+              "choices": [
+                "Sumber primer",
+                "Sumber sekunder",
+                "Peta moden"
+              ],
+              "answer": 0,
+              "explanation": "Surat asal daripada tempoh peristiwa ialah sumber primer."
+            }
+          ]
+        },
+        {
+          "id": "wau-y6-citizenship",
+          "ages": "Tahun 6",
+          "title": "Peranan dan tanggungjawab warga",
+          "objectives": [
+            "Menerangkan kepentingan menghormati undang-undang dan hak orang lain."
+          ],
+          "lesson": [
+            "Tanggungjawab warga termasuk mematuhi peraturan, menghormati kepelbagaian dan menjaga harta awam."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "Apakah contoh menjaga harta awam?",
+              "choices": [
+                "Merosakkan bangku taman",
+                "Melaporkan kerosakan kepada pihak berkenaan",
+                "Menconteng dinding"
+              ],
+              "answer": 1,
+              "explanation": "Melaporkan kerosakan membantu pihak berkenaan membaikinya."
+            }
+          ]
         }
       ]
     }
   ],
-  "contentStatus": "Kandungan awal diperluas; perlu pemetaan DSKP mengikut tahun dan semakan guru sebelum penerbitan."
+  "contentStatus": "Kandungan diperluas dengan modul contoh mengikut Tahun 1–6; perlu semakan dan pemetaan DSKP rasmi."
 }
