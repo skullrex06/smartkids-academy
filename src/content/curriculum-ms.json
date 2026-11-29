@@ -1,6 +1,6 @@
 {
   "language": "ms-MY",
-  "version": 13,
+  "version": 14,
   "curriculumNote": "Rangka kandungan awal berasaskan KSPK dan KSSR Malaysia. Semakan penjajaran terperinci terhadap dokumen DSKP rasmi perlu dibuat sebelum dilabel lengkap.",
   "ageBands": [
     {
@@ -590,6 +590,83 @@
               ],
               "answer": 2,
               "explanation": "Kilometer sesuai untuk jarak yang jauh."
+            },
+            {
+              "type": "mcq",
+              "question": "100 cm bersamaan…",
+              "choices": [
+                "1 m",
+                "10 m",
+                "100 m"
+              ],
+              "answer": 0,
+              "explanation": "100 sentimeter bersamaan 1 meter."
+            },
+            {
+              "type": "mcq",
+              "question": "2 m 30 cm bersamaan berapa sentimeter?",
+              "choices": [
+                "230 cm",
+                "203 cm",
+                "23 cm"
+              ],
+              "answer": 0,
+              "explanation": "2 m = 200 cm; tambah 30 cm menjadi 230 cm."
+            },
+            {
+              "type": "mcq",
+              "question": "Jisim sebiji tembikai paling sesuai diukur dalam…",
+              "choices": [
+                "Gram",
+                "Kilogram",
+                "Sentimeter"
+              ],
+              "answer": 1,
+              "explanation": "Kilogram sesuai untuk jisim yang agak berat."
+            },
+            {
+              "type": "mcq",
+              "question": "Air dalam botol paling sesuai diukur dalam…",
+              "choices": [
+                "Liter atau mililiter",
+                "Kilometer",
+                "Meter"
+              ],
+              "answer": 0,
+              "explanation": "Kapasiti cecair diukur dalam liter atau mililiter."
+            },
+            {
+              "type": "mcq",
+              "question": "Panjang tali 75 cm. Tali kedua 20 cm lebih panjang. Berapa panjang tali kedua?",
+              "choices": [
+                "55 cm",
+                "95 cm",
+                "105 cm"
+              ],
+              "answer": 1,
+              "explanation": "75 + 20 = 95 cm."
+            },
+            {
+              "type": "mcq",
+              "question": "Antara 1 kg dan 500 g, yang manakah lebih berat?",
+              "choices": [
+                "1 kg",
+                "500 g",
+                "Sama berat"
+              ],
+              "answer": 0,
+              "explanation": "1 kg bersamaan 1000 g, lebih berat daripada 500 g."
+            },
+            {
+              "type": "mcq",
+              "question": "Sebuah meja panjang 1.2 m. Berapa sentimeter?",
+              "choices": [
+                "12 cm",
+                "120 cm",
+                "1200 cm"
+              ],
+              "answer": 1,
+              "explanation": "1.2 m × 100 = 120 cm."
             }
           ]
         },
@@ -638,6 +715,83 @@
               ],
               "answer": 1,
               "explanation": "4 × 3 = 12 buku."
+            },
+            {
+              "type": "mcq",
+              "question": "Bilangan buku: Isnin 5, Selasa 8. Berapa buku lebih banyak pada Selasa?",
+              "choices": [
+                "3",
+                "13",
+                "4"
+              ],
+              "answer": 0,
+              "explanation": "8 − 5 = 3 buku."
+            },
+            {
+              "type": "mcq",
+              "question": "Dalam carta, 1 gambar mewakili 5 murid. 6 gambar mewakili…",
+              "choices": [
+                "11 murid",
+                "30 murid",
+                "35 murid"
+              ],
+              "answer": 1,
+              "explanation": "6 × 5 = 30 murid."
+            },
+            {
+              "type": "mcq",
+              "question": "Data: 2, 4, 4, 7. Nilai yang paling kerap muncul ialah…",
+              "choices": [
+                "2",
+                "4",
+                "7"
+              ],
+              "answer": 1,
+              "explanation": "Nombor 4 muncul dua kali, paling kerap."
+            },
+            {
+              "type": "mcq",
+              "question": "Kelas A mengumpul 12 tin, kelas B 9 tin. Jumlah tin?",
+              "choices": [
+                "21",
+                "3",
+                "108"
+              ],
+              "answer": 0,
+              "explanation": "12 + 9 = 21 tin."
+            },
+            {
+              "type": "mcq",
+              "question": "Carta menunjukkan 15 murid suka bola dan 10 suka badminton. Berapa jumlah murid?",
+              "choices": [
+                "5",
+                "25",
+                "150"
+              ],
+              "answer": 1,
+              "explanation": "15 + 10 = 25 murid."
+            },
+            {
+              "type": "mcq",
+              "question": "Data suhu: 28°C, 30°C, 27°C. Suhu tertinggi ialah…",
+              "choices": [
+                "27°C",
+                "28°C",
+                "30°C"
+              ],
+              "answer": 2,
+              "explanation": "30°C ialah nilai paling tinggi."
+            },
+            {
+              "type": "mcq",
+              "question": "Jika 1 simbol mewakili 4 orang, 5 simbol dan separuh simbol mewakili…",
+              "choices": [
+                "18 orang",
+                "20 orang",
+                "22 orang"
+              ],
+              "answer": 0,
+              "explanation": "5.5 × 4 = 22; pilihan yang betul ialah 22 orang."
             }
           ]
         },
@@ -686,6 +840,83 @@
               ],
               "answer": 2,
               "explanation": "Luas = panjang × lebar = 4 × 7 = 28 cm²."
+            },
+            {
+              "type": "mcq",
+              "question": "Perimeter segi empat sama bersisi 7 cm ialah…",
+              "choices": [
+                "14 cm",
+                "28 cm",
+                "49 cm"
+              ],
+              "answer": 1,
+              "explanation": "Perimeter = 4 × 7 = 28 cm."
+            },
+            {
+              "type": "mcq",
+              "question": "Luas segi empat sama bersisi 6 cm ialah…",
+              "choices": [
+                "24 cm²",
+                "36 cm²",
+                "12 cm²"
+              ],
+              "answer": 1,
+              "explanation": "Luas = 6 × 6 = 36 cm²."
+            },
+            {
+              "type": "mcq",
+              "question": "Perimeter segi tiga dengan sisi 5 cm, 6 cm dan 8 cm ialah…",
+              "choices": [
+                "19 cm",
+                "30 cm",
+                "48 cm"
+              ],
+              "answer": 0,
+              "explanation": "5 + 6 + 8 = 19 cm."
+            },
+            {
+              "type": "mcq",
+              "question": "Luas segi empat tepat 9 m × 4 m ialah…",
+              "choices": [
+                "13 m²",
+                "26 m²",
+                "36 m²"
+              ],
+              "answer": 2,
+              "explanation": "9 × 4 = 36 m²."
+            },
+            {
+              "type": "mcq",
+              "question": "Perimeter segi empat tepat panjang 10 cm, lebar 3 cm ialah…",
+              "choices": [
+                "13 cm",
+                "26 cm",
+                "30 cm"
+              ],
+              "answer": 1,
+              "explanation": "2 × (10 + 3) = 26 cm."
+            },
+            {
+              "type": "mcq",
+              "question": "Sebuah taman berbentuk segi empat sama mempunyai perimeter 40 m. Panjang satu sisi ialah…",
+              "choices": [
+                "10 m",
+                "20 m",
+                "40 m"
+              ],
+              "answer": 0,
+              "explanation": "40 ÷ 4 = 10 m."
+            },
+            {
+              "type": "mcq",
+              "question": "Luas bentuk gabungan dua segi empat tepat 3×4 cm dan 2×4 cm yang tidak bertindih ialah…",
+              "choices": [
+                "14 cm²",
+                "20 cm²",
+                "24 cm²"
+              ],
+              "answer": 1,
+              "explanation": "Jumlah luas ialah 12 + 8 = 20 cm²."
             }
           ]
         },
