@@ -6,7 +6,7 @@
     {
       "id": "preschool-4-6",
       "ages": "4–6",
-      "stage": "KSPK / Prasekolah",
+      "stage": "Early learning",
       "focus": [
         "asas bahasa dan komunikasi",
         "nombor dan operasi awal",
@@ -17,7 +17,7 @@
     {
       "id": "primary-7-9",
       "ages": "7–9",
-      "stage": "KSSR Tahun 1–3",
+      "stage": "Lower primary",
       "focus": [
         "literasi membaca dan menulis",
         "operasi nombor dan penyelesaian masalah",
@@ -28,7 +28,7 @@
     {
       "id": "primary-10-12",
       "ages": "10–12",
-      "stage": "KSSR Tahun 4–6",
+      "stage": "Upper primary",
       "focus": [
         "pemahaman dan penulisan",
         "pecahan, perpuluhan, ukuran dan data",
