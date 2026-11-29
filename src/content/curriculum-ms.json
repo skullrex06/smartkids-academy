@@ -1,6 +1,6 @@
 {
   "language": "ms-MY",
-  "version": 16,
+  "version": 17,
   "curriculumNote": "Rangka kandungan awal berasaskan KSPK dan KSSR Malaysia. Semakan penjajaran terperinci terhadap dokumen DSKP rasmi perlu dibuat sebelum dilabel lengkap.",
   "ageBands": [
     {
@@ -1139,7 +1139,7 @@
               "choices": [
                 "58",
                 "85",
-                "ск 80"
+                "80"
               ],
               "answer": 1,
               "explanation": "85 lebih besar daripada 80 dan 58."
@@ -1161,7 +1161,7 @@
               "choices": [
                 "26",
                 "62",
-                " sech2"
+                "72"
               ],
               "answer": 1,
               "explanation": "Enam puluh dua ditulis sebagai 62."
