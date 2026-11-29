@@ -1,6 +1,6 @@
 {
   "language": "ms-MY",
-  "version": 6,
+  "version": 7,
   "curriculumNote": "Rangka kandungan awal berasaskan KSPK dan KSSR Malaysia. Semakan penjajaran terperinci terhadap dokumen DSKP rasmi perlu dibuat sebelum dilabel lengkap.",
   "ageBands": [
     {
@@ -66,6 +66,28 @@
               ],
               "answer": 1,
               "explanation": "Kira satu, dua, tiga. Kumpulan itu mempunyai 3 objek."
+            },
+            {
+              "type": "mcq",
+              "question": "Ada 5 biji epal. Berapa biji epal semuanya?",
+              "choices": [
+                "4",
+                "5",
+                "6"
+              ],
+              "answer": 1,
+              "explanation": "Kiraan satu demi satu menunjukkan terdapat 5 biji epal."
+            },
+            {
+              "type": "mcq",
+              "question": "Kumpulan 2 objek dan kumpulan 4 objek: kumpulan manakah lebih banyak?",
+              "choices": [
+                "Kumpulan 2 objek",
+                "Kumpulan 4 objek",
+                "Sama banyak"
+              ],
+              "answer": 1,
+              "explanation": "Empat lebih banyak daripada dua."
             }
           ]
         },
@@ -93,6 +115,28 @@
               ],
               "answer": 1,
               "explanation": "20 + 10 = 30 dan 4 + 3 = 7. Jumlahnya 37."
+            },
+            {
+              "type": "mcq",
+              "question": "36 + 22 = ?",
+              "choices": [
+                "48",
+                "58",
+                "68"
+              ],
+              "answer": 1,
+              "explanation": "30 + 20 = 50 dan 6 + 2 = 8. Jumlahnya 58."
+            },
+            {
+              "type": "mcq",
+              "question": "50 − 17 = ?",
+              "choices": [
+                "33",
+                "37",
+                "43"
+              ],
+              "answer": 0,
+              "explanation": "50 − 10 = 40, kemudian 40 − 7 = 33."
             }
           ]
         },
@@ -120,6 +164,28 @@
               ],
               "answer": 1,
               "explanation": "Satu daripada dua bahagian sama besar ialah 0.5 daripada keseluruhan."
+            },
+            {
+              "type": "mcq",
+              "question": "Pecahan manakah sama nilai dengan 1/2?",
+              "choices": [
+                "2/4",
+                "1/3",
+                "3/5"
+              ],
+              "answer": 0,
+              "explanation": "Dua daripada empat bahagian sama besar bersamaan separuh."
+            },
+            {
+              "type": "mcq",
+              "question": "Dalam pecahan 3/8, nombor 8 menunjukkan…",
+              "choices": [
+                "Bahagian yang diambil",
+                "Jumlah bahagian sama besar",
+                "Jumlah keseluruhan objek yang berlainan"
+              ],
+              "answer": 1,
+              "explanation": "Penyebut menunjukkan jumlah bahagian sama besar."
             }
           ]
         },
@@ -146,6 +212,28 @@
               ],
               "answer": 1,
               "explanation": "Segi tiga mempunyai tiga sisi."
+            },
+            {
+              "type": "mcq",
+              "question": "Bentuk manakah tiada bucu?",
+              "choices": [
+                "Segi tiga",
+                "Bulatan",
+                "Segi empat"
+              ],
+              "answer": 1,
+              "explanation": "Bulatan tidak mempunyai bucu."
+            },
+            {
+              "type": "mcq",
+              "question": "Jika bola berada di dalam kotak, bola itu berada…",
+              "choices": [
+                "Di luar kotak",
+                "Di atas kotak",
+                "Di dalam kotak"
+              ],
+              "answer": 2,
+              "explanation": "Perkataan di dalam menerangkan bola berada dalam ruang kotak."
             }
           ]
         },
@@ -172,6 +260,28 @@
               ],
               "answer": 0,
               "explanation": "Panjang pensel biasanya diukur dalam sentimeter."
+            },
+            {
+              "type": "mcq",
+              "question": "Pembaris menunjukkan panjang pemadam dari 0 cm hingga 5 cm. Berapakah panjang pemadam?",
+              "choices": [
+                "3 cm",
+                "5 cm",
+                "8 cm"
+              ],
+              "answer": 1,
+              "explanation": "Panjang dibaca daripada tanda sifar hingga hujung objek, iaitu 5 cm."
+            },
+            {
+              "type": "mcq",
+              "question": "Unit manakah sesuai untuk mengukur jarak antara dua bandar?",
+              "choices": [
+                "Sentimeter",
+                "Meter",
+                "Kilometer"
+              ],
+              "answer": 2,
+              "explanation": "Kilometer sesuai untuk jarak yang jauh."
             }
           ]
         },
@@ -2214,5 +2324,5 @@
       ]
     }
   ],
-  "contentStatus": "Semakan automatik struktur selesai: 4 mata pelajaran, 76 modul dan 96 soalan latihan; tiada medan wajib atau indeks jawapan tidak sah. Satu pilihan jawapan pendua dibetulkan. Kandungan masih memerlukan semakan pakar/guru dan pemetaan DSKP rasmi; semakan automatik tidak mengesahkan ketepatan pedagogi atau kesesuaian umur."
+  "contentStatus": "Kandungan sedang diperdalam secara berperingkat. Lima modul Matematik pertama kini mempunyai latihan tambahan. Keseluruhan kurikulum belum selesai dan masih memerlukan semakan guru serta pemetaan DSKP rasmi."
 }
