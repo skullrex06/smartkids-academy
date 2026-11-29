@@ -1,0 +1,381 @@
+{
+  "language": "ms-MY",
+  "version": 1,
+  "curriculumNote": "Rangka kandungan awal berasaskan KSPK dan KSSR Malaysia. Semakan penjajaran terperinci terhadap dokumen DSKP rasmi perlu dibuat sebelum dilabel lengkap.",
+  "ageBands": [
+    {
+      "id": "preschool-4-6",
+      "ages": "4–6",
+      "stage": "KSPK / Prasekolah",
+      "focus": [
+        "asas bahasa dan komunikasi",
+        "nombor dan operasi awal",
+        "pemerhatian sains",
+        "diri, keluarga dan komuniti"
+      ]
+    },
+    {
+      "id": "primary-7-9",
+      "ages": "7–9",
+      "stage": "KSSR Tahun 1–3",
+      "focus": [
+        "literasi membaca dan menulis",
+        "operasi nombor dan penyelesaian masalah",
+        "sains kehidupan, bahan dan bumi",
+        "masyarakat dan persekitaran"
+      ]
+    },
+    {
+      "id": "primary-10-12",
+      "ages": "10–12",
+      "stage": "KSSR Tahun 4–6",
+      "focus": [
+        "pemahaman dan penulisan",
+        "pecahan, perpuluhan, ukuran dan data",
+        "siasatan dan konsep sains",
+        "geografi, sejarah asas dan kewarganegaraan"
+      ]
+    }
+  ],
+  "subjects": [
+    {
+      "id": "mathematics",
+      "name": "Matematik",
+      "modules": [
+        {
+          "id": "math-46",
+          "ages": "4–6",
+          "title": "Nombor dan kuantiti",
+          "objectives": [
+            "Mengecam dan menyebut nombor",
+            "Memadankan nombor dengan kuantiti",
+            "Membandingkan banyak dan sedikit"
+          ],
+          "lesson": [
+            "Kira objek satu demi satu. Sentuh setiap objek sekali supaya tiada yang dikira dua kali.",
+            "Padankan kad nombor dengan kumpulan objek."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "Kumpulan manakah mempunyai 3 objek?",
+              "choices": [
+                "2 objek",
+                "3 objek",
+                "4 objek"
+              ],
+              "answer": 1,
+              "explanation": "Kira satu, dua, tiga. Kumpulan itu mempunyai 3 objek."
+            }
+          ]
+        },
+        {
+          "id": "math-79",
+          "ages": "7–9",
+          "title": "Tambah dan tolak nombor",
+          "objectives": [
+            "Menyelesaikan tambah dan tolak nombor bulat",
+            "Menggunakan strategi nilai tempat",
+            "Menyemak jawapan menggunakan operasi songsang"
+          ],
+          "lesson": [
+            "Tambah bermaksud menggabungkan kuantiti. Tolak bermaksud mencari baki atau beza.",
+            "Susun nombor mengikut nilai tempat sebelum mengira."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "24 + 13 = ?",
+              "choices": [
+                "27",
+                "37",
+                "47"
+              ],
+              "answer": 1,
+              "explanation": "20 + 10 = 30 dan 4 + 3 = 7. Jumlahnya 37."
+            }
+          ]
+        },
+        {
+          "id": "math-1012",
+          "ages": "10–12",
+          "title": "Pecahan dan perpuluhan",
+          "objectives": [
+            "Mengenal pecahan setara",
+            "Menukar pecahan mudah kepada perpuluhan",
+            "Menyelesaikan masalah harian melibatkan pecahan"
+          ],
+          "lesson": [
+            "Pecahan menunjukkan bahagian daripada satu keseluruhan yang dibahagi sama besar.",
+            "Penyebut menunjukkan bilangan bahagian sama besar; pengangka menunjukkan bilangan bahagian yang diambil."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "1/2 bersamaan perpuluhan yang mana?",
+              "choices": [
+                "0.2",
+                "0.5",
+                "1.2"
+              ],
+              "answer": 1,
+              "explanation": "Satu daripada dua bahagian sama besar ialah 0.5 daripada keseluruhan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "english",
+      "name": "Bahasa Inggeris",
+      "modules": [
+        {
+          "id": "eng-46",
+          "ages": "4–6",
+          "title": "Huruf dan bunyi awal",
+          "objectives": [
+            "Mengecam huruf besar dan kecil",
+            "Mengaitkan bunyi awal dengan perkataan mudah"
+          ],
+          "lesson": [
+            "Dengar bunyi awal perkataan dan sebut huruf yang mewakilinya.",
+            "Contoh: sun bermula dengan bunyi /s/."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "Which letter starts the word 'sun'?",
+              "choices": [
+                "S",
+                "M",
+                "T"
+              ],
+              "answer": 0,
+              "explanation": "Sun begins with the /s/ sound, represented by S."
+            }
+          ]
+        },
+        {
+          "id": "eng-79",
+          "ages": "7–9",
+          "title": "Ayat mudah dan kosa kata",
+          "objectives": [
+            "Membaca ayat mudah",
+            "Mengenal kata nama dan kata kerja asas"
+          ],
+          "lesson": [
+            "A simple sentence tells a complete idea. It usually has a subject and a verb.",
+            "Example: The cat sleeps."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "Which word is the action in 'Ali runs'?",
+              "choices": [
+                "Ali",
+                "runs",
+                "the"
+              ],
+              "answer": 1,
+              "explanation": "'Runs' tells what Ali does."
+            }
+          ]
+        },
+        {
+          "id": "eng-1012",
+          "ages": "10–12",
+          "title": "Pemahaman petikan",
+          "objectives": [
+            "Mengenal idea utama",
+            "Membuat inferens berdasarkan petunjuk teks"
+          ],
+          "lesson": [
+            "Baca soalan dahulu jika perlu, kemudian cari bukti dalam petikan.",
+            "Inferens ialah kesimpulan munasabah berdasarkan petunjuk, bukan tekaan semata-mata."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "A character carries an umbrella and wears a raincoat. What is most likely?",
+              "choices": [
+                "It is raining",
+                "It is very hot",
+                "It is snowing"
+              ],
+              "answer": 0,
+              "explanation": "Umbrella dan raincoat ialah petunjuk bahawa hujan mungkin turun."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "science",
+      "name": "Sains",
+      "modules": [
+        {
+          "id": "sci-46",
+          "ages": "4–6",
+          "title": "Deria dan pemerhatian",
+          "objectives": [
+            "Mengenal lima deria",
+            "Menggunakan pemerhatian untuk menerangkan objek"
+          ],
+          "lesson": [
+            "Mata melihat, telinga mendengar, hidung menghidu, lidah merasa dan kulit menyentuh.",
+            "Gunakan perkataan seperti kasar, licin, kuat dan perlahan untuk menerangkan pemerhatian."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "Deria manakah digunakan untuk mendengar loceng?",
+              "choices": [
+                "Mata",
+                "Telinga",
+                "Hidung"
+              ],
+              "answer": 1,
+              "explanation": "Telinga digunakan untuk mendengar bunyi."
+            }
+          ]
+        },
+        {
+          "id": "sci-79",
+          "ages": "7–9",
+          "title": "Keperluan benda hidup",
+          "objectives": [
+            "Membezakan benda hidup dan bukan hidup",
+            "Menyatakan keperluan asas tumbuhan dan haiwan"
+          ],
+          "lesson": [
+            "Benda hidup menjalankan proses hidup. Tumbuhan memerlukan air, cahaya dan udara untuk tumbuh.",
+            "Haiwan memerlukan makanan, air, udara dan tempat perlindungan."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "Apakah yang diperlukan tumbuhan untuk tumbuh?",
+              "choices": [
+                "Air dan cahaya",
+                "Plastik",
+                "Batu sahaja"
+              ],
+              "answer": 0,
+              "explanation": "Air dan cahaya membantu tumbuhan menjalankan proses hidup dan tumbuh."
+            }
+          ]
+        },
+        {
+          "id": "sci-1012",
+          "ages": "10–12",
+          "title": "Siasatan saintifik",
+          "objectives": [
+            "Mengenal pemboleh ubah",
+            "Membuat pemerhatian dan kesimpulan berasaskan data"
+          ],
+          "lesson": [
+            "Dalam ujian adil, ubah satu faktor dan kekalkan faktor lain sama.",
+            "Catat data dengan jelas sebelum membuat kesimpulan."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "Untuk menguji kesan cahaya terhadap pertumbuhan, apakah yang patut diubah?",
+              "choices": [
+                "Jumlah cahaya",
+                "Jenis pasu dan tanah serentak",
+                "Semua faktor"
+              ],
+              "answer": 0,
+              "explanation": "Ubah satu pemboleh ubah, iaitu jumlah cahaya, supaya kesannya dapat dikenal pasti."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world-around-us",
+      "name": "Dunia di Sekeliling Kita",
+      "modules": [
+        {
+          "id": "wau-46",
+          "ages": "4–6",
+          "title": "Diri, keluarga dan keselamatan",
+          "objectives": [
+            "Mengenal ahli keluarga dan komuniti",
+            "Mengenal amalan keselamatan asas"
+          ],
+          "lesson": [
+            "Nama dan peranan ahli keluarga boleh berbeza antara keluarga.",
+            "Beritahu orang dewasa yang dipercayai jika berasa tidak selamat."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "Jika tersesat di tempat awam, siapa yang patut dicari?",
+              "choices": [
+                "Orang dewasa yang dipercayai atau petugas beruniform",
+                "Orang yang tidak dikenali di tempat sunyi",
+                "Keluar seorang diri"
+              ],
+              "answer": 0,
+              "explanation": "Cari petugas yang boleh dikenal pasti atau orang dewasa yang dipercayai dan minta bantuan."
+            }
+          ]
+        },
+        {
+          "id": "wau-79",
+          "ages": "7–9",
+          "title": "Komuniti dan alam sekitar",
+          "objectives": [
+            "Menerangkan peranan komuniti",
+            "Mengamalkan penjagaan alam sekitar"
+          ],
+          "lesson": [
+            "Komuniti terdiri daripada orang yang tinggal atau bekerja di kawasan yang sama.",
+            "Kurangkan sampah, guna semula bahan dan asingkan bahan kitar semula apabila tersedia."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "Apakah tindakan yang membantu mengurangkan sampah?",
+              "choices": [
+                "Menggunakan semula bekas",
+                "Membuang semua barang selepas sekali guna",
+                "Meninggalkan sampah di taman"
+              ],
+              "answer": 0,
+              "explanation": "Menggunakan semula bekas mengurangkan jumlah sampah."
+            }
+          ]
+        },
+        {
+          "id": "wau-1012",
+          "ages": "10–12",
+          "title": "Malaysia dan tanggungjawab warga",
+          "objectives": [
+            "Mengenal kepelbagaian masyarakat Malaysia",
+            "Menjelaskan tanggungjawab menjaga kemudahan awam"
+          ],
+          "lesson": [
+            "Malaysia mempunyai masyarakat yang pelbagai budaya, bahasa dan amalan.",
+            "Kemudahan awam dijaga bersama dengan menggunakan secara bertanggungjawab dan melaporkan kerosakan."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "Mengapa kemudahan awam perlu dijaga?",
+              "choices": [
+                "Supaya semua orang dapat menggunakannya dengan selamat",
+                "Supaya hanya seorang boleh menggunakannya",
+                "Supaya cepat rosak"
+              ],
+              "answer": 0,
+              "explanation": "Kemudahan awam dikongsi oleh masyarakat dan perlu kekal selamat serta berfungsi."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
