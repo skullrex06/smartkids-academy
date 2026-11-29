@@ -1,6 +1,6 @@
 {
   "language": "ms-MY",
-  "version": 9,
+  "version": 10,
   "curriculumNote": "Rangka kandungan awal berasaskan KSPK dan KSSR Malaysia. Semakan penjajaran terperinci terhadap dokumen DSKP rasmi perlu dibuat sebelum dilabel lengkap.",
   "ageBands": [
     {
@@ -787,6 +787,17 @@
               ],
               "answer": 0,
               "explanation": "Tiga kumpulan lima ialah 3 × 5."
+            },
+            {
+              "type": "mcq",
+              "question": "6 kumpulan dengan 4 objek setiap kumpulan mempunyai berapa objek?",
+              "choices": [
+                "10",
+                "24",
+                "20"
+              ],
+              "answer": 1,
+              "explanation": "6 × 4 = 24 objek."
             }
           ]
         },
@@ -824,6 +835,17 @@
               ],
               "answer": 1,
               "explanation": "Pendaraban dan pembahagian ialah operasi berkaitan."
+            },
+            {
+              "type": "mcq",
+              "question": "18 biji biskut dibahagi sama rata kepada 6 orang. Setiap orang mendapat…",
+              "choices": [
+                "3",
+                "4",
+                "6"
+              ],
+              "answer": 0,
+              "explanation": "18 ÷ 6 = 3 biskut seorang."
             }
           ]
         },
@@ -861,6 +883,17 @@
               ],
               "answer": 1,
               "explanation": "Susunan merah kepada biru ialah 2:5."
+            },
+            {
+              "type": "mcq",
+              "question": "Nisbah 4:10 dipermudahkan menjadi…",
+              "choices": [
+                "2:5",
+                "5:2",
+                "4:6"
+              ],
+              "answer": 0,
+              "explanation": "Bahagikan kedua-dua nombor dengan 2 untuk mendapat 2:5."
             }
           ]
         },
@@ -898,6 +931,17 @@
               ],
               "answer": 1,
               "explanation": "Sudut 90° ialah sudut tegak."
+            },
+            {
+              "type": "mcq",
+              "question": "Sudut 120° ialah sudut…",
+              "choices": [
+                "Tirus",
+                "Tegak",
+                "Cakah"
+              ],
+              "answer": 2,
+              "explanation": "120° lebih besar daripada 90° dan kurang daripada 180°, jadi sudut cakah."
             }
           ]
         }
@@ -2533,5 +2577,5 @@
       ]
     }
   ],
-  "contentStatus": "Kandungan sedang diperdalam. Latihan Matematik tambahan dimasukkan dan satu pilihan jawapan berbahasa Inggeris dibetulkan. Keseluruhan kurikulum belum selesai; semakan guru dan pemetaan DSKP rasmi masih diperlukan."
+  "contentStatus": "Kelompok Matematik dilengkapkan kepada sekurang-kurangnya tiga soalan bagi setiap modul. Audit struktur dan jawapan dijalankan; kandungan subjek lain masih perlu diperdalam dan pemetaan DSKP rasmi serta semakan guru belum selesai."
 }
