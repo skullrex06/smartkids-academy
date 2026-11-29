@@ -1,6 +1,6 @@
 {
   "language": "ms-MY",
-  "version": 4,
+  "version": 5,
   "curriculumNote": "Rangka kandungan awal berasaskan KSPK dan KSSR Malaysia. Semakan penjajaran terperinci terhadap dokumen DSKP rasmi perlu dibuat sebelum dilabel lengkap.",
   "ageBands": [
     {
@@ -507,6 +507,80 @@
               "explanation": "Pendaraban dan pembahagian ialah operasi berkaitan."
             }
           ]
+        },
+        {
+          "id": "math-y6-ratio",
+          "ages": "10–12",
+          "title": "Nisbah dan kadar",
+          "objectives": [
+            "Membandingkan dua kuantiti menggunakan nisbah",
+            "Menyelesaikan masalah nisbah mudah"
+          ],
+          "lesson": [
+            "Nisbah membandingkan dua kuantiti dalam susunan tertentu.",
+            "Permudahkan nisbah dengan membahagi kedua-dua bahagiannya menggunakan faktor sepunya."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "Nisbah 6:9 dipermudahkan menjadi…",
+              "choices": [
+                "2:3",
+                "3:2",
+                "6:3"
+              ],
+              "answer": 0,
+              "explanation": "Bahagi kedua-dua nombor dengan 3 untuk mendapat 2:3."
+            },
+            {
+              "type": "mcq",
+              "question": "Dalam kumpulan terdapat 2 pen merah dan 5 pen biru. Nisbah merah kepada biru ialah…",
+              "choices": [
+                "5:2",
+                "2:5",
+                "2:7"
+              ],
+              "answer": 1,
+              "explanation": "Susunan merah kepada biru ialah 2:5."
+            }
+          ]
+        },
+        {
+          "id": "math-y5-angles",
+          "ages": "10–12",
+          "title": "Sudut dan garis",
+          "objectives": [
+            "Mengenal sudut tegak, tirus dan cakah",
+            "Mengelaskan sudut berdasarkan saiz"
+          ],
+          "lesson": [
+            "Sudut tegak ialah 90°. Sudut tirus kurang daripada 90°; sudut cakah lebih daripada 90° tetapi kurang daripada 180°.",
+            "Gunakan sudut tegak sebagai rujukan untuk membandingkan sudut."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "Sudut 45° ialah sudut…",
+              "choices": [
+                "Tirus",
+                "Tegak",
+                "Cakah"
+              ],
+              "answer": 0,
+              "explanation": "45° kurang daripada 90°, jadi sudut tirus."
+            },
+            {
+              "type": "mcq",
+              "question": "Sudut tepat 90° dipanggil…",
+              "choices": [
+                "Sudut tirus",
+                "Sudut tegak",
+                "Sudut cakah"
+              ],
+              "answer": 1,
+              "explanation": "Sudut 90° ialah sudut tegak."
+            }
+          ]
         }
       ]
     },
@@ -974,6 +1048,80 @@
               ],
               "answer": 0,
               "explanation": "Large menerangkan saiz gajah."
+            }
+          ]
+        },
+        {
+          "id": "eng-y4-paragraph",
+          "ages": "10–12",
+          "title": "Menulis perenggan tersusun",
+          "objectives": [
+            "Menyusun ayat mengikut urutan logik",
+            "Menggunakan ayat topik dan ayat sokongan"
+          ],
+          "lesson": [
+            "Mulakan perenggan dengan ayat topik yang menyatakan idea utama.",
+            "Tambah butiran yang berkaitan dan gunakan kata hubung untuk mengalirkan idea."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "Which sentence is the best topic sentence for a paragraph about keeping fit?",
+              "choices": [
+                "Exercise helps us stay healthy.",
+                "My shoes are blue.",
+                "Yesterday was Tuesday."
+              ],
+              "answer": 0,
+              "explanation": "Ayat itu memperkenalkan idea utama tentang kecergasan."
+            },
+            {
+              "type": "mcq",
+              "question": "Which connector shows sequence?",
+              "choices": [
+                "First",
+                "Although",
+                "Because"
+              ],
+              "answer": 0,
+              "explanation": "First menunjukkan langkah atau urutan pertama."
+            }
+          ]
+        },
+        {
+          "id": "eng-y6-summary",
+          "ages": "10–12",
+          "title": "Meringkaskan maklumat",
+          "objectives": [
+            "Memilih isi penting",
+            "Menulis ringkasan dengan perkataan sendiri"
+          ],
+          "lesson": [
+            "Ringkasan menyampaikan isi utama tanpa contoh atau pengulangan yang tidak perlu.",
+            "Gunakan perkataan sendiri sambil mengekalkan maksud asal."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "A good summary should include…",
+              "choices": [
+                "Every small detail",
+                "The main points",
+                "Personal guesses"
+              ],
+              "answer": 1,
+              "explanation": "Ringkasan mengekalkan isi utama dan meninggalkan butiran sampingan."
+            },
+            {
+              "type": "mcq",
+              "question": "When summarising, you should…",
+              "choices": [
+                "Copy every sentence",
+                "Use your own words and keep the meaning",
+                "Add unrelated opinions"
+              ],
+              "answer": 1,
+              "explanation": "Ringkasan menggunakan perkataan sendiri tanpa mengubah maksud."
             }
           ]
         }
@@ -1445,6 +1593,80 @@
               "explanation": "Penyejatan ialah perubahan cecair kepada gas."
             }
           ]
+        },
+        {
+          "id": "sci-y5-force",
+          "ages": "10–12",
+          "title": "Daya dan gerakan",
+          "objectives": [
+            "Mengenal daya tolakan dan tarikan",
+            "Menerangkan kesan daya terhadap gerakan atau bentuk objek"
+          ],
+          "lesson": [
+            "Daya ialah tolakan atau tarikan yang boleh mengubah gerakan atau bentuk objek.",
+            "Geseran ialah daya yang menentang gerakan antara permukaan yang bersentuhan."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "Menolak troli ialah contoh…",
+              "choices": [
+                "Tarikan",
+                "Tolakan",
+                "Pemeluwapan"
+              ],
+              "answer": 1,
+              "explanation": "Apabila menolak troli, daya tolakan dikenakan."
+            },
+            {
+              "type": "mcq",
+              "question": "Daya geseran biasanya…",
+              "choices": [
+                "Menentang gerakan relatif permukaan",
+                "Menghasilkan air",
+                "Menghapuskan graviti"
+              ],
+              "answer": 0,
+              "explanation": "Geseran menentang gerakan antara permukaan yang bersentuhan."
+            }
+          ]
+        },
+        {
+          "id": "sci-y6-earth-solar",
+          "ages": "10–12",
+          "title": "Bumi, Matahari dan bayang",
+          "objectives": [
+            "Menerangkan bahawa Bumi berputar pada paksinya",
+            "Menghubungkan putaran Bumi dengan siang dan malam"
+          ],
+          "lesson": [
+            "Bumi berputar pada paksinya. Bahagian yang menghadap Matahari mengalami siang; bahagian yang membelakanginya mengalami malam.",
+            "Perubahan kedudukan Matahari yang kelihatan sepanjang hari menyebabkan arah dan panjang bayang berubah."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "Siang dan malam berlaku terutamanya kerana…",
+              "choices": [
+                "Bumi berputar pada paksinya",
+                "Matahari mengelilingi Bumi setiap hari",
+                "Bulan menghasilkan cahaya"
+              ],
+              "answer": 0,
+              "explanation": "Putaran Bumi menyebabkan kawasan berbeza menghadap Matahari pada masa berlainan."
+            },
+            {
+              "type": "mcq",
+              "question": "Bayang objek pada waktu tengah hari biasanya lebih pendek berbanding awal pagi kerana…",
+              "choices": [
+                "Matahari kelihatan lebih tinggi di langit",
+                "Objek menjadi lebih kecil",
+                "Cahaya berhenti bergerak"
+              ],
+              "answer": 0,
+              "explanation": "Apabila Matahari lebih tinggi, bayang lazimnya lebih pendek."
+            }
+          ]
         }
       ]
     },
@@ -1914,9 +2136,83 @@
               "explanation": "Menutup paip mengelakkan pembaziran air."
             }
           ]
+        },
+        {
+          "id": "wau-y4-malaysia",
+          "ages": "10–12",
+          "title": "Negeri dan ciri Malaysia",
+          "objectives": [
+            "Mengenal negeri dan wilayah persekutuan Malaysia",
+            "Membaca maklumat asas pada peta Malaysia"
+          ],
+          "lesson": [
+            "Malaysia terdiri daripada negeri-negeri serta Wilayah Persekutuan.",
+            "Gunakan peta berlabel yang terkini untuk mencari lokasi dan semak arah mata angin."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "Apakah alat yang membantu mengenal lokasi negeri pada peta?",
+              "choices": [
+                "Petunjuk dan label peta",
+                "Termometer",
+                "Jam randik"
+              ],
+              "answer": 0,
+              "explanation": "Label dan petunjuk membantu mengenal lokasi serta simbol."
+            },
+            {
+              "type": "mcq",
+              "question": "Arah mata angin yang bertentangan dengan utara ialah…",
+              "choices": [
+                "Timur",
+                "Selatan",
+                "Barat"
+              ],
+              "answer": 1,
+              "explanation": "Selatan bertentangan dengan utara."
+            }
+          ]
+        },
+        {
+          "id": "wau-y6-community-history",
+          "ages": "10–12",
+          "title": "Perubahan komuniti dari masa ke masa",
+          "objectives": [
+            "Membandingkan keadaan dahulu dan sekarang menggunakan sumber",
+            "Mengenal sebab sesuatu tempat berubah"
+          ],
+          "lesson": [
+            "Foto lama, peta, cerita lisan dan rekod boleh membantu memahami perubahan komuniti.",
+            "Bezakan bukti yang diperhatikan daripada andaian tentang sebab perubahan."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "Foto kawasan yang diambil 30 tahun lalu ialah…",
+              "choices": [
+                "Sumber yang boleh membantu kajian masa lalu",
+                "Bukti bahawa semua perkara kekal sama",
+                "Ramalan masa depan"
+              ],
+              "answer": 0,
+              "explanation": "Foto lama boleh menjadi sumber untuk membandingkan perubahan."
+            },
+            {
+              "type": "mcq",
+              "question": "Apabila membuat kesimpulan sejarah, kita patut…",
+              "choices": [
+                "Menggunakan bukti yang ada",
+                "Mereka-reka butiran",
+                "Mengabaikan sumber bercanggah"
+              ],
+              "answer": 0,
+              "explanation": "Kesimpulan perlu disokong oleh bukti dan dinilai secara teliti."
+            }
+          ]
         }
       ]
     }
   ],
-  "contentStatus": "Kandungan Bahasa Melayu diperluas; belum disemak silang secara menyeluruh dengan DSKP rasmi."
+  "contentStatus": "Kandungan BM diperluas; keseluruhan modul dan latihan memerlukan semakan guru serta pemetaan DSKP sebelum dianggap lengkap."
 }
