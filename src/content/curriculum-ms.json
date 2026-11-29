@@ -1,6 +1,6 @@
 {
   "language": "ms-MY",
-  "version": 1,
+  "version": 2,
   "curriculumNote": "Rangka kandungan awal berasaskan KSPK dan KSSR Malaysia. Semakan penjajaran terperinci terhadap dokumen DSKP rasmi perlu dibuat sebelum dilabel lengkap.",
   "ageBands": [
     {
@@ -122,6 +122,136 @@
               "explanation": "Satu daripada dua bahagian sama besar ialah 0.5 daripada keseluruhan."
             }
           ]
+        },
+        {
+          "id": "math-preschool-shapes",
+          "ages": "4–6",
+          "title": "Bentuk dan kedudukan",
+          "objectives": [
+            "Mengenal bulatan, segi tiga dan segi empat",
+            "Menggunakan perkataan atas, bawah, dalam dan luar"
+          ],
+          "lesson": [
+            "Bentuk boleh dikenal melalui sisi dan bucu. Bulatan tiada bucu; segi tiga mempunyai tiga sisi.",
+            "Gunakan objek sekeliling untuk menerangkan kedudukan."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "Bentuk yang mempunyai 3 sisi ialah…",
+              "choices": [
+                "Bulatan",
+                "Segi tiga",
+                "Segi empat"
+              ],
+              "answer": 1,
+              "explanation": "Segi tiga mempunyai tiga sisi."
+            }
+          ]
+        },
+        {
+          "id": "math-primary1-measure",
+          "ages": "7–9",
+          "title": "Panjang dan ukuran",
+          "objectives": [
+            "Mengukur panjang menggunakan unit sesuai",
+            "Membandingkan ukuran"
+          ],
+          "lesson": [
+            "Gunakan pembaris dengan tanda sifar pada hujung objek.",
+            "Sentimeter sesuai untuk objek kecil; meter sesuai untuk jarak atau objek lebih panjang."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "Unit manakah lebih sesuai untuk panjang pensel?",
+              "choices": [
+                "Sentimeter",
+                "Kilometer",
+                "Liter"
+              ],
+              "answer": 0,
+              "explanation": "Panjang pensel biasanya diukur dalam sentimeter."
+            }
+          ]
+        },
+        {
+          "id": "math-primary2-data",
+          "ages": "7–9",
+          "title": "Membaca data mudah",
+          "objectives": [
+            "Membaca jadual dan piktograf",
+            "Membandingkan bilangan dalam data"
+          ],
+          "lesson": [
+            "Baca tajuk dan label dahulu.",
+            "Semak nilai setiap simbol dalam piktograf sebelum mengira."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "Jika 1 simbol mewakili 2 buku, 3 simbol mewakili berapa buku?",
+              "choices": [
+                "3",
+                "5",
+                "6"
+              ],
+              "answer": 2,
+              "explanation": "3 × 2 = 6 buku."
+            }
+          ]
+        },
+        {
+          "id": "math-primary4-perimeter",
+          "ages": "10–12",
+          "title": "Perimeter dan luas",
+          "objectives": [
+            "Mengira perimeter bentuk bersisi lurus",
+            "Memahami luas sebagai ruang permukaan"
+          ],
+          "lesson": [
+            "Perimeter ialah jumlah panjang semua sisi.",
+            "Luas segi empat tepat = panjang × lebar."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "Segi empat tepat panjang 5 cm dan lebar 3 cm. Luasnya?",
+              "choices": [
+                "8 cm²",
+                "15 cm²",
+                "16 cm²"
+              ],
+              "answer": 1,
+              "explanation": "5 × 3 = 15 cm²."
+            }
+          ]
+        },
+        {
+          "id": "math-primary5-percent",
+          "ages": "10–12",
+          "title": "Peratus dalam kehidupan",
+          "objectives": [
+            "Memahami peratus sebagai daripada 100",
+            "Mengira peratus mudah"
+          ],
+          "lesson": [
+            "Peratus bermaksud bagi setiap seratus.",
+            "10% daripada 50 ialah 5 kerana 50 ÷ 10 = 5."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "25% bersamaan pecahan…",
+              "choices": [
+                "1/2",
+                "1/4",
+                "3/4"
+              ],
+              "answer": 1,
+              "explanation": "25 daripada 100 ialah satu perempat."
+            }
+          ]
         }
       ]
     },
@@ -204,6 +334,136 @@
               ],
               "answer": 0,
               "explanation": "Umbrella dan raincoat ialah petunjuk bahawa hujan mungkin turun."
+            }
+          ]
+        },
+        {
+          "id": "eng-preschool-vocab",
+          "ages": "4–6",
+          "title": "Kosa kata harian",
+          "objectives": [
+            "Menyebut nama objek biasa dalam bahasa Inggeris",
+            "Memadankan perkataan dengan objek"
+          ],
+          "lesson": [
+            "Belajar perkataan melalui objek sebenar dan gambar.",
+            "Contoh: book, bag, cup dan chair."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "Which word means 'buku'?",
+              "choices": [
+                "Book",
+                "Bag",
+                "Cup"
+              ],
+              "answer": 0,
+              "explanation": "Book bermaksud buku."
+            }
+          ]
+        },
+        {
+          "id": "eng-primary1-reading",
+          "ages": "7–9",
+          "title": "Membaca ayat dan tanda baca",
+          "objectives": [
+            "Membaca ayat pendek dengan lancar",
+            "Mengenal noktah dan tanda soal"
+          ],
+          "lesson": [
+            "Noktah menandakan ayat penyata selesai.",
+            "Tanda soal digunakan pada soalan."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "Which punctuation ends a question?",
+              "choices": [
+                ".",
+                "?",
+                " ,"
+              ],
+              "answer": 1,
+              "explanation": "Tanda soal (?) digunakan pada akhir soalan."
+            }
+          ]
+        },
+        {
+          "id": "eng-primary3-writing",
+          "ages": "7–9",
+          "title": "Membina perenggan ringkas",
+          "objectives": [
+            "Menyusun ayat mengikut urutan",
+            "Menulis perenggan dengan idea utama"
+          ],
+          "lesson": [
+            "Perenggan ringkas mempunyai satu idea utama dan ayat sokongan.",
+            "Gunakan kata hubung seperti first, next dan finally untuk urutan."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "Which word shows the last step?",
+              "choices": [
+                "First",
+                "Finally",
+                "Because"
+              ],
+              "answer": 1,
+              "explanation": "Finally menunjukkan langkah terakhir."
+            }
+          ]
+        },
+        {
+          "id": "eng-primary4-grammar",
+          "ages": "10–12",
+          "title": "Kata kerja dan masa",
+          "objectives": [
+            "Membezakan masa kini dan lampau",
+            "Menggunakan kata kerja mengikut konteks"
+          ],
+          "lesson": [
+            "Simple present digunakan untuk rutin atau fakta.",
+            "Simple past digunakan untuk tindakan yang telah berlaku."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "Yesterday, I ___ to school.",
+              "choices": [
+                "walk",
+                "walked",
+                "walking"
+              ],
+              "answer": 1,
+              "explanation": "Yesterday menunjukkan masa lampau; walked ialah bentuk lampau."
+            }
+          ]
+        },
+        {
+          "id": "eng-primary5-inference",
+          "ages": "10–12",
+          "title": "Membuat inferens daripada bacaan",
+          "objectives": [
+            "Mengenal petunjuk dalam teks",
+            "Menyokong jawapan dengan bukti"
+          ],
+          "lesson": [
+            "Gabungkan petunjuk teks dengan pengetahuan yang munasabah.",
+            "Elakkan kesimpulan yang tidak disokong oleh teks."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "Mira menguap dan menggosok mata selepas berjaga lewat. Dia mungkin…",
+              "choices": [
+                "Mengantuk",
+                "Lapar",
+                "Kedinginan"
+              ],
+              "answer": 0,
+              "explanation": "Menguap dan menggosok mata ialah petunjuk mengantuk."
             }
           ]
         }
@@ -290,6 +550,136 @@
               "explanation": "Ubah satu pemboleh ubah, iaitu jumlah cahaya, supaya kesannya dapat dikenal pasti."
             }
           ]
+        },
+        {
+          "id": "sci-preschool-plants",
+          "ages": "4–6",
+          "title": "Bahagian tumbuhan",
+          "objectives": [
+            "Mengenal akar, batang, daun dan bunga",
+            "Memerhati tumbuhan dengan selamat"
+          ],
+          "lesson": [
+            "Akar membantu memegang tumbuhan dan menyerap air.",
+            "Batang menyokong tumbuhan; daun membantu tumbuhan membuat makanan."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "Bahagian manakah biasanya menyerap air daripada tanah?",
+              "choices": [
+                "Akar",
+                "Bunga",
+                "Buah"
+              ],
+              "answer": 0,
+              "explanation": "Akar menyerap air dan mineral daripada tanah."
+            }
+          ]
+        },
+        {
+          "id": "sci-primary1-materials",
+          "ages": "7–9",
+          "title": "Sifat bahan",
+          "objectives": [
+            "Membandingkan bahan keras, lembut, telap dan kalis air",
+            "Memilih bahan berdasarkan kegunaan"
+          ],
+          "lesson": [
+            "Sifat bahan menentukan kegunaannya.",
+            "Bahan kalis air tidak membenarkan air melaluinya dengan mudah."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "Bahan manakah sesuai untuk baju hujan?",
+              "choices": [
+                "Kertas nipis",
+                "Bahan kalis air",
+                "Kain yang mudah menyerap air"
+              ],
+              "answer": 1,
+              "explanation": "Bahan kalis air membantu menghalang air daripada membasahi pemakai."
+            }
+          ]
+        },
+        {
+          "id": "sci-primary3-life-cycles",
+          "ages": "7–9",
+          "title": "Kitar hidup haiwan",
+          "objectives": [
+            "Menyusun peringkat kitar hidup",
+            "Membandingkan kitar hidup haiwan"
+          ],
+          "lesson": [
+            "Haiwan membesar dan melalui peringkat hidup yang berbeza.",
+            "Kupu-kupu melalui telur, larva (ulat), pupa dan dewasa."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "Peringkat selepas ulat dalam kitar hidup kupu-kupu ialah…",
+              "choices": [
+                "Telur",
+                "Pupa",
+                "Dewasa"
+              ],
+              "answer": 1,
+              "explanation": "Ulat berubah menjadi pupa sebelum menjadi kupu-kupu dewasa."
+            }
+          ]
+        },
+        {
+          "id": "sci-primary4-energy",
+          "ages": "10–12",
+          "title": "Tenaga dan perubahan",
+          "objectives": [
+            "Mengenal beberapa bentuk tenaga",
+            "Menerangkan perubahan tenaga mudah"
+          ],
+          "lesson": [
+            "Tenaga boleh berubah daripada satu bentuk kepada bentuk lain.",
+            "Dalam lampu, tenaga elektrik berubah menjadi cahaya dan sebahagian haba."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "Apakah perubahan tenaga utama dalam lampu yang menyala?",
+              "choices": [
+                "Elektrik kepada cahaya",
+                "Bunyi kepada elektrik",
+                "Haba kepada makanan"
+              ],
+              "answer": 0,
+              "explanation": "Lampu menggunakan tenaga elektrik untuk menghasilkan cahaya."
+            }
+          ]
+        },
+        {
+          "id": "sci-primary5-ecosystems",
+          "ages": "10–12",
+          "title": "Rantai makanan dan habitat",
+          "objectives": [
+            "Mengenal pengeluar dan pengguna",
+            "Menerangkan hubungan pemakanan dalam habitat"
+          ],
+          "lesson": [
+            "Tumbuhan ialah pengeluar kerana membuat makanan sendiri menggunakan cahaya.",
+            "Anak panah dalam rantai makanan menunjukkan arah pemindahan tenaga, daripada makanan kepada pemakan."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "Dalam rumput → belalang → katak, belalang ialah…",
+              "choices": [
+                "Pengeluar",
+                "Pengguna",
+                "Pengurai"
+              ],
+              "answer": 1,
+              "explanation": "Belalang memperoleh tenaga dengan memakan rumput, jadi ia pengguna."
+            }
+          ]
         }
       ]
     },
@@ -374,8 +764,139 @@
               "explanation": "Kemudahan awam dikongsi oleh masyarakat dan perlu kekal selamat serta berfungsi."
             }
           ]
+        },
+        {
+          "id": "wau-preschool-community",
+          "ages": "4–6",
+          "title": "Tempat dalam komuniti",
+          "objectives": [
+            "Mengenal tempat seperti sekolah, klinik dan balai bomba",
+            "Memadankan tempat dengan fungsi"
+          ],
+          "lesson": [
+            "Tempat komuniti menyediakan perkhidmatan berbeza.",
+            "Klinik membantu menjaga kesihatan; balai bomba menempatkan anggota dan peralatan memadam kebakaran."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "Di manakah orang mendapatkan rawatan kesihatan asas?",
+              "choices": [
+                "Klinik",
+                "Perpustakaan",
+                "Padang"
+              ],
+              "answer": 0,
+              "explanation": "Klinik menyediakan perkhidmatan kesihatan."
+            }
+          ]
+        },
+        {
+          "id": "wau-primary1-maps",
+          "ages": "7–9",
+          "title": "Arah dan peta mudah",
+          "objectives": [
+            "Menggunakan arah kiri, kanan, depan dan belakang",
+            "Membaca simbol pada peta mudah"
+          ],
+          "lesson": [
+            "Peta menggunakan simbol untuk mewakili tempat atau ciri.",
+            "Semak petunjuk peta untuk mengetahui maksud simbol."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "Apakah fungsi petunjuk peta?",
+              "choices": [
+                "Menerangkan maksud simbol",
+                "Menunjukkan cuaca esok",
+                "Mengira masa"
+              ],
+              "answer": 0,
+              "explanation": "Petunjuk peta menerangkan simbol yang digunakan."
+            }
+          ]
+        },
+        {
+          "id": "wau-primary3-culture",
+          "ages": "7–9",
+          "title": "Budaya dan perayaan",
+          "objectives": [
+            "Menghormati kepelbagaian budaya",
+            "Mengenal amalan perayaan secara hormat"
+          ],
+          "lesson": [
+            "Masyarakat Malaysia mempunyai pelbagai perayaan dan tradisi.",
+            "Tanya dengan sopan dan elakkan menganggap semua orang daripada sesuatu kumpulan mengamalkan perkara yang sama."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "Apakah cara yang baik apabila belajar tentang perayaan rakan?",
+              "choices": [
+                "Bertanya dengan sopan",
+                "Mengejek amalan mereka",
+                "Menganggap semua keluarga sama"
+              ],
+              "answer": 0,
+              "explanation": "Bertanya dengan sopan menunjukkan rasa hormat."
+            }
+          ]
+        },
+        {
+          "id": "wau-primary4-geography",
+          "ages": "10–12",
+          "title": "Cuaca dan bentuk muka bumi",
+          "objectives": [
+            "Membezakan cuaca dan iklim secara asas",
+            "Mengenal bentuk muka bumi seperti bukit, lembah dan dataran"
+          ],
+          "lesson": [
+            "Cuaca menerangkan keadaan atmosfera dalam masa singkat; iklim ialah corak keadaan dalam tempoh panjang.",
+            "Bentuk muka bumi mempengaruhi cara manusia tinggal dan menggunakan kawasan."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "Keadaan hujan pada petang ini ialah contoh…",
+              "choices": [
+                "Cuaca",
+                "Iklim",
+                "Sejarah"
+              ],
+              "answer": 0,
+              "explanation": "Cuaca merujuk keadaan atmosfera pada masa dan tempat tertentu."
+            }
+          ]
+        },
+        {
+          "id": "wau-primary5-civic",
+          "ages": "10–12",
+          "title": "Hak, tanggungjawab dan komuniti",
+          "objectives": [
+            "Mengenal hak dan tanggungjawab asas",
+            "Menerangkan cara menyumbang kepada komuniti"
+          ],
+          "lesson": [
+            "Hak datang bersama tanggungjawab menghormati hak orang lain.",
+            "Menyertai aktiviti kebersihan atau membantu komuniti ialah contoh sumbangan."
+          ],
+          "practice": [
+            {
+              "type": "mcq",
+              "question": "Yang manakah contoh tanggungjawab di sekolah?",
+              "choices": [
+                "Menjaga kemudahan bersama",
+                "Merosakkan buku perpustakaan",
+                "Mengganggu pembelajaran orang lain"
+              ],
+              "answer": 0,
+              "explanation": "Menjaga kemudahan membantu semua murid menggunakannya."
+            }
+          ]
         }
       ]
     }
-  ]
+  ],
+  "contentStatus": "Kandungan awal diperluas; perlu pemetaan DSKP mengikut tahun dan semakan guru sebelum penerbitan."
 }
