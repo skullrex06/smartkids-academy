@@ -1,6 +1,6 @@
 {
   "language": "ms-MY",
-  "version": 12,
+  "version": 13,
   "curriculumNote": "Rangka kandungan awal berasaskan KSPK dan KSSR Malaysia. Semakan penjajaran terperinci terhadap dokumen DSKP rasmi perlu dibuat sebelum dilabel lengkap.",
   "ageBands": [
     {
@@ -214,6 +214,83 @@
               ],
               "answer": 0,
               "explanation": "50 − 10 = 40, kemudian 40 − 7 = 33."
+            },
+            {
+              "type": "mcq",
+              "question": "48 + 25 = ?",
+              "choices": [
+                "63",
+                "73",
+                "83"
+              ],
+              "answer": 1,
+              "explanation": "40 + 20 = 60 dan 8 + 5 = 13; jumlahnya 73."
+            },
+            {
+              "type": "mcq",
+              "question": "72 − 38 = ?",
+              "choices": [
+                "34",
+                "44",
+                "54"
+              ],
+              "answer": 0,
+              "explanation": "72 − 30 = 42, kemudian 42 − 8 = 34."
+            },
+            {
+              "type": "mcq",
+              "question": "125 + 46 = ?",
+              "choices": [
+                "161",
+                "171",
+                "181"
+              ],
+              "answer": 1,
+              "explanation": "125 + 40 = 165; tambah 6 menjadi 171."
+            },
+            {
+              "type": "mcq",
+              "question": "203 − 57 = ?",
+              "choices": [
+                "146",
+                "156",
+                "166"
+              ],
+              "answer": 0,
+              "explanation": "203 − 50 = 153; tolak 7 menjadi 146."
+            },
+            {
+              "type": "mcq",
+              "question": "18 + 27 + 5 = ?",
+              "choices": [
+                "40",
+                "50",
+                "60"
+              ],
+              "answer": 1,
+              "explanation": "18 + 27 = 45, kemudian tambah 5 menjadi 50."
+            },
+            {
+              "type": "mcq",
+              "question": "90 − 26 = ?",
+              "choices": [
+                "64",
+                "66",
+                "74"
+              ],
+              "answer": 0,
+              "explanation": "90 − 20 = 70; 70 − 6 = 64."
+            },
+            {
+              "type": "mcq",
+              "question": "Semak 64 − 29 = 35 dengan operasi songsang. Apakah semakan betul?",
+              "choices": [
+                "35 + 29 = 64",
+                "35 − 29 = 64",
+                "64 + 29 = 35"
+              ],
+              "answer": 0,
+              "explanation": "Tambah beza 35 dengan 29 untuk mendapatkan semula 64."
             }
           ]
         },
@@ -263,6 +340,83 @@
               ],
               "answer": 1,
               "explanation": "Penyebut menunjukkan jumlah bahagian sama besar."
+            },
+            {
+              "type": "mcq",
+              "question": "3/4 bersamaan perpuluhan yang mana?",
+              "choices": [
+                "0.25",
+                "0.75",
+                "1.25"
+              ],
+              "answer": 1,
+              "explanation": "3 ÷ 4 = 0.75."
+            },
+            {
+              "type": "mcq",
+              "question": "Pecahan manakah setara dengan 2/3?",
+              "choices": [
+                "4/6",
+                "3/5",
+                "2/5"
+              ],
+              "answer": 0,
+              "explanation": "Darab pengangka dan penyebut 2/3 dengan 2 menghasilkan 4/6."
+            },
+            {
+              "type": "mcq",
+              "question": "0.6 bersamaan pecahan ringkas yang mana?",
+              "choices": [
+                "6/100",
+                "3/5",
+                "1/6"
+              ],
+              "answer": 1,
+              "explanation": "0.6 ialah 6/10, yang boleh diringkaskan kepada 3/5."
+            },
+            {
+              "type": "mcq",
+              "question": "Satu kek dipotong kepada 8 bahagian sama. Ali makan 3 bahagian. Berapa bahagian kek tinggal?",
+              "choices": [
+                "3/8",
+                "5/8",
+                "5/3"
+              ],
+              "answer": 1,
+              "explanation": "8 − 3 = 5 bahagian daripada 8 bahagian."
+            },
+            {
+              "type": "mcq",
+              "question": "2/5 + 1/5 = ?",
+              "choices": [
+                "3/10",
+                "3/5",
+                "2/10"
+              ],
+              "answer": 1,
+              "explanation": "Penyebut sama, jadi tambah pengangka: 2 + 1 = 3."
+            },
+            {
+              "type": "mcq",
+              "question": "Manakah lebih besar?",
+              "choices": [
+                "0.4",
+                "0.7",
+                "Sama"
+              ],
+              "answer": 1,
+              "explanation": "Tujuh persepuluh lebih besar daripada empat persepuluh."
+            },
+            {
+              "type": "mcq",
+              "question": "1.25 + 0.5 = ?",
+              "choices": [
+                "1.30",
+                "1.75",
+                "2.25"
+              ],
+              "answer": 1,
+              "explanation": "0.5 ialah 0.50; 1.25 + 0.50 = 1.75."
             }
           ]
         },
@@ -311,6 +465,83 @@
               ],
               "answer": 2,
               "explanation": "Perkataan di dalam menerangkan bola berada dalam ruang kotak."
+            },
+            {
+              "type": "mcq",
+              "question": "Bentuk yang mempunyai 3 sisi ialah…",
+              "choices": [
+                "Segi tiga",
+                "Segi empat",
+                "Bulatan"
+              ],
+              "answer": 0,
+              "explanation": "Segi tiga mempunyai tiga sisi."
+            },
+            {
+              "type": "mcq",
+              "question": "Bentuk manakah tiada bucu?",
+              "choices": [
+                "Segi empat",
+                "Bulatan",
+                "Segi tiga"
+              ],
+              "answer": 1,
+              "explanation": "Bulatan tidak mempunyai bucu."
+            },
+            {
+              "type": "mcq",
+              "question": "Objek berbentuk seperti bola biasanya…",
+              "choices": [
+                "Sfera",
+                "Kubus",
+                "Silinder"
+              ],
+              "answer": 0,
+              "explanation": "Bola mempunyai bentuk tiga dimensi seperti sfera."
+            },
+            {
+              "type": "mcq",
+              "question": "Jika kotak berada di bawah meja, kotak itu berada…",
+              "choices": [
+                "Di atas meja",
+                "Di bawah meja",
+                "Di dalam meja"
+              ],
+              "answer": 1,
+              "explanation": "Kedudukan kotak ialah di bawah meja."
+            },
+            {
+              "type": "mcq",
+              "question": "Bentuk dengan 4 sisi sama panjang dan 4 sudut tegak ialah…",
+              "choices": [
+                "Segi empat sama",
+                "Segi tiga",
+                "Bulatan"
+              ],
+              "answer": 0,
+              "explanation": "Segi empat sama mempunyai empat sisi sama panjang dan empat sudut tegak."
+            },
+            {
+              "type": "mcq",
+              "question": "Bentuk manakah mempunyai permukaan melengkung dan dua muka bulat?",
+              "choices": [
+                "Silinder",
+                "Kubus",
+                "Piramid"
+              ],
+              "answer": 0,
+              "explanation": "Silinder mempunyai dua muka bulat dan satu permukaan melengkung."
+            },
+            {
+              "type": "mcq",
+              "question": "Apakah bentuk papan tanda berhenti yang lazim?",
+              "choices": [
+                "Segi lapan",
+                "Segi tiga",
+                "Bulatan"
+              ],
+              "answer": 0,
+              "explanation": "Papan tanda berhenti lazimnya berbentuk segi lapan."
             }
           ]
         },
