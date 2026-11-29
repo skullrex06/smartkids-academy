@@ -1,6 +1,6 @@
 {
   "language": "ms-MY",
-  "version": 14,
+  "version": 15,
   "curriculumNote": "Rangka kandungan awal berasaskan KSPK dan KSSR Malaysia. Semakan penjajaran terperinci terhadap dokumen DSKP rasmi perlu dibuat sebelum dilabel lengkap.",
   "ageBands": [
     {
@@ -784,14 +784,14 @@
             },
             {
               "type": "mcq",
-              "question": "Jika 1 simbol mewakili 4 orang, 5 simbol dan separuh simbol mewakili…",
+              "question": "Jika 1 simbol mewakili 4 orang, berapakah bilangan yang diwakili oleh 5 simbol?",
               "choices": [
                 "18 orang",
                 "20 orang",
                 "22 orang"
               ],
-              "answer": 0,
-              "explanation": "5.5 × 4 = 22; pilihan yang betul ialah 22 orang."
+              "answer": 1,
+              "explanation": "5 × 4 = 20 orang."
             }
           ]
         },
