@@ -1,6 +1,6 @@
 {
   "language": "ms-MY",
-  "version": 11,
+  "version": 12,
   "curriculumNote": "Rangka kandungan awal berasaskan KSPK dan KSSR Malaysia. Semakan penjajaran terperinci terhadap dokumen DSKP rasmi perlu dibuat sebelum dilabel lengkap.",
   "ageBands": [
     {
@@ -88,6 +88,83 @@
               ],
               "answer": 1,
               "explanation": "Empat lebih banyak daripada dua."
+            },
+            {
+              "type": "mcq",
+              "question": "Kumpulan manakah mempunyai 4 objek?",
+              "choices": [
+                "3 objek",
+                "4 objek",
+                "5 objek"
+              ],
+              "answer": 1,
+              "explanation": "Kumpulan itu mengandungi empat objek."
+            },
+            {
+              "type": "mcq",
+              "question": "Ada 6 blok. Berapa blok semuanya?",
+              "choices": [
+                "5",
+                "6",
+                "7"
+              ],
+              "answer": 1,
+              "explanation": "Bilangan blok ialah 6."
+            },
+            {
+              "type": "mcq",
+              "question": "Kumpulan 3 dan kumpulan 5: yang manakah lebih sedikit?",
+              "choices": [
+                "Kumpulan 3",
+                "Kumpulan 5",
+                "Sama banyak"
+              ],
+              "answer": 0,
+              "explanation": "Tiga kurang daripada lima."
+            },
+            {
+              "type": "mcq",
+              "question": "Nombor manakah mewakili lima objek?",
+              "choices": [
+                "3",
+                "5",
+                "8"
+              ],
+              "answer": 1,
+              "explanation": "Nombor 5 mewakili lima objek."
+            },
+            {
+              "type": "mcq",
+              "question": "Jika ada 2 bola dan ditambah 1 bola, berapa bola sekarang?",
+              "choices": [
+                "2",
+                "3",
+                "4"
+              ],
+              "answer": 1,
+              "explanation": "2 + 1 = 3 bola."
+            },
+            {
+              "type": "mcq",
+              "question": "Kumpulan manakah mempunyai bilangan sama dengan 4?",
+              "choices": [
+                "2 objek",
+                "4 objek",
+                "6 objek"
+              ],
+              "answer": 1,
+              "explanation": "Empat objek sepadan dengan nombor 4."
+            },
+            {
+              "type": "mcq",
+              "question": "Kira: 1, 2, 3, 4. Apakah nombor selepas 4?",
+              "choices": [
+                "3",
+                "5",
+                "6"
+              ],
+              "answer": 1,
+              "explanation": "Selepas 4 ialah 5."
             }
           ]
         },
@@ -2885,5 +2962,5 @@
       ]
     }
   ],
-  "contentStatus": "Latihan Matematik diperdalam kepada tiga soalan setiap modul; kelompok Bahasa Inggeris turut diperdalam. Audit pilihan dan indeks jawapan dijalankan. Kandungan Sains dan Dunia di Sekeliling Kita masih dalam pembangunan; semakan guru dan pemetaan DSKP rasmi masih diperlukan."
+  "contentStatus": "Sasaran dikemas kini kepada 10 soalan bagi setiap modul. Penambahan dibuat secara berperingkat; modul Matematik pertama kini mempunyai 10 soalan. Audit automatik pilihan dan indeks jawapan dijalankan. Semua modul masih belum mencapai sasaran; semakan guru dan pemetaan DSKP rasmi diperlukan."
 }
