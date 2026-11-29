@@ -1,6 +1,6 @@
 {
   "language": "ms-MY",
-  "version": 8,
+  "version": 9,
   "curriculumNote": "Rangka kandungan awal berasaskan KSPK dan KSSR Malaysia. Semakan penjajaran terperinci terhadap dokumen DSKP rasmi perlu dibuat sebelum dilabel lengkap.",
   "ageBands": [
     {
@@ -467,7 +467,7 @@
               "question": "Nombor manakah lebih kecil daripada 46?",
               "choices": [
                 "64",
-                " forty-seven",
+                "47",
                 "39"
               ],
               "answer": 2,
@@ -542,6 +542,28 @@
               ],
               "answer": 1,
               "explanation": "Dari 2:00 ke 3:00 satu jam, kemudian 30 minit lagi."
+            },
+            {
+              "type": "mcq",
+              "question": "Satu kelas bermula pada 8:15 pagi dan tamat pada 9:00 pagi. Tempohnya ialah…",
+              "choices": [
+                "15 minit",
+                "45 minit",
+                "1 jam"
+              ],
+              "answer": 1,
+              "explanation": "Dari 8:15 hingga 9:00 ialah 45 minit."
+            },
+            {
+              "type": "mcq",
+              "question": "Pukul 4:30 petang dalam format 24 jam ialah…",
+              "choices": [
+                "04:30",
+                "16:30",
+                "14:30"
+              ],
+              "answer": 1,
+              "explanation": "Untuk waktu petang selepas tengah hari, tambah 12 pada jam: 4 + 12 = 16."
             }
           ]
         },
@@ -566,6 +588,28 @@
               ],
               "answer": 0,
               "explanation": "Tambah pengangka: 2 + 3 = 5; penyebut kekal 7."
+            },
+            {
+              "type": "mcq",
+              "question": "3/8 + 2/8 = ?",
+              "choices": [
+                "5/8",
+                "5/16",
+                "6/8"
+              ],
+              "answer": 0,
+              "explanation": "Penyebut sama, jadi tambah pengangka: 3 + 2 = 5; penyebut kekal 8."
+            },
+            {
+              "type": "mcq",
+              "question": "Manakah pecahan yang lebih besar?",
+              "choices": [
+                "1/4",
+                "3/4",
+                "Sama besar"
+              ],
+              "answer": 1,
+              "explanation": "Tiga perempat lebih besar daripada satu perempat."
             }
           ]
         },
@@ -590,6 +634,28 @@
               ],
               "answer": 1,
               "explanation": "0.5 ialah 0.50; 1.25 + 0.50 = 1.75."
+            },
+            {
+              "type": "mcq",
+              "question": "2.4 + 1.35 = ?",
+              "choices": [
+                "3.75",
+                "3.39",
+                "2.75"
+              ],
+              "answer": 0,
+              "explanation": "Tulis 2.4 sebagai 2.40. Kemudian 2.40 + 1.35 = 3.75."
+            },
+            {
+              "type": "mcq",
+              "question": "6.00 − 2.75 = ?",
+              "choices": [
+                "3.25",
+                "4.25",
+                "4.75"
+              ],
+              "answer": 0,
+              "explanation": "6.00 − 2.00 = 4.00; 4.00 − 0.75 = 3.25."
             }
           ]
         },
@@ -614,6 +680,28 @@
               ],
               "answer": 1,
               "explanation": "4 × 3 × 2 = 24 cm³."
+            },
+            {
+              "type": "mcq",
+              "question": "Kuboid 5 cm × 2 cm × 3 cm mempunyai isi padu…",
+              "choices": [
+                "10 cm³",
+                "30 cm³",
+                "30 cm²"
+              ],
+              "answer": 1,
+              "explanation": "Isi padu = 5 × 2 × 3 = 30 cm³."
+            },
+            {
+              "type": "mcq",
+              "question": "Apakah unit yang sesuai untuk isi padu kuboid?",
+              "choices": [
+                "cm",
+                "cm²",
+                "cm³"
+              ],
+              "answer": 2,
+              "explanation": "Isi padu diukur dalam unit kubik seperti sentimeter kubik (cm³)."
             }
           ]
         },
@@ -651,6 +739,17 @@
               ],
               "answer": 0,
               "explanation": "Bentuk berulang secara berselang-seli."
+            },
+            {
+              "type": "mcq",
+              "question": "Bintang, bintang, hati, bintang, bintang, hati, __. Apakah bentuk seterusnya?",
+              "choices": [
+                "Hati",
+                "Bintang",
+                "Bulatan"
+              ],
+              "answer": 1,
+              "explanation": "Unit corak ialah bintang, bintang, hati; corak bermula semula dengan bintang."
             }
           ]
         },
@@ -2434,5 +2533,5 @@
       ]
     }
   ],
-  "contentStatus": "Kandungan sedang diperdalam. Modul Matematik seterusnya ditambah latihan; keseluruhan kurikulum belum selesai. Semakan guru dan pemetaan DSKP rasmi masih diperlukan."
+  "contentStatus": "Kandungan sedang diperdalam. Latihan Matematik tambahan dimasukkan dan satu pilihan jawapan berbahasa Inggeris dibetulkan. Keseluruhan kurikulum belum selesai; semakan guru dan pemetaan DSKP rasmi masih diperlukan."
 }
